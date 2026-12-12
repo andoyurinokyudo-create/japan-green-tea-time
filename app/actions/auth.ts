@@ -1,12 +1,20 @@
 'use server';
 
 import { redirect } from 'next/navigation';
+import { headers } from 'next/headers';
 import { createClient } from '../../lib/supabase/server';
 
 const allowedPlans = ['beginner', 'intermediate', 'advanced', 'complete', 'lifetime'];
 
-function siteUrl() {
-  return process.env.NEXT_PUBLIC_SITE_URL || (process.env.VERCEL_URL ? `https://${process.env.VERCEL_URL}` : 'http://localhost:3000');
+async function siteUrl() {
+  const requestHeaders = await headers();
+  const forwardedHost = requestHeaders.get('x-forwarded-host');
+  const host = forwardedHost || requestHeaders.get('host');
+  const forwardedProto = requestHeaders.get('x-forwarded-proto');
+  const protocol = forwardedProto || (host?.includes('localhost') ? 'http' : 'https');
+  if (host) return `${protocol}://${host}`;
+  if (process.env.VERCEL_URL) return `https://${process.env.VERCEL_URL}`;
+  return process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000';
 }
 
 export async function signIn(formData: FormData) {
@@ -30,7 +38,7 @@ export async function signUp(formData: FormData) {
     email,
     password,
     options: {
-      emailRedirectTo: siteUrl() + '/auth/callback?next=/dashboard',
+      emailRedirectTo: (await siteUrl()) + '/auth/callback?next=/dashboard',
       data: selectedPlan ? { selected_plan: selectedPlan } : {},
     },
   });
@@ -44,7 +52,7 @@ export async function requestPasswordReset(formData: FormData) {
   if (!email) redirect('/login?error=Please%20enter%20your%20email%20address.');
   const supabase = await createClient();
   await supabase.auth.resetPasswordForEmail(email, {
-    redirectTo: siteUrl() + '/auth/callback?next=/reset-password',
+    redirectTo: (await siteUrl()) + '/auth/callback?next=/reset-password',
   });
   redirect('/login?message=If%20an%20account%20exists%20for%20that%20address,%20a%20password%20reset%20email%20has%20been%20sent.');
 }
