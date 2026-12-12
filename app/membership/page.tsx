@@ -5,56 +5,87 @@ const plans = [
   { name: 'Beginner', price: '£20', description: 'Build a confident foundation in practical Japanese.', access: 'All 28 themes at Beginner level', detail: 'Build essential vocabulary, useful expressions and everyday confidence.' },
   { name: 'Intermediate', price: '£20', description: 'Develop more natural, flexible communication.', access: 'All 28 themes at Intermediate level', detail: 'Develop language, listening and communication skills across all themes.' },
   { name: 'Advanced', price: '£20', description: 'Refine nuance, expression and cultural understanding.', access: 'All 28 themes at Advanced level', detail: 'Explore sophisticated language and a richer understanding of context.' },
-  { name: 'Complete', price: '£50', description: 'The full JGT learning journey in one membership.', access: 'All 28 themes across all three levels', detail: 'Move between Beginner, Intermediate and Advanced.', featured: true },
+  { name: 'Complete', price: '£50', description: 'The full JGT learning journey in one membership.', access: 'All 28 themes across Beginner, Intermediate and Advanced', detail: 'Move between all three learning levels at your own pace.', featured: true },
 ];
 
-const included = [
-  'The original 28-theme Japanese learning programme',
-  'Level-specific learning depth for the same theme sequence',
-  'Yurino and native-speaker audio as lessons become available',
-  'Vocabulary, grammar, listening, speaking and reading practice',
-  'Quizzes, revision activities and learning progress tools as they are released',
-  'Japanese culture, music, books, food and travel discoveries',
+const benefits = [
+  'All 28 Japanese learning themes',
+  'Three guided learning levels, from Beginner to Advanced',
+  'Yurino and native-speaker audio',
+  'Listening, speaking, vocabulary and grammar practice',
+  'Interactive quizzes with detailed explanations',
+  'Learning progress and revision tools',
+  'Japanese learning workbooks',
+  'Japanese culture and travel guides, including music, books and regional discoveries',
+  'New lessons and discoveries as JGT grows',
 ];
 
 export default function Membership() {
   return (
     <Layout>
       <main>
-        <PageHead eyebrow="Learn with JGT · Membership" title="A little more Japan, every day." description="A thoughtful Japanese learning membership shaped by language, music, food, travel and the culture of everyday Japan. Learn at your own pace, wherever you are." />
+        <PageHead
+          eyebrow="Learn with JGT · Membership"
+          title="A little more Japan, every day."
+          description="A thoughtful Japanese learning membership shaped by language, music, food, travel and the culture of everyday Japan. Learn at your own pace, wherever you are."
+        />
         <section className="membership-intro">
           <div>
             <div className="eyebrow">The complete JGT experience</div>
             <h2>Learn Japanese.<br /><i>Discover the culture.</i></h2>
-            <p>Move beyond memorising words. Build practical Japanese through the original 28 JGT themes, authentic stories, audio and carefully structured practice.</p>
+            <p>Move beyond memorising words. Build practical Japanese through original JGT themes, authentic stories, audio and carefully structured practice.</p>
             <Link className="button" href="/themes">Explore the 28 themes</Link>
           </div>
-          <div className="membership-mark" aria-label="Japan Green Tea Time membership"><span>JGT</span><small>LANGUAGE · CULTURE · DISCOVERY</small></div>
+          <div className="membership-mark" aria-label="Japan Green Tea Time membership">
+            <span>JGT</span>
+            <small>LANGUAGE · CULTURE · DISCOVERY</small>
+          </div>
         </section>
+
         <section className="section membership-pricing" id="plans">
           <div className="eyebrow">Choose your membership</div>
-          <h2>One programme. Three learning levels.</h2>
-          <p className="sectionintro">Each level follows the same 28 themes, with a different depth of Japanese learning. Choose one level, or bring the complete programme together with Complete membership.</p>
-          <div className="jgt-plan-grid">
+          <h2>One complete learning experience.</h2>
+          <p className="sectionintro">Each membership follows the same original 28-theme programme. Choose one learning level, or bring the complete journey together with Complete membership.</p>
+          <div className="pricing-grid">
             {plans.map((plan) => (
-              <article className={plan.featured ? 'jgt-plan-card jgt-plan-featured' : 'jgt-plan-card'} key={plan.name}>
-                {plan.featured && <div className="jgt-plan-ribbon">Full access</div>}
+              <article className={plan.featured ? 'price-card price-card-featured' : 'price-card'} key={plan.name}>
+                {plan.featured && <div className="price-ribbon">Complete access</div>}
                 <div className="eyebrow">{plan.name}</div>
-                <h3>{plan.name}</h3>
+                <div className="price">{plan.price} <span>/ month</span></div>
                 <p>{plan.description}</p>
-                <div className="jgt-plan-price">{plan.price}<small> / month</small></div>
-                <p>{plan.access}</p>
-                <p>{plan.detail}</p>
+                <div className="price-note">{plan.access}. {plan.detail}</div>
                 <Link className="button" href={`/register?plan=${plan.name.toLowerCase()}`}>Choose {plan.name}</Link>
               </article>
             ))}
           </div>
-          <p className="sectionintro">Membership payments are not yet enabled. You can create an account and save your preferred plan; no payment will be taken until secure checkout is available.</p>
+          <p className="pricing-footnote">All memberships are recurring monthly subscriptions. Membership checkout is being prepared; no payment will be taken at this stage. You can register your account and save your preferred plan while secure checkout is being completed.</p>
         </section>
-        <section className="section membership-included">
-          <div className="eyebrow">Included in JGT</div>
-          <h2>A complete learning and culture experience.</h2>
-          <ul>{included.map((item) => <li key={item}>{item}</li>)}</ul>
+
+        <section className="section membership-includes">
+          <div className="eyebrow">Included in every membership</div>
+          <h2>Your complete JGT library.</h2>
+          <div className="benefit-grid">
+            {benefits.map((benefit, index) => (
+              <div className="benefit" key={benefit}><span>{String(index + 1).padStart(2, '0')}</span><p>{benefit}</p></div>
+            ))}
+          </div>
+        </section>
+
+        <section className="section membership-levels">
+          <div className="eyebrow">A path for every learner</div>
+          <h2>Start where you are.</h2>
+          <div className="level-grid">
+            <div><span>01</span><h3>Beginner</h3><p>Build confidence with essential vocabulary and everyday expressions.</p></div>
+            <div><span>02</span><h3>Intermediate</h3><p>Develop practical communication and express more complex thoughts.</p></div>
+            <div><span>03</span><h3>Advanced</h3><p>Refine fluency, nuance and understanding of context.</p></div>
+            <div><span>04</span><h3>Complete</h3><p>Explore all three learning levels across the full 28-theme programme.</p></div>
+          </div>
+          <p className="pricing-footnote">Learning pathways are designed to support practical communication and JLPT preparation. JGT is an independent learning resource and is not an official JLPT provider.</p>
+        </section>
+        <section className="membership-bottom">
+          <div className="eyebrow">Your Japanese journey begins here</div>
+          <h2>Learn a language.<br /><i>Feel a culture.</i></h2>
+          <Link className="button" href="/themes">Discover the 28 themes</Link>
         </section>
       </main>
     </Layout>
