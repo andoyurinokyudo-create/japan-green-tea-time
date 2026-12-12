@@ -7,6 +7,9 @@ import { createClient } from '../../lib/supabase/server';
 const allowedPlans = ['beginner', 'intermediate', 'advanced', 'complete', 'lifetime'];
 
 async function siteUrl() {
+  const configuredUrl = process.env.NEXT_PUBLIC_SITE_URL?.replace(/\\/+$/, '');
+  if (configuredUrl) return configuredUrl;
+
   const requestHeaders = await headers();
   const forwardedHost = requestHeaders.get('x-forwarded-host');
   const host = forwardedHost || requestHeaders.get('host');
@@ -14,7 +17,7 @@ async function siteUrl() {
   const protocol = forwardedProto || (host?.includes('localhost') ? 'http' : 'https');
   if (host) return `${protocol}://${host}`;
   if (process.env.VERCEL_URL) return `https://${process.env.VERCEL_URL}`;
-  return process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000';
+  return 'http://localhost:3000';
 }
 
 export async function signIn(formData: FormData) {
@@ -23,7 +26,12 @@ export async function signIn(formData: FormData) {
   if (!email || !password) redirect('/login?error=Please%20enter%20your%20email%20and%20password.');
   const supabase = await createClient();
   const { error } = await supabase.auth.signInWithPassword({ email, password });
-  if (error) redirect('/login?error=We%20could%20not%20sign%20you%20in.%20Check%20your%20details%20and%20try%20again.');
+  if (error) {
+    const message = error.code === 'email_not_confirmed' || error.message.toLowerCase().includes('email not confirmed')
+      ? 'Please confirm your email address before signing in. If the link has expired, request a new confirmation email below.'
+      : 'We could not sign you in. Check your details and try again.';
+    redirect(`/login?error=${encodeURIComponent(message)}`);
+  }
   redirect('/dashboard');
 }
 
@@ -42,9 +50,27 @@ export async function signUp(formData: FormData) {
       data: selectedPlan ? { selected_plan: selectedPlan } : {},
     },
   });
-  if (error) redirect('/register?error=We%20could%20not%20create%20your%20account.%20Please%20try%20again.');
+  if (error) {
+    const planQuery = selectedPlan ? `&plan=${selectedPlan}` : '';
+    redirect(`/register?error=${encodeURIComponent('We could not create your account. Please check your details and try again.')}${planQuery}`);
+  }
   if (data.session) redirect('/dashboard?welcome=1');
   redirect('/login?message=Please%20check%20your%20email%20to%20confirm%20your%20account%20before%20signing%20in.');
+}
+
+export async function resendSignupConfirmation(formData: FormData) {
+  const email = String(formData.get('email') || '').trim();
+  if (!email) redirect('/login?error=Please%20enter%20your%20email%20address.');
+  const supabase = await createClient();
+  const { error } = await supabase.auth.resend({
+    type: 'signup',
+    email,
+    options: { emailRedirectTo: (await siteUrl()) + '/auth/callback?next=/dashboard' },
+  });
+  if (error) {
+    redirect(`/login?error=${encodeURIComponent('The confirmation email could not be sent just now. Please wait before trying again.')}`);
+  }
+  redirect('/login?message=If%20your%20account%20is%20awaiting%20confirmation,%20a%20new%20email%20has%20been%20sent.%20Please%20check%20your%20inbox%20and%20spam%20folder.');
 }
 
 export async function requestPasswordReset(formData: FormData) {
