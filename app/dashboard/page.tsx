@@ -20,4 +20,5 @@ export default async function DashboardPage({ searchParams }: { searchParams: Pr
   return <Layout><main className="member-page"><PageHead eyebrow="Your JGT space" title="Your learning dashboard." description="A home for your membership, Japanese learning and progress." />
     {params.welcome && <p className="member-success">Your account is ready. Welcome to Japan Green Tea Time!</p>}
     <section className="dashboard-grid">
-      <article className="member-panel dashboard-card"><span className="member-kicker">ACCOUNT</span><h2>Welcome</h2><p>{user.email}</p><form action={signOut}><butto¶»§q«^
+      <article className="member-panel dashboard-card"><span className="member-kicker">ACCOUNT</span><h2>Welcome</h2><p>{user.email}</p><form action={signOut}><button className="member-text-button" type="submit">Sign out</button></form></article>
+      <article className="member-panel dashboard-card"><span className="member-kicker">MEMBERSHIP</span><h2>{active ? `${plan || 'JGT'} membership` : 'No active membership yet'}</h2><p>{active ? 'Your membership is active. Your learning access will appear here.' : 'Your account is ready. When you purchase a membership, your plan and access will be connected here.'}</p><Link className="member-inline-link" href="/mem...[truncated]
