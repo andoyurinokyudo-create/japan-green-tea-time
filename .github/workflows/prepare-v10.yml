@@ -3,6 +3,9 @@ name: Prepare JGT V10 Preview
 
 on:
   workflow_dispatch:
+  push:
+    branches:
+      - andoyurinokyudo-create-patch-1
 
 permissions:
   contents: write
