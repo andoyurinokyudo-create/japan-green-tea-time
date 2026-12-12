@@ -1,0 +1,2 @@
+import {Layout,PageHead} from '../../components/Site';
+export default function Page(){return <Layout><PageHead eyebrow="Listen" title="Music Set List" description="The songs and sounds connected to Japan Green Tea Time."/><article className="content"><h2>Music Set List</h2><p>A curated set list for the music that shapes the atmosphere of the project. Individual track details and links should be added from the original set list.</p></article></Layout>}

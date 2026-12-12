@@ -1,0 +1,379 @@
+export const siteData = {
+  "themes": [
+    {
+      "day": 1,
+      "romanji": "Tabemono",
+      "japanese": "食べ物",
+      "title": "Food",
+      "category": "Food & Drink",
+      "action_jp": "食べる",
+      "action_romaji": "Taberu",
+      "youtubeUrl": "https://youtu.be/viQPExRmxdk?is=hvtULi8kANVcbFzJ",
+      "youtubeLabel": "Day 1 — Tabemono: featured Japanese video",
+      "youtubeVideos": [
+        { "url": "https://youtu.be/viQPExRmxdk?is=hvtULi8kANVcbFzJ", "label": "Tabemono — Featured video 1" },
+        { "url": "https://youtu.be/DX_vfm7_M_o?is=72AqCt4BfUaCKTrD", "label": "Tabemono — Featured video 2" }
+      ]
+    },
+    {
+      "day": 2,
+      "romanji": "Nomimono",
+      "japanese": "飲み物",
+      "title": "Drinks",
+      "category": "Food & Drink",
+      "action_jp": "飲む",
+      "action_romaji": "Nomu",
+      "youtubeUrl": "",
+      "youtubeLabel": ""
+    },
+    {
+      "day": 3,
+      "romanji": "Asagohan to Pan",
+      "japanese": "朝ごはんとパン",
+      "title": "Breakfast & Bread",
+      "category": "Food & Drink",
+      "action_jp": "作る・匂う",
+      "action_romaji": "Tsukuru / Niou",
+      "youtubeUrl": "",
+      "youtubeLabel": ""
+    },
+    {
+      "day": 4,
+      "romanji": "Konbini to Okashi",
+      "japanese": "コンビニとお菓子",
+      "title": "Convenience Stores & Sweets",
+      "category": "Food & Drink",
+      "action_jp": "お菓子",
+      "action_romaji": "Okashi",
+      "youtubeUrl": "",
+      "youtubeLabel": ""
+    },
+    {
+      "day": 5,
+      "romanji": "Karaoke to Uta",
+      "japanese": "カラオケと歌",
+      "title": "Karaoke & Songs",
+      "category": "Entertainment",
+      "action_jp": "歌う",
+      "action_romaji": "Utau",
+      "youtubeUrl": "",
+      "youtubeLabel": ""
+    },
+    {
+      "day": 6,
+      "romanji": "Tohoku",
+      "japanese": "東北",
+      "title": "Tohoku",
+      "category": "Tourism",
+      "action_jp": "向かう",
+      "action_romaji": "Mukau",
+      "youtubeUrl": "",
+      "youtubeLabel": ""
+    },
+    {
+      "day": 7,
+      "romanji": "Fuji-san",
+      "japanese": "富士山",
+      "title": "Mount Fuji",
+      "category": "Tourism",
+      "action_jp": "登る",
+      "action_romaji": "Noboru",
+      "youtubeUrl": "",
+      "youtubeLabel": ""
+    },
+    {
+      "day": 8,
+      "romanji": "Kansai",
+      "japanese": "関西",
+      "title": "Kansai",
+      "category": "Tourism",
+      "action_jp": "旅行する",
+      "action_romaji": "Ryokousuru",
+      "youtubeUrl": "",
+      "youtubeLabel": ""
+    },
+    {
+      "day": 9,
+      "romanji": "Kanji",
+      "japanese": "漢字",
+      "title": "Kanji",
+      "category": "Culture",
+      "action_jp": "書く",
+      "action_romaji": "Kaku",
+      "youtubeUrl": "",
+      "youtubeLabel": ""
+    },
+    {
+      "day": 10,
+      "romanji": "Reigi",
+      "japanese": "礼儀",
+      "title": "Manners & Etiquette",
+      "category": "Culture",
+      "action_jp": "謝る",
+      "action_romaji": "Ayamaru",
+      "youtubeUrl": "",
+      "youtubeLabel": ""
+    },
+    {
+      "day": 11,
+      "romanji": "Owarai",
+      "japanese": "お笑い",
+      "title": "Japanese Comedy",
+      "category": "Entertainment",
+      "action_jp": "笑う",
+      "action_romaji": "Warau",
+      "youtubeUrl": "",
+      "youtubeLabel": ""
+    },
+    {
+      "day": 12,
+      "romanji": "Shinkansen / Densha",
+      "japanese": "新幹線・電車",
+      "title": "Bullet Trains & Trains",
+      "category": "Tourism",
+      "action_jp": "乗る",
+      "action_romaji": "Noru",
+      "youtubeUrl": "",
+      "youtubeLabel": ""
+    },
+    {
+      "day": 13,
+      "romanji": "Kaisha",
+      "japanese": "会社",
+      "title": "Companies & Work",
+      "category": "Culture",
+      "action_jp": "働く",
+      "action_romaji": "Hataraku",
+      "youtubeUrl": "",
+      "youtubeLabel": ""
+    },
+    {
+      "day": 14,
+      "romanji": "Rekishi",
+      "japanese": "歴史",
+      "title": "History",
+      "category": "Culture",
+      "action_jp": "学ぶ",
+      "action_romaji": "Manabu",
+      "youtubeUrl": "",
+      "youtubeLabel": ""
+    },
+    {
+      "day": 15,
+      "romanji": "Onsen",
+      "japanese": "温泉",
+      "title": "Hot Springs",
+      "category": "Health & Fitness",
+      "action_jp": "入る",
+      "action_romaji": "Hairu",
+      "youtubeUrl": "",
+      "youtubeLabel": ""
+    },
+    {
+      "day": 16,
+      "romanji": "Kouun",
+      "japanese": "幸運",
+      "title": "Good Fortune",
+      "category": "Culture",
+      "action_jp": "呼ぶ",
+      "action_romaji": "Yobu",
+      "youtubeUrl": "",
+      "youtubeLabel": ""
+    },
+    {
+      "day": 17,
+      "romanji": "Fuku to Furugi to Kimono",
+      "japanese": "服と古着と着物",
+      "title": "Clothing, Vintage & Kimono",
+      "category": "Beauty",
+      "action_jp": "着る",
+      "action_romaji": "Kiru",
+      "youtubeUrl": "",
+      "youtubeLabel": ""
+    },
+    {
+      "day": 18,
+      "romanji": "Kosui",
+      "japanese": "香水",
+      "title": "Perfume",
+      "category": "Beauty",
+      "action_jp": "嗅ぐ",
+      "action_romaji": "Kagu",
+      "youtubeUrl": "",
+      "youtubeLabel": ""
+    },
+    {
+      "day": 19,
+      "romanji": "Matsuri",
+      "japanese": "祭り",
+      "title": "Festivals",
+      "category": "Culture",
+      "action_jp": "まくる",
+      "action_romaji": "Makuru",
+      "youtubeUrl": "",
+      "youtubeLabel": ""
+    },
+    {
+      "day": 20,
+      "romanji": "Eiga",
+      "japanese": "映画",
+      "title": "Movies",
+      "category": "Entertainment",
+      "action_jp": "鑑賞する",
+      "action_romaji": "Kanshosuru",
+      "youtubeUrl": "",
+      "youtubeLabel": ""
+    },
+    {
+      "day": 21,
+      "romanji": "Takarakuji",
+      "japanese": "宝くじ",
+      "title": "Lottery",
+      "category": "Entertainment",
+      "action_jp": "賭ける",
+      "action_romaji": "Kakeru",
+      "youtubeUrl": "",
+      "youtubeLabel": ""
+    },
+    {
+      "day": 22,
+      "romanji": "News",
+      "japanese": "ニュース",
+      "title": "News",
+      "category": "Culture",
+      "action_jp": "読む",
+      "action_romaji": "Yomu",
+      "youtubeUrl": "",
+      "youtubeLabel": ""
+    },
+    {
+      "day": 23,
+      "romanji": "Natsuasobi",
+      "japanese": "夏遊び",
+      "title": "Summer Activities",
+      "category": "Health & Fitness",
+      "action_jp": "てる（あつい）",
+      "action_romaji": "Teru (Atsui)",
+      "youtubeUrl": "",
+      "youtubeLabel": ""
+    },
+    {
+      "day": 24,
+      "romanji": "Asobigokoro",
+      "japanese": "遊び心",
+      "title": "Playfulness",
+      "category": "Culture",
+      "action_jp": "回る",
+      "action_romaji": "Mawaru",
+      "youtubeUrl": "",
+      "youtubeLabel": ""
+    },
+    {
+      "day": 25,
+      "romanji": "Geemu / Hyakunin Isshu",
+      "japanese": "ゲーム・百人一首",
+      "title": "Games & Traditional Poetry",
+      "category": "Entertainment",
+      "action_jp": "集める",
+      "action_romaji": "Atsumeru",
+      "youtubeUrl": "",
+      "youtubeLabel": ""
+    },
+    {
+      "day": 26,
+      "romanji": "Ghibli",
+      "japanese": "ジブリ",
+      "title": "Studio Ghibli",
+      "category": "Entertainment",
+      "action_jp": "歩く",
+      "action_romaji": "Aruku",
+      "youtubeUrl": "",
+      "youtubeLabel": ""
+    },
+    {
+      "day": 27,
+      "romanji": "Kenkou",
+      "japanese": "健康",
+      "title": "Health",
+      "category": "Health & Fitness",
+      "action_jp": "生活する",
+      "action_romaji": "Seikatsusuru",
+      "youtubeUrl": "",
+      "youtubeLabel": ""
+    },
+    {
+      "day": 28,
+      "romanji": "Sports",
+      "japanese": "スポーツ",
+      "title": "Sports",
+      "category": "Health & Fitness",
+      "action_jp": "運動する",
+      "action_romaji": "Undousuru",
+      "youtubeUrl": "",
+      "youtubeLabel": ""
+    }
+  ],
+  "categories": [
+    "Food & Drink",
+    "Tourism",
+    "Culture",
+    "Beauty",
+    "Entertainment",
+    "Health & Fitness"
+  ],
+  "additional": [
+    { "title": "Sake", "japanese": "酒", "category": "Food & Drink", "action": "Shikousuru" },
+    { "title": "Kyushu / Okinawa", "japanese": "九州・沖縄", "category": "Tourism", "action": "Hairu" },
+    { "title": "Shodo / Aiueo", "japanese": "書道・あいうえお", "category": "Culture", "action": "Shiru" },
+    { "title": "Gekijou", "japanese": "劇場", "category": "Culture", "action": "Tazuneru" },
+    { "title": "Cosme", "japanese": "コスメ", "category": "Beauty", "action": "Keshosuru" },
+    { "title": "Anime / Comicon", "japanese": "アニメ・コミコン", "category": "Entertainment", "action": "Miru" },
+    { "title": "Yukiasobi", "japanese": "雪遊び", "category": "Entertainment", "action": "Furu (Samui)" },
+    { "title": "Kazoku", "japanese": "家族", "category": "Entertainment", "action": "Omou" },
+    { "title": "Hatsumei (Inspiration)", "japanese": "発明", "category": "+α", "action": "Kangaeru" }
+  ],
+  "episodes": [
+    {
+      "title": "Japan Green Tea Time",
+      "label": "Introduction",
+      "duration": "11 min",
+      "day": null,
+      "url": "https://www.spreaker.com/show/japan-green-tea-time--7078992"
+    },
+    {
+      "title": "Scratch Japanese Learning for Beginners",
+      "label": "Beginner Japanese",
+      "duration": "14 min",
+      "day": null,
+      "url": "https://www.spreaker.com/show/japan-green-tea-time--7078992"
+    },
+    {
+      "title": "Food / Tabemono",
+      "label": "Day 1",
+      "duration": "12 min",
+      "day": 1,
+      "url": "https://www.spreaker.com/show/japan-green-tea-time--7078992"
+    },
+    {
+      "title": "Tourism / Ryokousuru",
+      "label": "Travel",
+      "duration": "11 min",
+      "day": null,
+      "url": "https://www.spreaker.com/show/japan-green-tea-time--7078992"
+    },
+    {
+      "title": "Colors and Weather – Theme Song: Mizuiro no Ame",
+      "label": "Music & learning",
+      "duration": "7 min",
+      "day": null,
+      "url": "https://www.spreaker.com/show/japan-green-tea-time--7078992"
+    },
+    {
+      "title": "Asagohan to Pan",
+      "label": "Day 3",
+      "duration": "8 min",
+      "day": 3,
+      "url": "https://www.spreaker.com/show/japan-green-tea-time--7078992"
+    }
+  ]
+} as const;

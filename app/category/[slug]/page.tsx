@@ -1,0 +1,4 @@
+import Link from 'next/link';import {notFound} from 'next/navigation';import {Layout,PageHead} from '../../../components/Site';import {siteData} from '../../../data/site';
+const slugify=(s:string)=>s.toLowerCase().replaceAll(' ','-').replace('&','and');
+export function generateStaticParams(){return siteData.categories.map(c=>({slug:slugify(c)}))}
+export default async function Category({params}:{params:Promise<{slug:string}>}){const {slug}=await params;const category=siteData.categories.find(c=>slugify(c)===slug);if(!category)notFound();const themes=siteData.themes.filter(t=>t.category===category);return <Layout><PageHead eyebrow="Explore Japan" title={category} description={`Themes from the Japan Green Tea Time 28-day collection: ${category}.`}/><div className="grid">{themes.map(t=><Link className="tile" href={`/episodes/${t.day}`} key={t.day}><small>Day {t.day}</small><h3>{t.title}</h3><p>{t.romanji} · {t.japanese}</p></Link>)}</div></Layout>}
