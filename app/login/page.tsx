@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { signIn } from '../actions/auth';
+import { signIn, requestPasswordReset } from '../actions/auth';
 import { Layout, PageHead } from '../../components/Site';
 
 export default async function LoginPage({ searchParams }: { searchParams: Promise<{ error?: string; message?: string }> }) {
@@ -13,6 +13,7 @@ export default async function LoginPage({ searchParams }: { searchParams: Promis
         <label>Password<input name="password" type="password" autoComplete="current-password" required /></label>
         <button className="member-submit" type="submit">Sign in</button>
       </form>
+      <details className="member-password-reset"><summary>Forgot your password?</summary><form action={requestPasswordReset} className="member-form"><label>Email address<input name="email" type="email" autoComplete="email" required /></label><button className="member-submit" type="submit">Send password reset email</button></form></details>
       <p className="member-switch">New to JGT? <Link href="/register">Create an account</Link></p>
     </section>
   </main></Layout>;
