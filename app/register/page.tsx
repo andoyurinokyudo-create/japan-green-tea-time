@@ -7,6 +7,7 @@ const planDetails: Record<string, { name: string; price: string; access: string 
   intermediate: { name: 'Intermediate', price: '£20/month', access: 'All 28 themes at Intermediate level' },
   advanced: { name: 'Advanced', price: '£20/month', access: 'All 28 themes at Advanced level' },
   complete: { name: 'Complete', price: '£50/month', access: 'All 28 themes across Beginner, Intermediate and Advanced' },
+  lifetime: { name: 'Lifetime', price: '£300 one-time', access: 'Permanent access to all 28 themes across all three learning levels' },
 };
 
 export default async function RegisterPage({ searchParams }: { searchParams: Promise<{ error?: string; plan?: string }> }) {
@@ -23,7 +24,7 @@ export default async function RegisterPage({ searchParams }: { searchParams: Pro
         <button className="member-submit" type="submit">Create account</button>
       </form>
       <p className="member-switch">Already have an account? <Link href="/login">Sign in</Link></p>
-      <p className="member-terms">Creating an account does not start a paid subscription. Your selected plan is saved as a preference only; paid access begins after checkout is completed and verified.</p>
+      <p className="member-terms">Creating an account does not start a paid subscription. Your selected plan is saved as a preference only; paid access begins only after checkout is completed and verified. Lifetime is a one-time £300 payment, not a subscription.</p>
     </section>
   </main></Layout>;
 }
