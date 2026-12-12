@@ -21,4 +21,8 @@ export default async function DashboardPage({ searchParams }: { searchParams: Pr
     {params.welcome && <p className="member-success">Your account is ready. Welcome to Japan Green Tea Time!</p>}
     <section className="dashboard-grid">
       <article className="member-panel dashboard-card"><span className="member-kicker">ACCOUNT</span><h2>Welcome</h2><p>{user.email}</p><form action={signOut}><button className="member-text-button" type="submit">Sign out</button></form></article>
-      <article className="member-panel dashboard-card"><span className="member-kicker">MEMBERSHIP</span><h2>{active ? `${plan || 'JGT'} membership` : 'No active membership yet'}</h2><p>{active ? 'Your membership is active. Your learning access will appear here.' : 'Your account is ready. When you purchase a membership, your plan and access will be connected here.'}</p><Link className="member-inline-link" href="/mem...[truncated]
+      <article className="member-panel dashboard-card"><span className="member-kicker">MEMBERSHIP</span><h2>{active ? `${plan || 'JGT'} membership` : 'No active membership yet'}</h2><p>{active ? 'Your membership is active. Your learning access will appear here.' : 'Your account is ready. When you purchase a membership, your plan and access will be connected here.'}</p><Link className="member-inline-link" href="/membership">View membership plans</Link></article>
+    </section>
+    <section className="member-panel dashboard-learning"><span className="member-kicker">THE 28-THEME JOURNEY</span><h2>Keep discovering Japan.</h2><p>Explore the public JGT themes while your member learning area is being prepared. Paid lesson access will be enabled when your membership is confirmed.</p><Link className="member-submit member-link-button" href="/themes">Explore the 28 themes</Link></section>
+  </main></Layout>;
+}
