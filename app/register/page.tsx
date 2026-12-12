@@ -20,4 +20,10 @@ export default async function RegisterPage({ searchParams }: { searchParams: Pro
         {selectedPlan && <input type="hidden" name="plan" value={params.plan} />}
         <label>Email address<input name="email" type="email" autoComplete="email" required /></label>
         <label>Password<input name="password" type="password" autoComplete="new-password" minLength={8} required /><small>Use at least 8 characters.</small></label>
-        <button classNam...[truncated]
+        <button className="member-submit" type="submit">Create account</button>
+      </form>
+      <p className="member-switch">Already have an account? <Link href="/login">Sign in</Link></p>
+      <p className="member-terms">Creating an account does not start a paid subscription. Your selected plan is saved as a preference only; paid access begins after checkout is completed and verified.</p>
+    </section>
+  </main></Layout>;
+}
