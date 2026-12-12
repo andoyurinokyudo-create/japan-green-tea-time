@@ -37,4 +37,16 @@ const included = [
   'The original 28-theme Japanese learning programme',
   'Level-specific learning depth for the same theme sequence',
   'Yurino and native-speaker audio as lessons become available',
-  'Vocabulary, grammar, lis¶»§q«^
+  'Vocabulary, grammar, listening, speaking and reading practice',
+  'Quizzes, revision activities and learning progress tools as they are released',
+  'Japanese culture, music, books, food and travel discoveries',
+];
+
+export default function Membership() {
+  return (
+    <Layout>
+      <main>
+        <PageHead
+          eyebrow="Learn with JGT Â· Membership"
+          title="A little more Japan, every day."
+          description="A thoughtful Japanese learning membership shaped by language, music, food, travel and the culture...[truncated]
