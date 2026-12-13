@@ -207,3 +207,10 @@ Karaoke is often enjoyed in private rooms, where groups can choose songs and tak
 - [ ] Check permissions before using music recordings, lyrics, videos or commercial artwork.
 - [ ] Add Yurino's original audio and verified native-speaker audio where supplied.
 - [ ] Obtain user review before member-facing publication.
+
+## JGT audio & video references
+
+- Uta to Karaoke theme video: https://youtu.be/0lR1VoxSttY?si=pUu-s562Xl8rPgtR
+- Official JGT podcast feed (no individual Day 5 episode URL verified in the audit): [Japan Green Tea Time on Spreaker](https://www.spreaker.com/podcast/japan-green-tea-time--7078992)
+- Original singing-theme source: https://sites.google.com/view/yuririyiuiui/musica-2/entertainment/sing
+
