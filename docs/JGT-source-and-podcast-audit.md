@@ -438,3 +438,11 @@ User-provided side-episode source:
 https://sites.google.com/view/yuririyiuiui/musica-2/entertainment/amusement/anime?authuser=0
 
 Record this as a standalone supplementary Anime / Comics feature, outside the 28 core programme days. Keep it distinct from Day 26 Studio Ghibli & Japanese Animation, while allowing relevant cross-links between the features. The exact URL was checked with the browser reader on 14 December 2026 but returned an internal/access error; a searchable copy of this specific page was not found in this attempt. Its visible text, embedded media and images remain unverified.
+
+
+### Day 21 source URL update (14 December 2026)
+
+User-provided Day 21 source:
+https://sites.google.com/view/tgyhun-/gambling
+
+Record this as the original Day 21 Takarakuji / Gambling (宝くじ・ギャンブル) source. Preserve the existing Day 21 theme and the user's original page as a source for cultural/linguistic treatment; do not turn it into encouragement or instructions for gambling. The exact URL was checked with the browser reader on 14 December 2026 but was inaccessible; its visible text, embedded media and images have not been verified.
