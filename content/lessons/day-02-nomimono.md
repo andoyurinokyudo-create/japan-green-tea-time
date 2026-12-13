@@ -66,6 +66,11 @@ C. 温かい水です。
 
 **Answer:** A. 冷たいお茶をください。
 
+**Feedback**
+- **A — 冷たいお茶をください:** means “A cold tea, please”; 冷たい describes the drink and をください makes a polite request.
+- **B — お茶が好きです:** means “I like tea”; it expresses a preference rather than ordering a drink.
+- **C — 温かい水です:** means “It is warm water”; it neither asks for tea nor describes a cold drink.
+
 ### Intermediate — Explain preferences and compare drinks
 
 **Can-do goal:** Explain why you choose a drink and compare two options.
