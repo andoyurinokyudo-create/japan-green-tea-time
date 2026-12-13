@@ -95,7 +95,11 @@ This waka expresses a season and aspects of nature.
 **2.** What is a 読み手? A. Reciter B. Ticket seller C. Referee  
 **3.** What does 上の句 refer to? A. Upper part of a poem B. Game board C. Final score
 
-**Answers:** 1—B, 100 poems. 2—A, the person who reads or recites. 3—A, the upper part of the poem.
+**Answers with feedback:**
+
+1. **B — 100 poems.** 百人一首 is the anthology of one hundred waka poems. 50 and 365 are not the number in this collection.
+2. **A — Reciter.** 読み手 (よみて) is the person who reads or recites the poem aloud. A ticket seller and referee have different roles.
+3. **A — Upper part of a poem.** 上の句 (かみのく) is the opening portion of a waka; 下の句 (しものく) is the lower/final portion.
 
 ## Cultural note
 
