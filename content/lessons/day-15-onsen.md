@@ -119,6 +119,7 @@ Bathing customs and facility policies are not identical everywhere. Some places 
 ## JGT audio & video references
 
 - Main Day 15 Onsen video: https://youtu.be/kzZ6KXDM1RI?si=XPY5dI7SHqQvo8lt
+- Related everyday-bathing feature: Ofuro (お風呂) video: https://youtu.be/SB_5V27mWKk?si=WGjf7VgsUQcMbDVg (supplementary; distinct from hot-spring culture).
 - Cross-link to Day 11: its second video (https://youtu.be/UcqfxF-cJOo?si=69U3yOg6v6TOzI73) is also connected to Onsen while remaining assigned to Day 11.
 - Official JGT podcast feed: [Japan Green Tea Time on Spreaker](https://www.spreaker.com/podcast/japan-green-tea-time--7078992)
 
