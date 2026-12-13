@@ -510,3 +510,11 @@ User-provided Day 22 Google Sites editor URL:
 https://sites.google.com/d/13CpiHwnCxQfyI92SBYMuTdt6obISOqD9/p/1ih70UfrHL7gq8LIQcN-7YAFHXdGmsUVx/edit
 
 Record this as an additional original source for Day 22 News & Media Literacy. This is an editor-style URL; its lesson content is not verified from the link, and it should not be assumed to be a public/published page. Keep the previously recorded Day 22 source URLs, including the editor URL also associated with Day 24.
+
+
+### Day 26 source URL update (14 December 2026)
+
+User-provided Day 26 source:
+https://sites.google.com/view/yuririyiuiui?usp=sharing
+
+Record this as the original Day 26 Studio Ghibli & Japanese Animation source, matching the existing Day 26 lesson theme. The exact URL was checked with the browser reader on 14 December 2026 but was inaccessible; its visible text, embedded media and images have not been verified. Do not treat the access error as evidence that the page has been deleted.
