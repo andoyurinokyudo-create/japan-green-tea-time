@@ -33,8 +33,8 @@ The following exact URLs were recovered from the user's earlier messages and are
 | 2A | Drinks / Nomimono | https://sites.google.com/view/food-order-retaurant-japanese/drinks | Retrieved successfully on 14 December 2026; page text inspected |
 
 | 2B | How to Order Sake in Japanese / Nihonshu | https://sites.google.com/view/how-to-order-sake-in-japanese?usp=sharing | Retrieved successfully on 14 December 2026; page text inspected; supplementary Day 2 lesson |
-| 3 | Breakfast & Bakeries | https://sites.google.com/view/ppppppppaasn/bakery | URL recovered; page content inaccessible to reader |
-| 12 | Trains / Densha | https://sites.google.com/view/kolplp/trains | URL recovered; page content inaccessible to reader |
+| 3A | Breakfast & Bakeries (Asagohan to Pan) — main site | https://sites.google.com/view/ppppppppaasn?usp=sharing | URL supplied by user on 14 December 2026; direct browser retrieval unavailable |
+| 3B | Breakfast & Bakeries — bakery page | https://sites.google.com/view/ppppppppaasn/bakery | Earlier user-provided URL; direct browser retrieval unavailable |\n| 12 | Trains / Densha | https://sites.google.com/view/kolplp/trains | URL recovered; page content inaccessible to reader |
 | 13 | Kaisha / Office | https://sites.google.com/view/jikmujp/office | URL recovered; page content inaccessible to reader |
 | 14 | Rekishi / History | https://sites.google.com/view/remishiop/history | URL recovered; page content inaccessible to reader |
 | 15 | Onsen | https://sites.google.com/view/kom-yuky/onsen | URL recovered; page content inaccessible to reader |
@@ -145,3 +145,14 @@ Source: https://sites.google.com/view/how-to-order-sake-in-japanese?usp=sharing
 - The browser extraction exposes visible page text but not the actual embedded YouTube video contents, full-size image files, or any content hidden inside embedded frames. Those assets still require separate verification before transfer.
 - These are retrieved source observations, not yet evidence that all source content has been migrated into the lesson Markdown drafts.
 
+
+
+### Day 3 source URL update (14 December 2026)
+
+The user has now supplied the main site URL for Day 3:
+https://sites.google.com/view/ppppppppaasn?usp=sharing
+
+Keep this alongside the previously supplied bakery subpage:
+https://sites.google.com/view/ppppppppaasn/bakery
+
+Both URLs were retried in the browser reader on 14 December 2026 and returned an inaccessible response. The main URL should not replace or overwrite the bakery subpage URL; treat both as source pages within the Day 3 theme. No new original page text or embedded assets could be verified in this retrieval attempt.
