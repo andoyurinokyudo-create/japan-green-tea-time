@@ -93,8 +93,21 @@ Use the matching JGT podcast episode and any original audio or video supplied fo
 **2.** Which phrase means “according to…”? A. ～によると B. ～ながら C. ～てもいい  
 **3.** What is a responsible next step when a claim is unverified? A. Share it as fact B. Check reliable independent sources C. Remove its publication date
 
-**Answers:** 1—A, source. 2—A, ～によると attributes information. 3—B, compare reliable sources and check dates and evidence.
+**Answers and detailed feedback**
 
+**1. A — Source.** 出典（しゅってん）identifies where information, a quotation or data came from. Opinion is 意見（いけん）; headline is 見出し（みだし）.
+
+**2. A — ～によると.** This attributes information to a source: **報道によると** means “according to reports”. ～ながら means “while”; ～てもいい asks permission.
+
+**3. B — Check reliable independent sources.** An unverified claim should not be shared as fact. Check the original source, publication date, evidence and independent corroboration; deleting the date or reposting without verification does not establish accuracy.
+
+### Advanced natural expression — reporting claims with attribution
+
+**報道によると、関係機関が現在、事実関係を確認しているということです。**  
+*Hōdō ni yoru to, kankei kikan ga genzai, jijitsu kankei o kakunin shite iru to iu koto desu.*  
+“According to reports, the relevant authorities are currently checking the facts.”
+
+**～によると** attributes a claim; **～ということです** reports information indirectly. Attribution does not itself prove a claim, so learners should still check the source and corroborating evidence.
 ## Cultural note
 
 News outlets, commentary programmes and social-media posts have different purposes and editorial standards. Check publication dates, original sources, corrections and independent corroboration. A headline may simplify or frame a story; read beyond it. Do not use this lesson to label a report false without evidence.
