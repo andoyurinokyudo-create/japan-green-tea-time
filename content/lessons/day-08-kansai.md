@@ -68,6 +68,13 @@ C. が
 
 **Answer:** A. で.
 
+**Feedback**
+- **A — で:** marks the place where an action takes place, as in 大阪で食べます (“eat in Osaka”).
+- **B — を:** usually marks a direct object, such as たこ焼きを食べます (“eat takoyaki”).
+- **C — が:** marks a subject or focus; it does not normally mark the location of an action.
+
+**Answer:** A. で.
+
 ### Intermediate — Compare destinations and plan a route
 
 **Can-do goal:** Compare two cities, explain your preferences and describe a simple travel route.
@@ -117,6 +124,13 @@ Which phrase means “I plan to visit both Kyoto and Osaka”?
 A. 京都と大阪の両方に行く予定です。  
 B. 京都か大阪を食べます。  
 C. 京都と大阪がありません。
+
+**Answer:** A. 京都と大阪の両方に行く予定です。
+
+**Feedback**
+- **A:** means “I plan to go to both Kyoto and Osaka”; 両方 means “both”, に marks the destination, and 予定です expresses a plan.
+- **B:** combines “Kyoto or Osaka” with 食べます (“eat”), so it does not express visiting both cities.
+- **C:** means that Kyoto and Osaka are not present / do not exist in the relevant context; it is not a travel plan.
 
 **Answer:** A.
 
@@ -168,6 +182,13 @@ A. 名所だけでなく、地域の日常生活にも
 B. 名所しか、地域の日常生活  
 C. 名所まで、地域の日常生活を
 
+**Answer:** A. 名所だけでなく、地域の日常生活にも.
+
+**Feedback**
+- **A — だけでなく～にも:** means “not only … but also …”; it correctly links famous sights with everyday local life.
+- **B — しか:** means “only” and normally needs a negative predicate; it cannot create the requested “not only…but also” contrast here.
+- **C — まで:** means “up to / as far as”; it does not express the additive contrast in the English prompt.
+
 **Answer:** A.
 
 ## Listen and experience
@@ -189,6 +210,14 @@ Plan a day that includes two Kansai destinations. Explain where you will go, how
 
 Kansai includes many local identities and speech varieties. The term “Kansai dialect” is a broad label, not one identical way of speaking. Standard Japanese is widely useful for visitors, while local expressions can add colour and connection when learned respectfully and in context.
 
+
+### Advanced natural expression — describing a place's distinctive character
+
+**大阪ならではの食文化を、地元の人との会話を通して知ることができます。**  
+*Ōsaka narade wa no shokubunka o, jimoto no hito to no kaiwa o tōshite shiru koto ga dekimasu.*  
+“You can learn about Osaka's distinctive food culture through conversations with local people.”
+
+**～ならではの** means “distinctive to / uniquely characteristic of”. It is more specific than simply saying **大阪の** (“Osaka's”) and works well when discussing local identity without implying that every resident shares one view.
 ## Six-step JGT learning journey
 
 1. **Discover** the theme and original JGT material.
