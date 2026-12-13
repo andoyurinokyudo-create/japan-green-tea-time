@@ -123,4 +123,6 @@ Summer heat can be dangerous, especially during prolonged outdoor activity. Chec
 - Summer activities video 3: https://youtu.be/vEVq_Bx7_KY?si=NvlSAIDF3YKw2Q1E
 - Official JGT podcast feed (no individual Day 23 episode URL verified in the audit): [Japan Green Tea Time on Spreaker](https://www.spreaker.com/podcast/japan-green-tea-time--7078992)
 - Cross-link supplementary Yuki / winter activities material for seasonal comparison; keep summer and winter lessons distinct.
+- Yuki video 1: https://youtu.be/1wxTksLZ1Mw?si=byZJhydtsBd4-ldm
+- Yuki video 2: https://youtu.be/o5Z-DWwSrMY?si=hvzIILOS0j5oc9R8
 
