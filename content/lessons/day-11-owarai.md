@@ -118,3 +118,12 @@ Manzai commonly features a duo with contrasting roles and rapid exchanges; rakug
 - [ ] Add Yurino's original audio and verified native-speaker audio where supplied.
 - [ ] Expand the quiz with listening, matching and scenario questions.
 - [ ] User review before member-facing publication.
+
+## JGT audio & video references
+
+- Main Day 11 video: https://youtu.be/JKhw0CKEhMk?si=t6USOuC577gMBqbY
+- Additional Day 11 video: https://youtu.be/UcqfxF-cJOo?si=69U3yOg6v6TOzI73
+- Video 2 remains part of Day 11 and is also cross-linked to Day 15 Onsen.
+- Podcast: [Day 8 — Owarai / Kansai](https://music.amazon.co.jp/podcasts/61e3f442-f6ac-49d3-b613-3e9b29bf3823/episodes/6270c74c-bec3-4699-b07b-82573af8a5d7/japan-green-tea-time-day-8--owarai-kansai) — use the Owarai / comedy portion here as well as the Kansai portion on Day 8.
+- Official JGT podcast feed: [Japan Green Tea Time on Spreaker](https://www.spreaker.com/podcast/japan-green-tea-time--7078992)
+
