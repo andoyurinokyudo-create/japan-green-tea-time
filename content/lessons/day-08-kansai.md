@@ -206,3 +206,11 @@ Kansai includes many local identities and speech varieties. The term “Kansai d
 - [ ] Add Yurino's original audio and verified native-speaker audio where supplied.
 - [ ] Check current transport details before publishing an itinerary.
 - [ ] Obtain user review before member-facing publication.
+
+## JGT audio & video references
+
+- Main Day 8 Kansai video: https://youtu.be/H0yHKc3LdAE?si=vWayXucVYJAgDUtr
+- Podcast: [Day 8 — Owarai / Kansai](https://music.amazon.co.jp/podcasts/61e3f442-f6ac-49d3-b613-3e9b29bf3823/episodes/6270c74c-bec3-4699-b07b-82573af8a5d7/japan-green-tea-time-day-8--owarai-kansai)
+- Official JGT podcast feed: [Japan Green Tea Time on Spreaker](https://www.spreaker.com/podcast/japan-green-tea-time--7078992)
+- Owner's content split: use the Kansai portion for Day 8; cross-link the Owarai / comedy portion to Day 11. Do not move the whole episode out of Day 8.
+
