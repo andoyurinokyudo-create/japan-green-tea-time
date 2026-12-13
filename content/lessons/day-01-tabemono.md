@@ -421,3 +421,17 @@ Use this as the proposed content model: learning goals, vocabulary, useful phras
 - Podcast episode: [Episode 1 — Food / Tabemono](https://music.amazon.co.jp/podcasts/61e3f442-f6ac-49d3-b613-3e9b29bf3823/episodes/176f4837-aa3e-4e43-8224-4cba52328086/japan-green-tea-time-episode-1-food-tabemono)
 - Official JGT podcast feed: [Japan Green Tea Time on Spreaker](https://www.spreaker.com/podcast/japan-green-tea-time--7078992)
 
+## Source-verified elements to preserve from the original Day 1 page
+
+The visible original page was retrieved and inspected. Keep these elements in the lesson when the draft is refined:
+
+- Original page title: “How to Order Food & Restaurant Manners in Japanese”.
+- Day identity: Tabemono (食べ物); action word: Taberu (食べる).
+- Featured song: “Joyful” by Ikimonogakari.
+- Commercial/cultural reference: a Pocky commercial; the page also mentions Pocky availability at convenience stores, Don Quijote and local supermarkets.
+- Original expression: 食欲全開 (shokuyoku zenkai). The retrieved page text cuts off before its explanation is complete, so do not invent the missing source gloss.
+- Preserve the original practical restaurant sequence: calling staff, asking to order, requesting water, pointing to a menu item, saying いただきます, and asking for the bill.
+- Retain the source's copyright and image-permission notice when transferring relevant creative assets.
+
+Source page: https://sites.google.com/view/order-food-japanese-restaurant?usp=sharing
+
