@@ -21,6 +21,7 @@ export default function Page() {
         <div className="eyebrow">Explore Japan by region</div>
         <h2>Choose your next journey.</h2>
         <div className="grid">
+          <a className="tile" href="/musica-2/tourism/east-west-japan"><small>Regional comparison</small><h3>East & West Japan · 東西</h3><p>Explore regional identities, culture and journeys across Japan.</p><span className="textlink">Explore East & West Japan →</span></a>
           <a className="tile" href="/musica-2/tourism/north-japan"><small>Regional guide</small><h3>North Japan · 北日本</h3><p>Hokkaido, Tohoku, seasonal landscapes and northern culture.</p><span className="textlink">Explore North Japan →</span></a>
           <a className="tile" href="/musica-2/tourism/central-japan"><small>Regional guide</small><h3>Central Japan · 中部地方</h3><p>Shizuoka, the Japanese Alps, historic routes and regional culture.</p><span className="textlink">Explore Central Japan →</span></a>
           <a className="tile" href="/musica-2/tourism/central-japan/shizuoka-walking-map"><small>Local walking guide</small><h3>Shizuoka Walking Map · 静岡散策</h3><p>Explore Shizuoka on foot, one neighbourhood and discovery at a time.</p><span className="textlink">Open the walking map →</span></a>
