@@ -93,8 +93,21 @@ Use the matching JGT podcast episode and any original audio or video supplied fo
 **2.** Which expression means “suits you”? A. 似合います B. 乗ります C. 遅れます  
 **3.** What does 帯 mean? A. Kimono sash B. Shoe C. Hat
 
-**Answers:** 1—B, trying on clothes. 2—A, 似合います means something suits someone. 3—A, obi is the sash worn with kimono.
+**Answers and detailed feedback**
 
+**1. B — Trying on clothes.** 試着（しちゃく）means trying on a garment before deciding whether to buy it. Alteration is お直し（おなおし）; washing clothes is 洗濯（せんたく）.
+
+**2. A — 似合います.** 似合う means that something suits or looks good on a person. 乗ります means to board/ride; 遅れます means to be late.
+
+**3. A — Kimono sash.** 帯（おび）is the sash worn with kimono. Shoes and hats are different accessories and are not called 帯.
+
+### Advanced natural expression — matching clothing to an occasion
+
+**季節や場面に合わせて、着物の色や柄を選ぶことがあります。**  
+*Kisetsu ya bamen ni awasete, kimono no iro ya gara o erabu koto ga arimasu.*  
+“People sometimes choose kimono colours and patterns to suit the season or occasion.”
+
+**～に合わせて** means “in accordance with / to suit”. Treat this as a useful way to describe choices, not as a claim that every wearer follows one fixed seasonal rule.
 ## Cultural note
 
 Kimono and wafuku include many forms, materials, patterns and levels of formality. Contemporary people may wear kimono for ceremonies, celebrations, work in particular settings, cultural activities or personal enjoyment. Avoid presenting every garment as everyday wear or assuming one dressing style applies to all occasions. When describing a particular garment, verify its name and context.
@@ -115,3 +128,9 @@ Kimono and wafuku include many forms, materials, patterns and levels of formalit
 - [ ] Confirm the matching podcast episode and individual media URLs.
 - [ ] Add Yurino's original audio and verified native-speaker audio where supplied.
 - [ ] User review before member-facing publication.
+
+## JGT audio & video references
+
+- Day 17 Fashion / Kimono video: https://youtu.be/ny8EM9Sm-bo?si=bvyXsyxaPMoiSBqj
+- Official JGT podcast feed (no individual Day 17 episode URL verified in the audit): [Japan Green Tea Time on Spreaker](https://www.spreaker.com/podcast/japan-green-tea-time--7078992)
+

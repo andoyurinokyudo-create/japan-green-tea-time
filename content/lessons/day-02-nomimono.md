@@ -66,6 +66,11 @@ C. 温かい水です。
 
 **Answer:** A. 冷たいお茶をください。
 
+**Feedback**
+- **A — 冷たいお茶をください:** means “A cold tea, please”; 冷たい describes the drink and をください makes a polite request.
+- **B — お茶が好きです:** means “I like tea”; it expresses a preference rather than ordering a drink.
+- **C — 温かい水です:** means “It is warm water”; it neither asks for tea nor describes a cold drink.
+
 ### Intermediate — Explain preferences and compare drinks
 
 **Can-do goal:** Explain why you choose a drink and compare two options.
@@ -114,6 +119,11 @@ Complete the sentence: 香りがいい（　）、ほうじ茶をよく飲みま
 A. ので  B. より  C. ください
 
 **Answer:** A. ので — it introduces the reason.
+
+**Feedback**
+- **A — ので:** gives a reason: “Because the aroma is good, I often drink hōjicha.”
+- **B — より:** is used in comparisons (“than”) and would need a comparison structure, not this reason clause.
+- **C — ください:** makes a request (“please give me…”), so it cannot connect the reason to the result.
 
 ### Advanced — Discuss Japanese tea and drinking culture
 
@@ -165,6 +175,19 @@ C. 種類をください
 
 **Answer:** A. 種類によって.
 
+**Feedback**
+- **A — 種類によって:** means “depending on the type”; によって marks variation according to a factor.
+- **B — 種類が好きです:** means “I like the type(s)”; it expresses preference, not variation.
+- **C — 種類をください:** asks for a type to be given; it is a request, not the intended meaning.
+
+
+### Advanced natural expression — qualifying a recommendation
+
+**初めて飲む方には、香りが穏やかなほうじ茶もおすすめです。**  
+*Hajimete nomu kata ni wa, kaori ga odayaka na hōjicha mo osusume desu.*  
+“For someone trying it for the first time, hōjicha with its gentle aroma is also a good recommendation.”
+
+**～方には** is a considerate way to frame a recommendation for a particular audience. **も** adds another option; it does not imply that one drink is best for everyone.
 ## Listen and experience
 
 Use the matching JGT podcast episode and any original audio or video supplied for this day once the exact episode URL and media rights have been verified. The learner's listening mission:
@@ -201,3 +224,34 @@ Japanese drinks include a wide range of teas, such as sencha-style green tea, h�
 - [ ] Check all cultural explanations and vocabulary against the user's original material.
 - [ ] Expand the quiz with listening, matching and scenario questions.
 - [ ] Obtain user review before member-facing publication.
+
+## JGT audio & video references
+
+- Main theme video 1 (whole Nomimono theme): https://youtu.be/o1sUaVJUeB0?si=bSUQ3HoRGBs9CZ0f
+- Supporting Drinks video 2: https://youtu.be/sgCUsApR6ew?si=Duj1EA9oiSd2yvMq
+- Sake supplementary lesson video: https://youtu.be/ZKr_b4glJlQ?si=iC1bSpqbcvM8ZOqC
+- Podcast episode: [Day 2 — Drinks / Nomimono](https://music.amazon.co.jp/podcasts/61e3f442-f6ac-49d3-b613-3e9b29bf3823/episodes/d07732bf-d562-4b3f-975a-da58d749793a/japan-green-tea-time-day2--drinks-nomimono)
+- Official JGT podcast feed: [Japan Green Tea Time on Spreaker](https://www.spreaker.com/podcast/japan-green-tea-time--7078992)
+
+## Source-verified original Drinks and Sake material
+
+The visible original Drinks and Sake pages were retrieved and inspected. Preserve the two distinct lesson strands:
+
+### Drinks / Nomimono (飲み物)
+- Action word: 飲む (nomu).
+- Featured song: “Whisky ga, Osuki desho” (ウイスキーが、お好きでしょ) by The Gospellers (ゴスペラーズ).
+- Commercial spotlight: Pocari Sweat (ポカリスエット), “Kimi no Yume wa Boku no Yume” (キミの夢は僕の夢).
+- Preserve the source's cultural contrast: energetic youth imagery in Pocari Sweat commercials versus relaxing evening/bar imagery associated with Suntory Whisky and jazz.
+- The original page includes drinks vocabulary and a vintage Japanese beer-poster image; verify image provenance and attribution before reusing the image.
+
+Original Drinks page: https://sites.google.com/view/food-order-retaurant-japanese/drinks
+
+### Sake / Nihonshu (日本酒) — supplementary Day 2 lesson
+- Keep Sake as a distinct extension of the broad Drinks theme, not as a replacement for it.
+- Preserve the original coverage: essential sake vocabulary; ordering at an izakaya; the distinction between the English word “sake” and 日本酒 (nihonshu); FAQs; weddings and regional nihonshu; depachika; and Niigata sake-tasting vending machines.
+- Include 乾杯 (kanpai) as the toast expression. The source gives the literal gloss “dry the cup”; explain its toast usage accurately rather than implying that this is the ordinary modern translation.
+- The source credits the song “Whisky ga Osukudesho” to “Gospellars”, while the Drinks page spells the group name “The Gospellers”. Flag this spelling discrepancy for owner confirmation rather than silently altering the source.
+- Verify the original ochoko cup image and its permission/attribution before reuse.
+
+Original Sake page: https://sites.google.com/view/how-to-order-sake-in-japanese?usp=sharing
+

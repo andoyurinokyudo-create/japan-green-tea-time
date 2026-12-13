@@ -93,7 +93,21 @@ Use the matching JGT podcast episode and any original audio or video supplied fo
 **2.** What does ～てから express? A. Before doing something B. After completing an action C. A hypothetical condition  
 **3.** What should a visitor do about tattoo policies? A. Assume every facility is the same B. Check the specific facility's rules C. Ignore posted information
 
-**Answers:** 1—A, outdoor bath. 2—B, one action is completed before the next. 3—B, policies vary by facility and should be checked directly.
+**Answers and detailed feedback**
+
+**1. A — Outdoor bath.** 露天風呂（ろてんぶろ）is an open-air bath. A changing room is 脱衣所（だついじょ）; a towel is タオル.
+
+**2. B — After completing an action.** ～てから means “after doing…”. For example, **体を洗ってから、湯船に入ります** means “After washing your body, enter the bath.” “Before” is ～前に; a hypothetical condition would use a different construction.
+
+**3. B — Check the specific facility's rules.** Tattoo policies are not identical at every facility. Do not assume universal acceptance or prohibition; check the actual venue's current guidance before visiting.
+
+### Advanced natural expression — stating a condition carefully
+
+**施設によっては、事前の確認が必要な場合があります。**  
+*Shisetsu ni yotte wa, jizen no kakunin ga hitsuyō na baai ga arimasu.*  
+“Depending on the facility, checking in advance may be necessary.”
+
+**施設によっては** highlights variation, while **～場合があります** means “there are cases where…”. This is more accurate than making a blanket statement about every onsen or sentō.
 
 ## Cultural note
 
@@ -115,3 +129,11 @@ Bathing customs and facility policies are not identical everywhere. Some places 
 - [ ] Confirm the matching podcast episode and individual media URLs.
 - [ ] Add Yurino's original audio and verified native-speaker audio where supplied.
 - [ ] User review before member-facing publication.
+
+## JGT audio & video references
+
+- Main Day 15 Onsen video: https://youtu.be/kzZ6KXDM1RI?si=XPY5dI7SHqQvo8lt
+- Related everyday-bathing feature: Ofuro (お風呂) video: https://youtu.be/SB_5V27mWKk?si=WGjf7VgsUQcMbDVg (supplementary; distinct from hot-spring culture).
+- Cross-link to Day 11: its second video (https://youtu.be/UcqfxF-cJOo?si=69U3yOg6v6TOzI73) is also connected to Onsen while remaining assigned to Day 11.
+- Official JGT podcast feed: [Japan Green Tea Time on Spreaker](https://www.spreaker.com/podcast/japan-green-tea-time--7078992)
+

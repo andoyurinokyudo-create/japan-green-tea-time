@@ -64,6 +64,11 @@ C. Butter
 
 **Answer:** A. Bakery.
 
+**Feedback**
+- **A — Bakery:** パン屋（ぱんや）means a shop that sells bread and baked goods.
+- **B — Breakfast:** 朝ごはん（あさごはん）means breakfast, not the shop.
+- **C — Butter:** バター means butter, an ingredient rather than a place.
+
 ### Intermediate — Explore Japanese bakery favourites
 
 **Can-do goal:** Describe a bakery item, explain what is inside it, and recommend something to a friend.
@@ -115,6 +120,11 @@ C. カレーを食べません。
 
 **Answer:** B. 中にカレーが入っています。
 
+**Feedback**
+- **A — カレーが好きです:** means “I like curry”; it expresses preference, not what is inside the bread.
+- **B — 中にカレーが入っています:** means “There is curry inside”; 中に marks the inside and 入っています describes what it contains.
+- **C — カレーを食べません:** means “I do not eat curry”; it is a negative statement about eating.
+
 ### Advanced — Compare breakfast habits and bakery culture
 
 **Can-do goal:** Discuss how breakfast habits vary, describe regional or shop-specific bakery discoveries, and make a thoughtful recommendation.
@@ -165,6 +175,11 @@ C. が好き
 
 **Answer:** A. によって.
 
+**Feedback**
+- **A — によって:** expresses variation depending on a factor; 家庭や生活習慣によって means “depending on the household and lifestyle”.
+- **B — ください:** is used to make a request, so it cannot connect the stated factor to 異なります.
+- **C — が好き:** means “likes”; it does not express “depending on” and does not fit the sentence structure.
+
 ## Breakfast beyond bread
 
 Connect the bakery theme with the wider morning-food material in the original JGT page. Compare a simple bread breakfast with a Japanese-style breakfast and with an obento prepared for later in the day.
@@ -198,6 +213,14 @@ Visit a bakery or imagine choosing items for breakfast. Select one sweet item an
 
 Japanese bakeries offer both sweet and savoury choices. Names such as meron pan, curry pan and cream pan describe familiar styles, but recipes and textures vary between shops. Taiyaki is a related Japanese snack to explore, although it is generally made from a batter cooked in a fish-shaped mould rather than ordinary bread dough. Breakfast habits also vary: rice-based meals, toast, bakery items and café sets can all be part of contemporary life.
 
+
+### Advanced natural expression — describing variation without overgeneralising
+
+**店によって、パンの大きさや甘さが少しずつ違います。**  
+*Mise ni yotte, pan no ōkisa ya amasa ga sukoshi zutsu chigaimasu.*  
+“The size and sweetness of the bread vary slightly from shop to shop.”
+
+Use **店によって** to make a careful, natural observation rather than claiming that every Japanese bakery is the same. For a more conversational comparison, **お店ごとに個性があります** means “Each shop has its own character.”
 ## Six-step JGT learning journey
 
 1. **Discover** the theme and original JGT material.
@@ -216,3 +239,12 @@ Japanese bakeries offer both sweet and savoury choices. Names such as meron pan,
 - [ ] Confirm the exact matching podcast episode and individual media URLs.
 - [ ] Add Yurino's original audio and verified native-speaker audio where supplied.
 - [ ] Obtain user review before member-facing publication.
+
+## JGT audio & video references
+
+- Pan video 1: https://youtu.be/6nmSwws8n1Y?si=jFyRs2F6Nz56Ulsl
+- Pan video 2: https://youtu.be/s1fev59gjgY?si=BB4DWtNtOPIig1wR
+- Pan video 3: https://youtu.be/mY_6pzGXUJE?si=ApL0Nrx-mHdHc_dl
+- Podcast episode: [Day 3 — Asagohan to Pan](https://music.amazon.co.jp/podcasts/61e3f442-f6ac-49d3-b613-3e9b29bf3823/episodes/6524249b-a8a6-45e7-b056-68acbd0ba01e/japan-green-tea-time-day-3--asagohan-to-pan)
+- Official JGT podcast feed: [Japan Green Tea Time on Spreaker](https://www.spreaker.com/podcast/japan-green-tea-time--7078992)
+

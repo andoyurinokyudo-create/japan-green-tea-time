@@ -93,8 +93,21 @@ Use the matching JGT podcast episode and any original audio or video supplied fo
 **2.** Which pattern means “not only…but also”? A. ～だけでなく～も B. ～てから C. ～かどうか  
 **3.** What should you do when interpreting a design? A. Present every guess as fact B. Separate observable details from your interpretation C. Assume all details are accidental
 
-**Answers:** 1—A, ingenuity or a creative solution. 2—A, “not only…but also”. 3—B, distinguish evidence from interpretation.
+**Answers and detailed feedback**
 
+**1. A — Ingenuity.** 工夫（くふう）means ingenuity, a thoughtful adjustment or a creative way of solving a problem. Schedule is 予定（よてい）; mistake is 間違い（まちがい）.
+
+**2. A — ～だけでなく～も.** This means “not only…but also”. ～てから means “after doing”; ～かどうか introduces an indirect yes/no question (“whether or not”).
+
+**3. B — Separate observable details from interpretation.** Describe what can actually be seen first, then label your explanation as an interpretation. A guess should not be presented as a confirmed fact, and not every design detail is necessarily accidental.
+
+### Advanced natural expression — explaining an idea's origin
+
+**身近な不便さをきっかけに、新しい工夫を思いつきました。**  
+*Mijika na fuben-sa o kikkake ni, atarashii kufū o omoitsukimashita.*  
+“A small everyday inconvenience prompted me to think of a new solution.”
+
+**～をきっかけに** means “prompted by / taking … as an opportunity”. It is useful for explaining how an idea began without claiming that the same process applies to every invention.
 ## Cultural note
 
 Playfulness can appear in packaging, public spaces, mascots, games, advertising and everyday design. The meaning of a visual detail can depend on context and audience. Describe what you can observe first, then label your explanation as an interpretation unless the designer's intention is documented.
@@ -115,3 +128,10 @@ Playfulness can appear in packaging, public spaces, mascots, games, advertising 
 - [ ] Confirm the matching podcast episode and individual media URLs.
 - [ ] Add Yurino's original audio and verified native-speaker audio where supplied.
 - [ ] User review before member-facing publication.
+
+## JGT audio & video references
+
+- Main Day 24 Asobigokoro video: https://youtu.be/l446hUqQ7GY?si=r_WymHry1yPjv_l_
+- Additional Asobigokoro video: https://youtu.be/YZ6wH-MqZvM?si=y1bLpnXo0_gyucmI
+- Official JGT podcast feed (no individual Day 24 episode URL verified in the audit): [Japan Green Tea Time on Spreaker](https://www.spreaker.com/podcast/japan-green-tea-time--7078992)
+

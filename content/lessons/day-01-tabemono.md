@@ -81,7 +81,13 @@ Then practise ordering: point to an item and say **これをください。**
    - B. を
    - C. に
 
-**Answers:** 1-B, 2-C, 3-A.
+**Answers and detailed feedback**
+
+**1. B — Food.** 食べ物（たべもの）means food. 飲み物（のみもの）means drink; レストラン means restaurant.
+
+**2. C — これをください.** This means “This one, please.” これは何ですか asks “What is this?”; おいしいです means “It is delicious” and does not make a request.
+
+**3. A — が.** The natural sentence is **ご飯が好きです** (“I like rice / meals”). 好き is a na-adjective-like expression that commonly marks the liked item with が. を marks a direct object with verbs such as 食べます; に has other roles and does not fit this pattern.
 
 ### Cultural note
 
@@ -202,6 +208,14 @@ By the end of this lesson, learners can:
 - 旬の食材を使っているそうです。 — Shun no shokuzai o tsukatte iru sō desu. — I hear they're using seasonal ingredients.
 - もう少し控えめな味付けにできますか。 — Mō sukoshi hikaeme na ajitsuke ni dekimasu ka? — Could you make the seasoning a little lighter?
 - 地域によって味付けが違うのが面白いです。 — Chiiki ni yotte ajitsuke ga chigau no ga omoshiroi desu. — It's interesting how the seasoning differs by region.
+
+### Advanced natural expression — making a request sound considerate
+
+**おすすめがあれば、教えていただけますか。**  
+*Osusume ga areba, oshiete itadakemasu ka?*  
+“If you have a recommendation, could you let me know?”
+
+**～があれば** means “if there is / if you have…”, and **～ていただけますか** is a polite request. In a busy restaurant, a shorter **おすすめは何ですか** is also natural.
 
 ### Grammar and discourse focus
 
@@ -415,3 +429,23 @@ Each theme should retain its own personality and source material. This is a reus
 ## Reuse rule for Days 2–28
 
 Use this as the proposed content model: learning goals, vocabulary, useful phrases, grammar/discourse focus, practice, mini quiz with answers, cultural note, and media. Keep the same theme across levels while increasing complexity. Do not publish unverified recordings or invent user-supplied original material.
+
+## JGT audio & video references
+
+- Podcast episode: [Episode 1 — Food / Tabemono](https://music.amazon.co.jp/podcasts/61e3f442-f6ac-49d3-b613-3e9b29bf3823/episodes/176f4837-aa3e-4e43-8224-4cba52328086/japan-green-tea-time-episode-1-food-tabemono)
+- Official JGT podcast feed: [Japan Green Tea Time on Spreaker](https://www.spreaker.com/podcast/japan-green-tea-time--7078992)
+
+## Source-verified elements to preserve from the original Day 1 page
+
+The visible original page was retrieved and inspected. Keep these elements in the lesson when the draft is refined:
+
+- Original page title: “How to Order Food & Restaurant Manners in Japanese”.
+- Day identity: Tabemono (食べ物); action word: Taberu (食べる).
+- Featured song: “Joyful” by Ikimonogakari.
+- Commercial/cultural reference: a Pocky commercial; the page also mentions Pocky availability at convenience stores, Don Quijote and local supermarkets.
+- Original expression: 食欲全開 (shokuyoku zenkai). The retrieved page text cuts off before its explanation is complete, so do not invent the missing source gloss.
+- Preserve the original practical restaurant sequence: calling staff, asking to order, requesting water, pointing to a menu item, saying いただきます, and asking for the bill.
+- Retain the source's copyright and image-permission notice when transferring relevant creative assets.
+
+Source page: https://sites.google.com/view/order-food-japanese-restaurant?usp=sharing
+

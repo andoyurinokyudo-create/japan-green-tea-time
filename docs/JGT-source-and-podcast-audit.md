@@ -1,14 +1,14 @@
 # JGT source and podcast audit
 
 **Review date:** 14 December 2026  
-**Working branch:** `jgt-membership-preview`  
-**Status:** In progress — source comparison is blocked by inaccessible original Google Sites content.
+**Working branch:** `integrate-original-google-sites`  
+**Status:** In progress — supplied media inventory checked against lesson drafts; original-source comparison remains partial because most original Google Sites pages are inaccessible to the reader.
 
 ## Executive status
 
 - All 28 lesson Markdown drafts exist in `content/lessons/`.
 - The expanded drafts are working editorial material, not verified reproductions of the original Google Sites pages.
-- The supplied Google Sites URLs could not be retrieved by the available browser/source reader. This does not prove that the pages are unpublished or unavailable to the owner.
+- Source retrieval is partial: the Day 1 Food page, Day 2 Drinks and Sake pages, and Day 16 Fortune page were retrieved and their visible text inspected. Most other supplied Google Sites URLs could not be retrieved by the available browser/source reader. This does not prove those pages are unpublished or unavailable to the owner.
 - The podcast show page is publicly discoverable. Its Amazon Music episode listing exposes a number of JGT episode titles and direct episode pages.
 - Do not publish unverified episode links, original photographs, named venue recommendations, or copied third-party media as if their provenance and permissions were confirmed.
 
@@ -538,3 +538,76 @@ The owner supplied six further Google Sites URLs as supplementary side-episode m
    - Topic/title not yet specified; page text, embedded media and images remain unverified.
 
 Treat all six as supplementary sources, retain them as separate entries, and do not merge them with existing side episodes (Theatre, Cosmetics, Anime & Comics, or Shikoku/Kyushu/Okinawa) without content review and owner confirmation.
+
+
+## Owner-supplied video and podcast integration update (14 December 2026)
+
+The owner supplied additional YouTube references for the 28-day programme and supplementary features. The exact links have been added to the corresponding private lesson review drafts under `content/lessons/`. They are retained as owner-supplied references; individual video contents/titles have not been independently verified, so no descriptions are inferred from the URLs.
+
+- Days 2–28 now include their supplied YouTube references in the corresponding lesson drafts. Day 1 has its verified podcast link; no Day 1 YouTube link was supplied in this update.
+- Day 2 ordering is owner-confirmed: Video 1 is the whole Nomimono theme; Video 2 is supporting material; the Sake video is a separate Nihonshu supplement.
+- Day 6 retains both supplied videos. Its podcast editorial mapping keeps both the Tohoku episode and the Tourism / Ryokousuru episode, even though the latter public listing description says “Day 8 — tourism”.
+- Day 8 retains the Kansai video and the combined Owarai/Kansai podcast. Use the Kansai portion for Day 8 and cross-link the Owarai portion to Day 11.
+- Day 10's third video (YouTube ID `CX-un4obyU0`) is also owner-assigned to Day 13 Workplace Culture. Keep both curriculum references; do not duplicate or replace the underlying video.
+- Day 11 retains both videos. Video 2 remains assigned to Day 11 and is additionally cross-linked to Day 15 Onsen.
+- Kōshien is a supplementary sports/school-culture feature cross-linked to Day 28 Sports, not Day 21 Gambling.
+- Ofuro and Onsen remain related but distinct; Summer and Yuki/Winter remain distinct; Anime & Comics remains distinct from Day 26 Studio Ghibli.
+- Supplementary owner-supplied videos are collected in `content/lessons/supplementary-episodes.md`, served in the private review area at `/preview/lesson-drafts/supplementary`.
+
+### Podcast link confidence
+
+Direct Amazon Music episode links are retained only for the episodes whose titles were visible and matched or were owner-mapped in the source audit: Days 1–4, 8–10 and 12. Day 11 reuses the Owarai segment from the combined Day 8 episode. For other days, the private lesson drafts link to the official Spreaker show feed as a discovery point; they do not invent individual episode URLs or claim a title-to-day match.
+
+### Review and release boundary
+
+The media links and supplementary index are part of the private editorial review drafts, not approved member-facing lessons. The original Google Sites source comparison remains incomplete where pages could not be retrieved. Keep the drafts private and retain the existing website design. No production deployment, PR merge, membership redesign, or changes to payment settings are authorised by this content update.
+
+
+## Media inventory check — 14 December 2026
+
+- Checked the media-reference sections in all 28 numbered lesson drafts.
+- Confirmed the recent owner-supplied references are recorded in their intended lesson files, including the shared workplace video in Days 10 and 13; the Ofuro and Owarai cross-references in Day 15; both Yuki videos in Day 23; the additional Day 20 movie video; the additional Day 24 playfulness video; and the Kōshien reference in Day 28.
+- Checked the supplementary media index for Theatre, Cosmetics, Anime & Comics, Kazoku, Yuki, Hatsumei, Ofuro, Hot Limit, Kōshien and Kyushu & Okinawa.
+- This is an inventory check only. It confirms that the URLs are recorded in the project files; it does not certify that each video remains available, identify its full contents, or grant permission to embed/reproduce it.
+- Day-specific podcast URLs remain verified only for the episodes listed in the podcast cross-check above. For other days, retain the official show feed rather than guessing an episode URL.
+
+## Current code-preview note
+
+- The Vercel build log reviewed for commit 352107f reported three unresolved components/Site imports. The current integration-branch versions of those three pages have since been checked and contain the corrected relative import depths.
+- A preview deployment for the newer content commits has not yet been found. Do not treat the older failed deployment as a test of the latest branch state.
+- No production deployment or member-facing content release is authorised by this audit.
+
+
+## Continued content and media QA — 14 December 2026
+
+### Podcast assignment status
+
+- Retain individual Amazon Music episode links only for the source-audited titles whose titles were visible and matched or owner-mapped: Days 1–4, 8–10 and 12.
+- Day 11 continues to reuse the Owarai portion of the combined Day 8 Owarai/Kansai episode, as explicitly instructed by the owner. Keep the Kansai portion with Day 8.
+- For days without a verified individual episode URL, keep the official Spreaker show feed as the discovery link. Do not construct episode URLs or infer a day match from a title alone.
+- Day 6 retains both the Tohoku and Tourism/Ryokousuru episode assignments, including the public-listing title discrepancy already recorded above.
+
+### Video cross-link status
+
+- The supplied YouTube URLs remain recorded in their assigned lesson files and the supplementary episode index. The audit is an exact-URL inventory and assignment check, not a claim that the videos were watched, are currently available, or have embedding/reproduction permission.
+- Preserve the shared workplace video in Days 10 and 13; the Day 11 Owarai video cross-reference to Day 15 Onsen; the Ofuro video as a related everyday-bathing resource distinct from Onsen; the two Yuki references in the winter lesson; and Kōshien as a Day 28 sports/school-culture cross-link rather than Day 21 gambling.
+- Keep Summer and Yuki/Winter distinct, and keep the Anime & Comics side episode separate from Day 26 Studio Ghibli. The supplementary index remains the source of truth for non-numbered side episodes.
+- Before publication, verify each link's destination, current availability, title/subject, suitability for the lesson, and rights/permission. A URL supplied by the owner is not proof of content or rights.
+
+### Editorial materials added
+
+- Quiz explanations have been expanded across the lesson drafts (see `docs/JGT-lesson-draft-review.md` for the day coverage).
+- A private 28-day vocabulary/workbook draft now exists at `content/workbooks/jgt-28-day-workbook-draft.md`. It is a newly authored companion framework, not a transcription of the original Google Sites material. Every final word list must be checked against the approved lesson/source.
+
+### Release boundary
+
+The above changes are private editorial work on the integration branch. No production deployment, PR merge, design change, membership/payment change or member-facing release is included. The preview build and manual iPad/iPhone experience check remain outstanding.
+
+
+### Latest preview lookup — 14 December 2026
+
+- A read-only Vercel lookup now confirms the latest deployment currently listed for `integrate-original-google-sites` is still the failed preview for older commit `352107f16fa32dde494737b8ee07d1d42501f4fb` (created 13 December 2026 at 19:56 UTC). It is not a build of the current edited branch head.
+- The older preview failed during `npm run build`; the three relative-import paths identified in its log were corrected in the branch afterward. This does not establish that the current branch builds successfully.
+- The latest branch therefore still needs one fresh preview build after the previous 100-deployments/day quota window resets. Do not create a production deployment.
+- The read-only lookup is successful; a new build has not been started. After a successful preview, test the main navigation, private draft routes, all 28 lessons, supplementary index, media links and responsive layouts.
+- The owner must personally review the experience on their iPad before publication approval. A desktop/mobile-emulation check is useful but is not a substitute for that device review.

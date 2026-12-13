@@ -93,7 +93,11 @@ Use the matching JGT podcast episode and any original audio or video supplied fo
 **2.** Which expression describes a habit you make an effort to maintain? A. ～ようにしています B. ～てしまいました C. ～たことがありません  
 **3.** What is appropriate if a symptom is serious or worrying? A. Rely only on a language lesson B. Seek appropriate professional medical help C. Assume it will disappear
 
-**Answers:** 1—B, sleep. 2—A, a habit you try to maintain. 3—B, seek qualified help.
+**Answers with feedback:**
+
+1. **B — Sleep.** 睡眠 (すいみん) means sleep. 運動 is exercise, while 食生活 refers to dietary habits.
+2. **A — ～ようにしています.** This expresses an effort or intention to maintain a habit. ～てしまいました often indicates completion or an unintended/unfortunate result; ～たことがありません means “have never done”.
+3. **B — Seek appropriate professional help.** A language lesson cannot assess or diagnose a health concern. Serious, persistent or worrying symptoms should be discussed with a qualified healthcare professional.
 
 ## Cultural note
 
@@ -115,3 +119,13 @@ Health experiences are individual, and healthcare systems and appointment proced
 - [ ] Confirm the matching podcast episode and individual media URLs.
 - [ ] Add Yurino's original audio and verified native-speaker audio where supplied.
 - [ ] User review before member-facing publication.
+
+## JGT audio & video references
+
+- Health video 1: https://youtu.be/3ugnQu5Pr30?si=BbqMnHMd1om6M55F
+- Health video 2: https://youtu.be/UE4ICJDkcVg?si=deOkxbJZ20dVN_vS
+- Health video 3: https://youtu.be/aRDURmIYBZ4?si=yxQR6Fl5ks-t2iQy
+- Health video 4: https://youtu.be/vNd-xdN7hQE?si=Ipw7Suvg-uus0Jcf
+- Official JGT podcast feed (no individual Day 27 episode URL verified in the audit): [Japan Green Tea Time on Spreaker](https://www.spreaker.com/podcast/japan-green-tea-time--7078992)
+- Cross-link Ofuro (お風呂) and Onsen (温泉) as related but distinct bathing topics.
+

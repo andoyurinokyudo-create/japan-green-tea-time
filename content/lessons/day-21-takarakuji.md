@@ -93,7 +93,11 @@ Use the matching JGT podcast episode and any original audio or video supplied fo
 **2.** Which expression means “there is a possibility”? A. ～可能性があります B. ～てはいけません C. ～たことがあります  
 **3.** What does ～とは限りません communicate? A. Always true B. Not necessarily true C. Happened in the past
 
-**Answers:** 1—B, probability. 2—A, there is a possibility. 3—B, the statement is not necessarily true.
+**Answers with feedback:**
+
+1. **B — Probability.** 確率 (かくりつ) means probability or likelihood. 賞金 is prize money, and 番号 is a number.
+2. **A — ～可能性があります.** This means “there is a possibility”. ～てはいけません expresses prohibition, while ～たことがあります describes having had an experience.
+3. **B — Not necessarily true.** ～とは限りません challenges an absolute assumption. It means that something is not always or necessarily the case; it does not mean the opposite is guaranteed.
 
 ## Cultural note
 
@@ -115,3 +119,12 @@ A lottery is a game of chance, not an investment plan or reliable way to earn mo
 - [ ] Confirm the matching podcast episode and individual media URLs.
 - [ ] Add Yurino's original audio and verified native-speaker audio where supplied.
 - [ ] User review before member-facing publication.
+
+## JGT audio & video references
+
+- Gambling / games of chance video 1: https://youtu.be/LIlZCmETvsY?si=uznYvXN6xWWrzS9w
+- Gambling / games of chance video 2: https://youtu.be/xLu9BHj1Q5Y?si=Ag7Xo4058RiNvX44
+- Gambling / games of chance video 3: https://youtu.be/JmWcY1ARn7M?si=B0ClMLnTbbnhoq2h
+- Official JGT podcast feed (no individual Day 21 episode URL verified in the audit): [Japan Green Tea Time on Spreaker](https://www.spreaker.com/podcast/japan-green-tea-time--7078992)
+- Editorial boundary: present gambling as cultural and language study, not as encouragement or instructions to gamble.
+

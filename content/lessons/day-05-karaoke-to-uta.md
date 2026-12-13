@@ -66,6 +66,13 @@ A. 次はこの曲を歌いたいです。
 B. 次はこの曲を聞きました。  
 C. 次はこの曲がありません。
 
+**Answer:** A. 次はこの曲を歌いたいです。
+
+**Feedback**
+- **A — 歌いたいです:** the たい form expresses what the speaker wants to do; 次は marks “next”.
+- **B — 聞きました:** means “listened to”; it is past tense and describes hearing, not wanting to sing.
+- **C — ありません:** means “there is not”; it says the song is unavailable rather than expressing an intention.
+
 **Answer:** A.
 
 ### Intermediate — Talk about music and the karaoke experience
@@ -119,6 +126,13 @@ A. May I lower the volume a little?
 B. Can you choose a song?  
 C. I like loud music.
 
+**Answer:** A. May I lower the volume a little?
+
+**Feedback**
+- **A — May I lower the volume a little?:** 音量を下げる means “turn the volume down”; ～てもいいですか asks permission.
+- **B — Can you choose a song?:** would require a different verb and object, such as 曲を選んでもらえますか.
+- **C — I like loud music:** expresses a preference and does not ask permission to adjust the volume.
+
 **Answer:** A.
 
 ### Advanced — Discuss music, performance and social context
@@ -169,6 +183,13 @@ A. 必ずしも～とは限りません
 B. ～たいです  
 C. ～をください
 
+**Answer:** A. 必ずしも～とは限りません.
+
+**Feedback**
+- **A — 必ずしも～とは限りません:** means “not necessarily” or “it is not always the case that…”. It softens a generalisation.
+- **B — ～たいです:** expresses desire (“want to…”), not qualification.
+- **C — ～をください:** is a request (“please give me…”), not a statement about whether something is always true.
+
 **Answer:** A.
 
 ## Listen and experience
@@ -190,6 +211,14 @@ Plan a short karaoke session for two or three people. Suggest a song, invite som
 
 Karaoke is often enjoyed in private rooms, where groups can choose songs and take turns. The atmosphere varies: some groups focus on singing, while others treat karaoke as a relaxed social activity. At a group event, it is considerate to leave room for different levels of confidence and musical taste. Do not assume that every person wants to sing or that one style of participation is universal.
 
+
+### Advanced natural expression — qualifying opinions
+
+**人気の曲だからといって、必ずしも自分に合うとは限りません。**  
+*Ninki no kyoku dakara to itte, kanarazushimo jibun ni au to wa kagirimasen.*  
+“Just because a song is popular does not necessarily mean it suits you.”
+
+The pattern **～からといって、必ずしも～とは限らない** is useful for nuanced discussion. It rejects an automatic conclusion without claiming the opposite is always true.
 ## Six-step JGT learning journey
 
 1. **Discover** the theme and original JGT material.
@@ -207,3 +236,10 @@ Karaoke is often enjoyed in private rooms, where groups can choose songs and tak
 - [ ] Check permissions before using music recordings, lyrics, videos or commercial artwork.
 - [ ] Add Yurino's original audio and verified native-speaker audio where supplied.
 - [ ] Obtain user review before member-facing publication.
+
+## JGT audio & video references
+
+- Uta to Karaoke theme video: https://youtu.be/0lR1VoxSttY?si=pUu-s562Xl8rPgtR
+- Official JGT podcast feed (no individual Day 5 episode URL verified in the audit): [Japan Green Tea Time on Spreaker](https://www.spreaker.com/podcast/japan-green-tea-time--7078992)
+- Original singing-theme source: https://sites.google.com/view/yuririyiuiui/musica-2/entertainment/sing
+

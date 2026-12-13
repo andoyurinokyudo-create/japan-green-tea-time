@@ -93,8 +93,21 @@ Use the matching JGT podcast episode and any original audio or video supplied fo
 **2.** Which expression describes a habit you try to maintain? A. ～ようにしています B. ～てしまいました C. ～たことがあります  
 **3.** What should you do if official local guidance says an activity is unsafe? A. Continue anyway B. Follow the guidance and change plans C. Ignore the weather
 
-**Answers:** 1—A, hydration. 2—A, an effort or habit. 3—B, follow current official guidance.
+**Answers and detailed feedback**
 
+**1. A — Hydration.** 水分補給（すいぶんほきゅう）means replenishing fluids. Sunscreen is 日焼け止め（ひやけどめ）; fireworks are 花火（はなび）.
+
+**2. A — ～ようにしています.** This describes an effort or habit the speaker tries to maintain. ～てしまいました often marks completion or an unintended result; ～たことがあります means “have done … before”.
+
+**3. B — Follow current official guidance and change plans.** Local weather, heat, water and event-safety instructions take priority over a planned activity. Continuing regardless or ignoring conditions is not a safe response.
+
+### Advanced natural expression — balancing an activity with safety
+
+**体調や天候に気をつけながら、無理のない範囲で楽しみましょう。**  
+*Taichō ya tenkō ni ki o tsukenagara, muri no nai han'i de tanoshimimashō.*  
+“Enjoy yourself while paying attention to your condition and the weather, within reasonable limits.”
+
+**～ながら** means “while doing”, and **無理のない範囲で** means “within a reasonable range”. This is a general language example, not a substitute for current local safety advice.
 ## Cultural note
 
 Summer heat can be dangerous, especially during prolonged outdoor activity. Check current weather forecasts, heat alerts, beach and water-safety guidance, transport conditions and local event information. Plan shade, rest and hydration; follow lifeguard and organiser instructions. This lesson is language learning, not medical or emergency advice.
@@ -115,3 +128,14 @@ Summer heat can be dangerous, especially during prolonged outdoor activity. Chec
 - [ ] Confirm the matching podcast episode and individual media URLs.
 - [ ] Add Yurino's original audio and verified native-speaker audio where supplied.
 - [ ] User review before member-facing publication.
+
+## JGT audio & video references
+
+- Summer activities video 1: https://youtu.be/fdYFKOMQGUU?si=Fmk_ltcdqIVMi8Ik
+- Summer activities video 2: https://youtu.be/ShMmsOOj5ww?si=Uj8KiOpKCfYZvl0a
+- Summer activities video 3: https://youtu.be/vEVq_Bx7_KY?si=NvlSAIDF3YKw2Q1E
+- Official JGT podcast feed (no individual Day 23 episode URL verified in the audit): [Japan Green Tea Time on Spreaker](https://www.spreaker.com/podcast/japan-green-tea-time--7078992)
+- Cross-link supplementary Yuki / winter activities material for seasonal comparison; keep summer and winter lessons distinct.
+- Yuki video 1: https://youtu.be/1wxTksLZ1Mw?si=byZJhydtsBd4-ldm
+- Yuki video 2: https://youtu.be/o5Z-DWwSrMY?si=hvzIILOS0j5oc9R8
+

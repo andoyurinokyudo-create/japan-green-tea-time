@@ -96,7 +96,21 @@ A. Ticket　B. Timing or pause　C. Costume
 **3.** Which expression introduces an opinion?  
 A. ～と思います　B. ～てください　C. ～ませんでした
 
-**Answers and explanations:** 1—A, rakugo is a solo storytelling tradition that often uses multiple characters and a comic conclusion. 2—B, ma is the meaningful pause or timing. 3—A, ～と思います means “I think…”.
+**Answers and detailed feedback**
+
+**1. A — Traditional comic storytelling.** 落語（らくご）is a performance tradition in which one storyteller usually performs seated, shifting between characters through voice, expression and small gestures. A song contest and a sports match are different event types.
+
+**2. B — Timing or pause.** 間（ま）can refer to timing, interval or a meaningful pause. In performance, the effect depends on when a performer speaks or waits; it does not mean a ticket or costume.
+
+**3. A — ～と思います.** This pattern presents a thought or opinion (“I think…”). ～てください makes a request, while ～ませんでした is a negative past form.
+
+### Advanced natural expression — describing humour with nuance
+
+**面白いというより、意外性があるところに魅力を感じます。**  
+*Omoshiroi to iu yori, igai-sei ga aru tokoro ni miryoku o kanjimasu.*  
+“Rather than simply calling it funny, I find its unexpectedness appealing.”
+
+**～というより** means “rather than / more accurately”. It is useful when refining an opinion. Humour is subjective, so distinguish your response from a claim about what all audiences find funny.
 
 ## Cultural note
 
@@ -118,3 +132,12 @@ Manzai commonly features a duo with contrasting roles and rapid exchanges; rakug
 - [ ] Add Yurino's original audio and verified native-speaker audio where supplied.
 - [ ] Expand the quiz with listening, matching and scenario questions.
 - [ ] User review before member-facing publication.
+
+## JGT audio & video references
+
+- Main Day 11 video: https://youtu.be/JKhw0CKEhMk?si=t6USOuC577gMBqbY
+- Additional Day 11 video: https://youtu.be/UcqfxF-cJOo?si=69U3yOg6v6TOzI73
+- Video 2 remains part of Day 11 and is also cross-linked to Day 15 Onsen.
+- Podcast: [Day 8 — Owarai / Kansai](https://music.amazon.co.jp/podcasts/61e3f442-f6ac-49d3-b613-3e9b29bf3823/episodes/6270c74c-bec3-4699-b07b-82573af8a5d7/japan-green-tea-time-day-8--owarai-kansai) — use the Owarai / comedy portion here as well as the Kansai portion on Day 8.
+- Official JGT podcast feed: [Japan Green Tea Time on Spreaker](https://www.spreaker.com/podcast/japan-green-tea-time--7078992)
+

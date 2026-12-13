@@ -96,8 +96,21 @@ The visuals and music are memorable, so I would really like you to see it.
 **2.** Which phrase means “through a work/story”? A. ～を通して B. ～に乗って C. ～てから  
 **3.** What is a responsible way to discuss a film? A. Present your interpretation as confirmed creator intent B. Distinguish your interpretation from verified production facts C. Reproduce any artwork freely
 
-**Answers:** 1—A, character. 2—A, through. 3—B, distinguish interpretation from documented fact and respect media rights.
+**Answers and detailed feedback**
 
+**1. A — Character.** 登場人物（とうじょうじんぶつ）means a character or person appearing in a story. Background music is 劇伴（げきばん）or 背景音楽（はいけいおんがく）; ticket is 切符（きっぷ）.
+
+**2. A — ～を通して.** This means “through” or “by way of”, for example **作品を通して文化を考える** (“consider culture through a work”). ～に乗って means “ride/on”; ～てから means “after doing”.
+
+**3. B — Distinguish interpretation from documented fact.** A viewer may interpret a scene, but that interpretation should not be presented as confirmed creator intent unless a reliable source supports it. Copyright also means artwork and film stills cannot be freely reproduced just because they are discussed in a lesson.
+
+### Advanced natural expression — distinguishing a reading from creator intent
+
+**この場面は、自然との共生をテーマにしているとも解釈できます。**  
+*Kono bamen wa, shizen to no kyōsei o tēma ni shite iru to mo kaishaku dekimasu.*  
+“This scene can also be interpreted as exploring coexistence with nature.”
+
+**～とも解釈できます** clearly marks a possible interpretation. It is more responsible than saying “the director intended…” without a documented statement.
 ## Cultural note
 
 Studio Ghibli is a major Japanese animation studio with a distinctive body of work, but Japanese animation is much broader than one studio. Discuss films through themes, visual design and personal response. Use official sources for credits and production details, avoid reproducing copyrighted artwork without permission, and do not imply JGT is officially affiliated with the studio.
@@ -118,3 +131,10 @@ Studio Ghibli is a major Japanese animation studio with a distinctive body of wo
 - [ ] Check rights and permissions for all artwork, stills, trailers and audio.
 - [ ] Confirm the matching podcast episode and individual media URLs.
 - [ ] User review before member-facing publication.
+
+## JGT audio & video references
+
+- Day 26 Studio Ghibli video: https://youtu.be/HZd-vLLeSt0?si=HoBN87TnxRWO2aM8
+- Official JGT podcast feed (no individual Day 26 episode URL verified in the audit): [Japan Green Tea Time on Spreaker](https://www.spreaker.com/podcast/japan-green-tea-time--7078992)
+- Cross-link the supplementary Anime & Comics feature and Day 20 Movies without merging their distinct lesson identities.
+

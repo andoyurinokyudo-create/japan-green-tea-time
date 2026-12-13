@@ -93,9 +93,21 @@ Use the matching JGT podcast episode and any original audio or video supplied fo
 **2.** Which expression introduces a wish? A. ～ように B. ～ながら C. ～たことがある  
 **3.** What is 初詣? A. First shrine or temple visit of the year B. A summer festival C. A graduation ceremony
 
-**Answers:** 1—B, protective charm. 2—A, ～ように can express a wish. 3—A, hatsumōde is the first shrine or temple visit of the new year.
+**Answers and detailed feedback**
 
-## Cultural note
+**1. B — Protective charm.** お守り（おまもり）is a charm associated with a particular wish, blessing or form of protection. Souvenir food and a train pass are different objects.
+
+**2. A — ～ように.** In a wish such as **試験に合格できますように**, ～ように expresses a hope (“May I pass the exam”). ～ながら means “while doing”; ～たことがある means “have experienced doing”.
+
+**3. A — First shrine or temple visit of the year.** 初詣（はつもうで）refers to the first visit of the New Year to a shrine or temple. It is not the name of a summer festival or graduation ceremony.
+
+### Advanced natural expression — reporting a custom without universalising it
+
+**地域や参拝先によって、作法や習慣が異なることがあります。**  
+*Chiiki ya sanpaisaki ni yotte, sahō ya shūkan ga kotonaru koto ga arimasu.*  
+“Practices and customs may differ depending on the region and the shrine or temple visited.”
+
+**～ことがあります** signals that something can occur; **によって** marks variation. When explaining religious customs, distinguish what a particular site instructs visitors to do from broader or regional practice.
 
 Omamori, omikuji and auspicious customs vary by shrine, temple, region and individual practice. Omamori are commonly associated with particular wishes or forms of protection, while omikuji are fortune slips. Explain these as cultural and religious practices rather than guarantees of outcomes. Follow the guidance of the place where an item is obtained.
 
@@ -115,3 +127,23 @@ Omamori, omikuji and auspicious customs vary by shrine, temple, region and indiv
 - [ ] Confirm the matching podcast episode and individual media URLs.
 - [ ] Add Yurino's original audio and verified native-speaker audio where supplied.
 - [ ] User review before member-facing publication.
+
+## JGT audio & video references
+
+- Day 16 Luck / Fortune video 1: https://youtu.be/Jy-QS27q7lA?si=Ti8TbEGyu6KPlAEE
+- Day 16 Luck / Fortune video 2: https://youtu.be/R7wI90H6Wuc?si=vKJ73Xt0qTkd844y
+- Official JGT podcast feed (no individual Day 16 episode URL verified in the audit): [Japan Green Tea Time on Spreaker](https://www.spreaker.com/podcast/japan-green-tea-time--7078992)
+
+## Source-verified Fortune culture elements to preserve
+
+The original Day 16 Fortune page was retrieved and its visible content inspected. Preserve these specific topics in the lesson and check explanations against reliable cultural sources before publication:
+
+- Shinjiru (信じる) and the place of belief/fortune in everyday life.
+- Shrine (神社, jinja) and temple (寺, tera) manners.
+- Goshuin (御朱印) and Kunozan Toshogu (久能山東照宮) in Shizuoka.
+- Omamori (お守り) and omikuji (おみくじ), including the fortune grades 大吉, 吉, 中吉, 小吉, 凶 and 大凶.
+- Tying an omikuji paper at a shrine; ema (絵馬) and votive wishes.
+- Tanabata wishes, the Japanese zodiac (干支, eto), seiza uranai and tesou (手相).
+
+Original page: https://sites.google.com/view/yuririyiuiui/musica-2/culture/fortune?authuser=0
+

@@ -95,7 +95,11 @@ This waka expresses a season and aspects of nature.
 **2.** What is a 読み手? A. Reciter B. Ticket seller C. Referee  
 **3.** What does 上の句 refer to? A. Upper part of a poem B. Game board C. Final score
 
-**Answers:** 1—B, 100 poems. 2—A, the person who reads or recites. 3—A, the upper part of the poem.
+**Answers with feedback:**
+
+1. **B — 100 poems.** 百人一首 is the anthology of one hundred waka poems. 50 and 365 are not the number in this collection.
+2. **A — Reciter.** 読み手 (よみて) is the person who reads or recites the poem aloud. A ticket seller and referee have different roles.
+3. **A — Upper part of a poem.** 上の句 (かみのく) is the opening portion of a waka; 下の句 (しものく) is the lower/final portion.
 
 ## Cultural note
 
@@ -117,3 +121,10 @@ Hyakunin Isshu is an anthology of 100 waka by 100 poets, traditionally associate
 - [ ] Verify poem texts, translations, recordings and image usage rights.
 - [ ] Confirm the matching podcast episode and individual media URLs.
 - [ ] User review before member-facing publication.
+
+## JGT audio & video references
+
+- Hyakunin Isshu (百人一首) video: https://youtu.be/CUNS2RX5olk?si=YFRN5q52CT81RG0t
+- Official JGT podcast feed (no individual Day 25 episode URL verified in the audit): [Japan Green Tea Time on Spreaker](https://www.spreaker.com/podcast/japan-green-tea-time--7078992)
+- Cross-link the separate Books & Novels feature; keep Hyakunin Isshu inside Day 25 and do not create a new programme day.
+
