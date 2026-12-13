@@ -118,3 +118,10 @@ Business etiquette is not uniform across Japan. Communication styles differ by c
 - [ ] Add Yurino's original audio and verified native-speaker audio where supplied.
 - [ ] Build listening, vocabulary and workplace-scenario quiz questions.
 - [ ] User review before member-facing publication.
+
+## JGT audio & video references
+
+- Main Day 13 Workplace video: https://youtu.be/HaqiC3y-VAM?si=Tuz6XxhNjBU0xhg7
+- Additional workplace video: https://youtu.be/CX-un4obyU0?si=309qyvEBdphnCE9V (the same YouTube video is also listed under Day 10 Reigi; retain both curricular connections)
+- Official JGT podcast feed (no individual Day 13 episode URL verified in the audit): [Japan Green Tea Time on Spreaker](https://www.spreaker.com/podcast/japan-green-tea-time--7078992)
+
