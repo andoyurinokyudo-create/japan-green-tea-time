@@ -462,3 +462,11 @@ User-provided Day 22 source/editor URL:
 https://sites.google.com/d/1tIzd6nWnq8vTkrQKmihuAmg739kpOo4y/p/16QiPOU80Y14sd0Y98fvNBhbUpnGVE1DL/edit
 
 Record this as the user-supplied Day 22 News / Media Literacy source reference, matching the existing Day 22 lesson theme. This is a Google Sites editor-style URL ending in /edit, not a public published-page URL. Preserve it as supplied, but do not assume it is publicly accessible or that its content has been inspected. A published/share URL or exported PDF may be needed to retrieve the original page content. The page text, embedded media and images remain unverified.
+
+
+### Day 24 source URL update (14 December 2026)
+
+User-provided Day 24 source:
+https://sites.google.com/view/dwawwe?usp=sharing
+
+Record this as the original Day 24 Asobigokoro / Playfulness & Creative Ideas source, matching the existing Day 24 lesson theme. The exact URL was opened with the browser reader on 14 December 2026 but returned an internal/access error. Its visible text, embedded media and images have not been verified. Do not treat the access error as evidence that the page has been deleted.
