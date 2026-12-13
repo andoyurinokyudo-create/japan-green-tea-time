@@ -41,6 +41,17 @@ export default function FoodPage() {
         <div className="grid">{phrases.map(([jp, romaji, meaning]) => <div className="tile" key={jp}><small>{romaji}</small><h3>{jp}</h3><p>{meaning}</p></div>)}</div>
       </section>
       <section className="section">
+        <div className="eyebrow">More from Food & Drink</div>
+        <h2>Follow your appetite.</h2>
+        <div className="grid">
+          <Link className="tile" href="/musica-2/fooddrink/drinks"><h3>Drinks · 飲み物</h3><p>Japanese drinks and refreshment culture.</p><span className="textlink">Explore drinks →</span></Link>
+          <Link className="tile" href="/musica-2/fooddrink/drinks/coffee"><h3>Coffee · コーヒー</h3><p>Kissaten and contemporary café culture.</p><span className="textlink">Explore coffee →</span></Link>
+          <Link className="tile" href="/musica-2/fooddrink/snacks"><h3>Snacks · おやつ</h3><p>Everyday snacks and seasonal treats.</p><span className="textlink">Explore snacks →</span></Link>
+          <Link className="tile" href="/musica-2/fooddrink/snacks/bakery"><h3>Bakery · パン屋</h3><p>Japanese breads and bakery favourites.</p><span className="textlink">Explore bakery →</span></Link>
+          <Link className="tile" href="/musica-2/fooddrink/pubs-and-bars"><h3>Pubs & Bars · 居酒屋</h3><p>Social dining and neighbourhood bars.</p><span className="textlink">Explore pubs & bars →</span></Link>
+        </div>
+      </section>
+      <section className="section">
         <div className="eyebrow">Food culture</div>
         <h2>More than a menu.</h2>
         <p className="sectionintro">Learn about ordering, restaurant etiquette, ramen customisation, bento, ekiben, onigiri and the small everyday conventions that make eating in Japan memorable.</p>
