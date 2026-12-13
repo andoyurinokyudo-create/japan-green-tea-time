@@ -332,3 +332,8 @@ Do not replace either source. The newly supplied exact URL was not yet content-v
 ### Owner clarification — Day 12 / Trains URL (14 December 2026)
 
 The user has confirmed that https://sites.google.com/view/kolplp/trains belongs to **Day 12 — Trains / Densha**, not Day 13. Resolve the earlier apparent mismatch: the URL is a Day 12 source only. It is not a Day 13 Office source and should not be cross-assigned to Day 13.
+
+
+### Owner confirmation — Day 13 / Kaisha / Office (14 December 2026)
+
+The user has reconfirmed that https://sites.google.com/view/yuririyiuiui/musica-2/culture/office?authuser=0 is the intended **Day 13 — Kaisha / Office** source. Keep it alongside the previously recovered Office source https://sites.google.com/view/jikmujp/office. The separate https://sites.google.com/view/kolplp/trains URL remains assigned to Day 12 only.
