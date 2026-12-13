@@ -117,3 +117,9 @@ Japan's history spans many periods and regional experiences. Historical interpre
 - [ ] Confirm the matching podcast episode and individual media URLs.
 - [ ] Add Yurino's original audio and verified native-speaker audio where supplied.
 - [ ] User review before member-facing publication.
+
+## JGT audio & video references
+
+- Day 14 Rekishi video: https://youtu.be/Mzkf1OGgSz8?si=iG-RkT-J_Ti7q1_1
+- Official JGT podcast feed (no individual Day 14 episode URL verified in the audit): [Japan Green Tea Time on Spreaker](https://www.spreaker.com/podcast/japan-green-tea-time--7078992)
+
