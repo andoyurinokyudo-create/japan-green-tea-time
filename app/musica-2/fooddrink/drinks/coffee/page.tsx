@@ -1,4 +1,4 @@
-import { Layout, PageHead } from '../../../../components/Site';
+import { Layout, PageHead } from '../../../../../components/Site';
 
 const originalUrl = 'https://sites.google.com/view/yuririyiui/musica-2/fooddrink/drinks/coffee?authuser=0';
 const sections = [["Kissaten & modern cafés","Explore the contrast between traditional Japanese coffee houses and contemporary café spaces."],["Coffee vocabulary","Learn practical words for hot and iced coffee, milk, sugar, sizes and takeaway orders."],["A café moment","Notice the atmosphere, service style and small customs that shape a Japanese café visit."]];
