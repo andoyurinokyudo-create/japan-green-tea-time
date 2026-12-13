@@ -115,3 +115,11 @@ Sports culture differs by school, club, professional league, region and individu
 - [ ] Check image, video and broadcast rights for sports media.
 - [ ] Confirm the matching podcast episode and individual media URLs.
 - [ ] User review before member-facing publication.
+
+## JGT audio & video references
+
+- Sports video 1: https://youtu.be/zSe-bcW7kwE?si=KGtfpXf1kvdtFTls
+- Sports video 2: https://youtu.be/IvDTkTKi5pA?si=a84DiGP_c7z34lJA
+- Kōshien (甲子園) supplementary sports/culture video: https://youtu.be/-kgOFJG881I?si=S-771wZAd5KAAH6b
+- Official JGT podcast feed (no individual Day 28 episode URL verified in the audit): [Japan Green Tea Time on Spreaker](https://www.spreaker.com/podcast/japan-green-tea-time--7078992)
+
