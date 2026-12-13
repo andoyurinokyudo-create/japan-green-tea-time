@@ -3,82 +3,117 @@
 **Rekishi · 歴史 · 学ぶ (manabu)**  
 **Category:** Culture
 
-> Editorial draft for the JGT member programme. The theme and vocabulary are a starting point for review; this is not yet a replacement for the user's original source-page material or a published lesson.
+> Expanded editorial working draft. It does not yet replace the original JGT source page or constitute an approved member-facing lesson.
 
 ## Discover
-Discussing historical periods, events, heritage and how to describe evidence.
+
+Explore how to talk about historical periods, places, people and heritage. Practise describing when something happened, how a place was used and why it matters today. When discussing history, separate documented information from interpretation, legend and personal opinion.
 
 ## Learning pathways
 
-### Beginner
-- Recognise the theme and use the core vocabulary in short, supported sentences.
-- Ask and answer one practical question using the model phrase.
-- **Speaking task:** Choose a historical site and explain when it was built, what it was used for and why it matters.
+### Beginner — Talking about the past
+- Recognise common historical vocabulary and name a period or place.
+- Use simple past-tense sentences to describe a visit or event.
+- **Speaking task:** Choose a historical place and say where it is and what it is known for.
+- **Can-do goal:** Give a few basic facts about a historical place.
 
-### Intermediate
-- Explain preferences, plans or experiences with a reason and one follow-up detail.
-- Combine two or more ideas using the grammar focus below.
-- **Speaking task:** Give a short explanation about history and respond to a follow-up question.
+### Intermediate — Describing events and heritage
+- Explain when something happened and describe its influence.
+- Use passive forms and time expressions to connect events.
+- **Speaking task:** Give a short introduction to a historical site, including its purpose and one change over time.
+- **Can-do goal:** Describe a sequence of events in connected sentences.
 
-### Advanced
-- Discuss the theme with nuance, compare perspectives and qualify opinions.
-- Distinguish personal experience from general statements and support an explanation with an example.
-- **Speaking task:** Present a considered viewpoint about history, then respond naturally to a different opinion.
+### Advanced — Interpretation and perspective
+- Compare historical interpretations and distinguish evidence from a claim.
+- Use ～とされています, ～と考えられています and ～一方で to qualify statements.
+- **Speaking task:** Present two perspectives on a historical topic and explain what evidence would help assess them.
+- **Can-do goal:** Discuss the past with nuance and appropriate uncertainty.
 
 ## Vocabulary
 
 | Japanese | Reading | English |
 |---|---|---|
 | 歴史 | れきし / rekishi | history |
-| 時代 | じだい / jidai | period / era |
+| 時代 | じだい / jidai | period; era |
 | 文化財 | ぶんかざい / bunkazai | cultural property |
 | 城 | しろ / shiro | castle |
 | 記録 | きろく / kiroku | record |
 | 影響 | えいきょう / eikyō | influence |
+| 遺跡 | いせき / iseki | archaeological site; ruins |
+| 建物 | たてもの / tatemono | building |
+| 戦争 | せんそう / sensō | war |
+| 平和 | へいわ / heiwa | peace |
+| 伝統 | でんとう / dentō | tradition |
+| 史料 | しりょう / shiryō | historical source material |
 
-## Useful expression
+## Useful expressions
 
-この城は江戸時代に建てられました。— Kono shiro wa Edo jidai ni tateraremashita. — This castle was built in the Edo period.
+- この城は江戸時代に建てられました。— Kono shiro wa Edo jidai ni tateraremashita. — This castle was built in the Edo period.
+- いつごろ建てられましたか。— Itsu goro tateraremashita ka. — Around when was it built?
+- この地域の歴史に大きな影響を与えました。— Kono chiiki no rekishi ni ōkina eikyō o ataemashita. — It had a major influence on this region's history.
+- 史料によると、当時は交易が行われていました。— Shiryō ni yoru to, tōji wa kōeki ga okonawarete imashita. — According to historical sources, trade took place at that time.
 
 ## Grammar and communication focus
 
-Use passive forms to describe historical events; use ～によって to identify an agent or cause.
+**1. Passive form:** Describe what was built, written or used.  
+例：この寺は古くから大切にされてきました。— This temple has long been valued.
+
+**2. ～によって:** Identify an agent, cause or means in suitable contexts.  
+例：この建物は地元の職人によって建てられました。— This building was built by local craftspeople.
+
+**3. ～とされています:** Present something as a commonly accepted account, while signalling attribution.  
+例：この地域は古くから港町だったとされています。— This area is said to have been a port town since long ago.
+
+**4. ～一方で:** Present a contrasting perspective.  
+例：便利になった一方で、古い町並みは少なくなりました。— While the area became more convenient, the old streetscape became less common.
 
 ## Listen and experience
 
-Use the matching JGT podcast episode and any original audio or video supplied for this day. **Do not display a player or claim that a recording exists until the individual episode URL and media rights have been checked.** Learners can listen for the key vocabulary, note one natural expression and repeat the model phrase.
+Use the matching JGT podcast episode and any original audio or video supplied for this day. Do not display a player or claim that a recording exists until the individual episode URL and media rights have been checked. Listen for dates, period names, place names and phrases that signal an interpretation or source. Record one fact and one question you would like to investigate further.
 
 ## Practise
 
-Choose a historical site and explain when it was built, what it was used for and why it matters.
+**Scenario A — Introduce a site:**  
+ここは＿＿＿です。＿＿＿時代に建てられました。  
+This is ____. It was built in the ____ period.
 
-- **Beginner:** complete the model sentence and say it aloud.
-- **Intermediate:** add a reason, example or follow-up question.
-- **Advanced:** compare alternatives and explain a cultural or practical nuance.
+**Scenario B — Explain a change:**  
+昔は＿＿＿でしたが、現在は＿＿＿です。  
+In the past it was ____, but today it is ____.
+
+**Scenario C — Qualify a historical claim:**  
+記録によると＿＿＿ですが、別の見方もあります。  
+According to the records ____, but there is another interpretation.
+
+- **Beginner:** Describe a historical place using two facts and one adjective.
+- **Intermediate:** Explain an event using a timeline with three stages.
+- **Advanced:** Compare a documented fact, a historical interpretation and a local legend; identify which is which.
 
 ## Mini quiz
 
-What does 時代 mean? A. Era B. Map C. Museum
+**1.** What does 時代 mean? A. Era B. Map C. Museum  
+**2.** Which form is useful for “was built”? A. Passive form B. Potential form C. Volitional form  
+**3.** What does 史料 refer to? A. Historical source material B. Train ticket C. Weather forecast
 
-**Answer and explanation:** A — era / period.
+**Answers:** 1—A, era or period. 2—A, the passive can describe what was built. 3—A, 史料 means historical source material.
 
 ## Cultural note
 
-Historical interpretation can be contested and regional. Distinguish established facts, interpretations and legends when discussing the past.
+Japan's history spans many periods and regional experiences. Historical interpretation can be contested, and local histories may differ from broad national narratives. Distinguish primary sources, later accounts, scholarly interpretations and legends. For dates and site information in a final lesson, verify facts against reliable museum, archive or official heritage sources.
 
 ## Six-step lesson journey
 
-1. Discover the theme and original JGT material.
-2. Learn the level-appropriate vocabulary and grammar.
+1. Discover the theme and review the original JGT material.
+2. Learn period, heritage and historical-source vocabulary.
 3. Listen to the verified matching episode or supplied audio.
-4. Experience the real-life or cultural context.
-5. Practise through speaking, writing and scenario work.
+4. Explore a verified site, object or historical account.
+5. Practise timelines, descriptions and qualified opinions.
 6. Complete the quiz and save progress.
 
 ## Content transfer checklist
 
-- [ ] Review and preserve the user's original page text, images and links.
-- [ ] Confirm the matching podcast episode and any individual media URLs.
+- [ ] Preserve the user's original page text, images, examples and links.
+- [ ] Verify historical dates, names and claims against reliable sources.
+- [ ] Confirm the matching podcast episode and individual media URLs.
 - [ ] Add Yurino's original audio and verified native-speaker audio where supplied.
-- [ ] Expand the quiz with listening, matching and scenario questions.
 - [ ] User review before member-facing publication.
