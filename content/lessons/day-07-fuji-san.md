@@ -66,6 +66,13 @@ A. Summit
 B. Weather  
 C. Photograph
 
+**Answer:** A. Summit.
+
+**Feedback**
+- **A — Summit:** 山頂（さんちょう）is the top or summit of a mountain.
+- **B — Weather:** 天気（てんき）means weather.
+- **C — Photograph:** 写真（しゃしん）means photograph.
+
 **Answer:** A.
 
 ### Intermediate — Plan a visit and explain preparation
@@ -118,6 +125,13 @@ A. 出発する前に、天気予報を確認します。
 B. 出発したい天気です。  
 C. 天気予報を出発しました。
 
+**Answer:** A. 出発する前に、天気予報を確認します。
+
+**Feedback**
+- **A:** means “I check the weather forecast before setting off”; 前に marks the action that happens before departure.
+- **B:** combines “want to depart” with “weather” in a way that does not express checking a forecast.
+- **C:** attaches 出発しました (“departed”) to 天気予報 as though the forecast were the thing departing; the verb-object relationship is incorrect.
+
 **Answer:** A.
 
 ### Advanced — Consider tourism, heritage and environmental responsibility
@@ -168,6 +182,13 @@ A. 登山を計画する際は
 B. 登山を計画したい山  
 C. 登山が計画をください
 
+**Answer:** A. 登山を計画する際は.
+
+**Feedback**
+- **A — 際は:** means “when / on the occasion of”; 登山を計画する際は is a natural formal lead-in to advice about planning a climb.
+- **B:** combines a noun-modifying phrase and 山 in a way that does not mean “when planning a climb”.
+- **C:** misuses particles and ください; it is not a grammatical instruction.
+
 **Answer:** A.
 
 ## Listen and experience
@@ -189,6 +210,14 @@ Create a short visitor guide for someone who wants to see Mount Fuji. Explain wh
 
 Mount Fuji has significance beyond its physical landscape, including connections with religious practice, art and literature. It was inscribed as a UNESCO World Cultural Heritage site for its cultural significance. Weather, access and climbing arrangements can change, so anyone considering a climb should consult current official guidance rather than relying on an old travel article or a language lesson.
 
+
+### Advanced natural expression — preparing for changing conditions
+
+**天候の急変に備えて、出発前に最新の情報を確認しておきましょう。**  
+*Tenkō no kyūhen ni sonaete, shuppatsu mae ni saishin no jōhō o kakunin shite okimashō.*  
+“To prepare for sudden weather changes, check the latest information before setting out.”
+
+**～に備えて** means “in preparation for …”. **～ておく** describes doing something in advance for a future need. For actual climbing advice, use current official information rather than relying on a language example.
 ## Six-step JGT learning journey
 
 1. **Discover** the theme and original JGT material.
