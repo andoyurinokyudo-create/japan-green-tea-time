@@ -1,4 +1,4 @@
-import { Layout, PageHead } from '../../../../../components/Site';
+import { Layout, PageHead } from '../../../../components/Site';
 
 const originalUrl = 'https://sites.google.com/view/yuririyiuiui/musica-2/tourism/shikoku-chugoku?authuser=0';
 const regions = [
