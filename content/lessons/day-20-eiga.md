@@ -96,8 +96,21 @@ The main character moves to a new town and meets various people there.
 **2.** Which word means “protagonist”? A. 主人公 B. 屋台 C. 改札  
 **3.** Which phrase introduces a personal opinion? A. ～と思います B. ～に乗ります C. ～てしまいました
 
-**Answers:** 1—A, director. 2—A, protagonist. 3—A, “I think…”.
+**Answers and detailed feedback**
 
+**1. A — Director.** 監督（かんとく）is the director. Audience is 観客（かんきゃく）; subtitle is 字幕（じまく）.
+
+**2. A — Protagonist.** 主人公（しゅじんこう）is the central character or protagonist. 屋台 is a stall; 改札 is a ticket gate.
+
+**3. A — ～と思います.** This introduces a personal opinion (“I think…”). ～に乗ります means “board/ride”; ～てしまいました describes completion and can imply an unintended or regrettable result.
+
+### Advanced natural expression — giving a balanced film interpretation
+
+**この場面は、主人公の成長を象徴しているように思います。**  
+*Kono bamen wa, shujinkō no seichō o shōchō shite iru yō ni omoimasu.*  
+“I feel that this scene symbolises the protagonist's growth.”
+
+**～ように思います** softens an interpretation (“it seems to me”). Distinguish this from documented production facts or a confirmed statement of the director's intent.
 ## Cultural note
 
 Film genres, distribution and viewing habits change over time. When discussing a film, distinguish your interpretation from the director's stated intention and from a critic's evaluation. Avoid spoilers unless everyone agrees. Any film stills, trailers, posters or clips used in JGT need appropriate rights and attribution.
