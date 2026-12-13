@@ -115,3 +115,11 @@ Festivals may be religious, seasonal, neighbourhood-based or contemporary. Some 
 - [ ] Confirm the matching podcast episode and individual media URLs.
 - [ ] Add Yurino's original audio and verified native-speaker audio where supplied.
 - [ ] User review before member-facing publication.
+
+## JGT audio & video references
+
+- Matsuri video 1: https://youtu.be/AZRR01YOKcM?si=VtrzU8dgkZcr8Gx0
+- Matsuri video 2: https://youtu.be/9qhJ1vhTH7A?si=MUHft7hgpSiuZnuu
+- Matsuri video 3: https://youtu.be/-tKVN2mAKRI?feature=shared
+- Official JGT podcast feed (no individual Day 19 episode URL verified in the audit): [Japan Green Tea Time on Spreaker](https://www.spreaker.com/podcast/japan-green-tea-time--7078992)
+
