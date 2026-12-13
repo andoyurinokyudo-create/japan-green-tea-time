@@ -115,3 +115,12 @@ A lottery is a game of chance, not an investment plan or reliable way to earn mo
 - [ ] Confirm the matching podcast episode and individual media URLs.
 - [ ] Add Yurino's original audio and verified native-speaker audio where supplied.
 - [ ] User review before member-facing publication.
+
+## JGT audio & video references
+
+- Gambling / games of chance video 1: https://youtu.be/LIlZCmETvsY?si=uznYvXN6xWWrzS9w
+- Gambling / games of chance video 2: https://youtu.be/xLu9BHj1Q5Y?si=Ag7Xo4058RiNvX44
+- Gambling / games of chance video 3: https://youtu.be/JmWcY1ARn7M?si=B0ClMLnTbbnhoq2h
+- Official JGT podcast feed (no individual Day 21 episode URL verified in the audit): [Japan Green Tea Time on Spreaker](https://www.spreaker.com/podcast/japan-green-tea-time--7078992)
+- Editorial boundary: present gambling as cultural and language study, not as encouragement or instructions to gamble.
+
