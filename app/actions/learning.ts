@@ -60,4 +60,6 @@ export async function toggleLessonProgress(formData: FormData) {
 
   revalidatePath('/learn');
   revalidatePath('/dashboard');
+  revalidatePath(`/learn/${themeDay}`);
+  revalidatePath(`/episodes/${themeDay}`);
 }
