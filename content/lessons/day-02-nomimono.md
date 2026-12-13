@@ -115,6 +115,11 @@ A. ので  B. より  C. ください
 
 **Answer:** A. ので — it introduces the reason.
 
+**Feedback**
+- **A — ので:** gives a reason: “Because the aroma is good, I often drink hōjicha.”
+- **B — より:** is used in comparisons (“than”) and would need a comparison structure, not this reason clause.
+- **C — ください:** makes a request (“please give me…”), so it cannot connect the reason to the result.
+
 ### Advanced — Discuss Japanese tea and drinking culture
 
 **Can-do goal:** Describe differences between tea styles, explain a personal preference with qualification, and ask informed follow-up questions.
@@ -165,6 +170,14 @@ C. 種類をください
 
 **Answer:** A. 種類によって.
 
+
+### Advanced natural expression — qualifying a recommendation
+
+**初めて飲む方には、香りが穏やかなほうじ茶もおすすめです。**  
+*Hajimete nomu kata ni wa, kaori ga odayaka na hōjicha mo osusume desu.*  
+“For someone trying it for the first time, hōjicha with its gentle aroma is also a good recommendation.”
+
+**～方には** is a considerate way to frame a recommendation for a particular audience. **も** adds another option; it does not imply that one drink is best for everyone.
 ## Listen and experience
 
 Use the matching JGT podcast episode and any original audio or video supplied for this day once the exact episode URL and media rights have been verified. The learner's listening mission:
