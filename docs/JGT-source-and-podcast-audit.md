@@ -400,3 +400,11 @@ Record this as the original Day 19 Matsuri (祭り / Japanese festivals) source.
 ### Day 19 Matsuri source retrieval retry (14 December 2026)
 
 At the user's request, retried the exact Day 19 Google Sites URL, the same path without the authuser query parameter, the site's root URL and its /musica-2 parent URL. The browser reader returned an access/internal error for the Matsuri page and could not access the root or parent pages. A web search for the site's distinctive name and Matsuri topic did not surface an indexed copy of this user's page. No original lesson text, images, or embedded media could be recovered in this attempt. Do not infer that the page is deleted; its content remains unverified due to reader access limitations. To retrieve the original faithfully, request a Google Sites published export/print-to-PDF or pasted page content if the owner can provide it.
+
+
+### Day 20 source URL update (14 December 2026)
+
+User-provided Day 20 source:
+https://sites.google.com/view/yuririyiuiui/musica-2/entertainment/amusement/movies?authuser=0
+
+Record this as the original Day 20 Eiga / Movies (映画) source. Preserve the existing Day 20 theme and distinguish this original page from the broader Studio Ghibli / animation lesson on Day 26. The exact URL was opened with the browser reader on 14 December 2026 but returned an internal/access error. A web search did not surface an indexed copy of this specific user-owned page; unrelated movie pages appeared and were not used as substitutes. The page's visible text, embedded media and images remain unverified.
