@@ -115,3 +115,10 @@ Omamori, omikuji and auspicious customs vary by shrine, temple, region and indiv
 - [ ] Confirm the matching podcast episode and individual media URLs.
 - [ ] Add Yurino's original audio and verified native-speaker audio where supplied.
 - [ ] User review before member-facing publication.
+
+## JGT audio & video references
+
+- Day 16 Luck / Fortune video 1: https://youtu.be/Jy-QS27q7lA?si=Ti8TbEGyu6KPlAEE
+- Day 16 Luck / Fortune video 2: https://youtu.be/R7wI90H6Wuc?si=vKJ73Xt0qTkd844y
+- Official JGT podcast feed (no individual Day 16 episode URL verified in the audit): [Japan Green Tea Time on Spreaker](https://www.spreaker.com/podcast/japan-green-tea-time--7078992)
+
