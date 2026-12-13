@@ -5,6 +5,7 @@ function inline(text: string): ReactNode[] {
   return text.split(tokenPattern).filter(Boolean).map((part, index) => {
     const link = part.match(/^\[([^\]]+)\]\((https?:\/\/[^)]+)\)$/);
     if (link) return <a className="textlink" href={link[2]} target="_blank" rel="noreferrer" key={index}>{link[1]}</a>;
+    if (/^https?:\/\//.test(part)) return <a className="textlink" href={part} target="_blank" rel="noreferrer" key={index}>{part}</a>;
     if (part.startsWith('**') && part.endsWith('**')) return <strong key={index}>{part.slice(2, -2)}</strong>;
     if (part.startsWith('`') && part.endsWith('`')) return <code key={index}>{part.slice(1, -1)}</code>;
     return <span key={index}>{part}</span>;
