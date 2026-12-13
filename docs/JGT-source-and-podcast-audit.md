@@ -210,3 +210,11 @@ User-provided Day 8 source:
 https://sites.google.com/view/kolpoooo?usp=sharing
 
 Record this as an original Day 8 source page alongside the owner-confirmed podcast mapping already noted above: use the Kansai portion of the combined “Day 8- Owarai/Kansai” episode for Day 8, while cross-linking the Owarai/comedy portion to Day 11. The Google Sites URL has been recorded; its page text, embedded media and images have not yet been verified.
+
+
+### Side episode source — Shikoku, Kyushu and Okinawa (14 December 2026)
+
+User-provided side-episode source:
+https://sites.google.com/view/g-can-ji?usp=sharing
+
+Owner clarification: this side episode covers **Shikoku, Kyushu and Okinawa**. Keep it in the supplementary podcast / regional-travel content inventory rather than assigning it to or replacing one of the 28 core programme days. It may be cross-linked from relevant regional tourism lessons where appropriate, while preserving its identity as a side episode. The URL is recorded; the page text, embedded media and images have not yet been verified.
