@@ -206,3 +206,11 @@ Tohoku is not a single uniform destination. Its six prefectures have distinct lo
 - [ ] Add Yurino's original audio and verified native-speaker audio where supplied.
 - [ ] Check current official information before including practical travel advice.
 - [ ] Obtain user review before member-facing publication.
+
+## JGT audio & video references
+
+- Main Day 6 video: https://youtu.be/UzRVEQDxiOo?si=dvm4PFL7y9pibJVq
+- Additional Day 6 video: https://youtu.be/pdbSLpBgQ2I?si=nD-IZddI91j8t_Nu
+- Official JGT podcast feed: [Japan Green Tea Time on Spreaker](https://www.spreaker.com/podcast/japan-green-tea-time--7078992)
+- Podcast editorial mapping: retain both the Tohoku episode and the Tourism / Ryokousuru episode for Day 6. The public listing described the latter as “Day 8 — tourism”; preserve this title discrepancy and do not silently rename it.
+
