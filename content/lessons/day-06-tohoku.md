@@ -140,7 +140,7 @@ C. 郷土料理がどこですかを。
 **Useful language**
 
 - 東北は六県それぞれに異なる歴史や食文化があり、一括りにはできません。  
-  — Tōhoku wa rokken sorezore ni kotなる rekishi ya shokubunka ga ari, hitokukuri ni wa dekimasen.  
+  — Tōhoku wa rokken sorezore ni 異なる rekishi ya shokubunka ga ari, hitokukuri ni wa dekimasen.  
   — Each of Tohoku's six prefectures has its own history and food culture, so they cannot simply be treated as one.
 - 観光は地域経済を支える一方で、自然環境や住民生活への配慮も求められます。  
   — Kankō wa chiiki keizai o sasaeru ippō de, shizen kankyō ya jūmin seikatsu e no hairyo mo motomeraremasu.  
