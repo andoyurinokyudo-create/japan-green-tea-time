@@ -309,3 +309,21 @@ Keep this alongside the previously recovered Day 13 source:
 https://sites.google.com/view/jikmujp/office
 
 Do not replace either source. The newly supplied exact URL was retried with the browser reader on 14 December 2026 and was inaccessible; its page text, embedded media and images have not yet been verified.
+
+
+### User-supplied Day 13 URL requiring theme confirmation (14 December 2026)
+
+The user supplied the following URL in a message labelled “13”:
+https://sites.google.com/view/kolplp/trains
+
+This URL is already recorded as a Day 12 Trains / Densha source and its path is explicitly `/trains`. Preserve the exact user submission in the inventory, but flag its Day 13 assignment as **unconfirmed / apparent day-theme mismatch**. Do not silently reassign it to Day 13 or treat it as an Office source. Ask the owner to confirm whether this is an intentional cross-reference or whether a different Day 13 URL was intended.
+
+### Day 14 additional source URL update (14 December 2026)
+
+User-provided Day 14 Rekishi / History source:
+https://sites.google.com/view/yuririyiuiui/musica-2/culture/history?authuser=0
+
+Keep this alongside the previously recovered Day 14 source:
+https://sites.google.com/view/remishiop/history
+
+Do not replace either source. The newly supplied exact URL was not yet content-verified; its page text, embedded media and images remain unverified.
