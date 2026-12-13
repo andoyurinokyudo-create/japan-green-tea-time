@@ -2,7 +2,7 @@
 
 **Review date:** 14 December 2026  
 **Working branch:** `integrate-original-google-sites`  
-**Status:** In progress — source comparison is blocked by inaccessible original Google Sites content.
+**Status:** In progress — supplied media inventory checked against lesson drafts; original-source comparison remains partial because most original Google Sites pages are inaccessible to the reader.
 
 ## Executive status
 
@@ -561,3 +561,18 @@ Direct Amazon Music episode links are retained only for the episodes whose title
 ### Review and release boundary
 
 The media links and supplementary index are part of the private editorial review drafts, not approved member-facing lessons. The original Google Sites source comparison remains incomplete where pages could not be retrieved. Keep the drafts private and retain the existing website design. No production deployment, PR merge, membership redesign, or changes to payment settings are authorised by this content update.
+
+
+## Media inventory check — 14 December 2026
+
+- Checked the media-reference sections in all 28 numbered lesson drafts.
+- Confirmed the recent owner-supplied references are recorded in their intended lesson files, including the shared workplace video in Days 10 and 13; the Ofuro and Owarai cross-references in Day 15; both Yuki videos in Day 23; the additional Day 20 movie video; the additional Day 24 playfulness video; and the Kōshien reference in Day 28.
+- Checked the supplementary media index for Theatre, Cosmetics, Anime & Comics, Kazoku, Yuki, Hatsumei, Ofuro, Hot Limit, Kōshien and Kyushu & Okinawa.
+- This is an inventory check only. It confirms that the URLs are recorded in the project files; it does not certify that each video remains available, identify its full contents, or grant permission to embed/reproduce it.
+- Day-specific podcast URLs remain verified only for the episodes listed in the podcast cross-check above. For other days, retain the official show feed rather than guessing an episode URL.
+
+## Current code-preview note
+
+- The Vercel build log reviewed for commit 352107f reported three unresolved components/Site imports. The current integration-branch versions of those three pages have since been checked and contain the corrected relative import depths.
+- A preview deployment for the newer content commits has not yet been found. Do not treat the older failed deployment as a test of the latest branch state.
+- No production deployment or member-facing content release is authorised by this audit.
