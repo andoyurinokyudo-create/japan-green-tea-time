@@ -28,6 +28,16 @@ const menu = [
   ['揚げ','age','deep-fried'],['大盛り','ōmori','large serving'],['普通','futsū','regular / normal']
 ];
 
+const foodGuide = [
+  {place:'Jimbocho, Tokyo',title:'Japanese curry',detail:'Explore the curry culture associated with Jimbocho, including rich spices and soup-curry-style gravy.'},
+  {place:'Japan',title:'Unagi and kabayaki',detail:'Learn about grilled eel, the sweet soy-based kabayaki glaze and unagi bento.'},
+  {place:'Japan',title:'Kakigōri and mochi pancakes',detail:'Discover shaved ice and fluffy, soft-textured Japanese-style pancakes.'},
+  {place:'Everyday food culture',title:'Onigirazu and kyaraben',detail:'Explore rice-sandwich style onigirazu and character-themed bento presentation.'},
+  {place:'Shizuoka · Suruga Bay',title:'Seafood and the sea',detail:'Connect local seafood with Shizuoka and the waters of Suruga Bay.'},
+  {place:'Ramen culture',title:'Jiro-style ramen',detail:'Practise understanding custom orders for noodle firmness, oil and vegetables.'},
+  {place:'Yokocho · Yokohama · Kichijoji',title:'Neighbourhood food culture',detail:'Notice how food alleys and neighbourhoods shape the experience of eating out in Japan.'}
+];
+
 const scenarios = [
   {title:'Ordering curry in Jimbocho',prompt:'You want to ask how spicy the curry is and order a regular portion.',lines:[['You','このカレーは辛いですか。','Is this curry spicy?'],['Staff','少し辛いです。','It is a little spicy.'],['You','普通の量でお願いします。','A regular portion, please.']]},
   {title:'Customising Jiro-style ramen',prompt:'You are asked about your preferences. Explain that you want less oil.',lines:[['Staff','油はどうしますか。','What would you like for the oil?'],['You','油は少なめでお願いします。','Less oil, please.'],['You','野菜は普通でお願いします。','Regular vegetables, please.']]},
@@ -82,6 +92,7 @@ export default function DayOneLesson({level}:{level:Level}) {
       <div className="eyebrow">04 · EXPERIENCE</div><h2>Choose your restaurant moment.</h2><p>{scenarios[scenario].prompt}</p>
       <div className="dayone-tabs">{scenarios.map((s,i)=><button type="button" key={s.title} className={scenario===i?'active':''} onClick={()=>setScenario(i)}>{s.title}</button>)}</div>
       <div className="dayone-dialogue"><h3>{scenarios[scenario].title}</h3>{scenarios[scenario].lines.map(([who,jp,en],i)=><article key={i}><small>{who}</small><div><strong>{jp}</strong><p>{en}</p></div><button type="button" onClick={()=>speak(jp)}>▶</button></article>)}</div>
+      <div className="dayone-guide"><div className="eyebrow">FOOD & TRAVEL GUIDE</div><h3>Follow the flavours across Japan.</h3><p>A first look at the dishes and places featured in the original JGT Food theme. Venue-specific recommendations and directions can be added when the original page details are transferred.</p><div className="dayone-guide-grid">{foodGuide.map((item)=><article key={item.title}><span>{item.place}</span><h4>{item.title}</h4><p>{item.detail}</p></article>)}</div></div>
     </section>
 
     <section className="dayone-section">
