@@ -122,7 +122,7 @@ Bowing, forms of address and honorific language vary by context, region, organis
 
 - Day 10 video 1: https://youtu.be/dSXvVmwJxh4?si=xiaaZTdIvvMrTvMN
 - Day 10 video 2: https://youtu.be/Ok-4jI24m8g?si=p-0R4NrvShi3Lk99
-- Day 10 video 3: https://youtu.be/CX-un4obyU0?si=oNadKhYWW-KkBXH8 (also shared with Day 13 Workplace Culture)
+- Day 10 video 3: https://youtu.be/CX-un4obyU0?si=309qyvEBdphnCE9V (also shared with Day 13 Workplace Culture)
 - Podcast: [Day 10 — Reigi](https://music.amazon.co.jp/podcasts/61e3f442-f6ac-49d3-b613-3e9b29bf3823/episodes/de6784da-e1ce-4006-8122-43fdc3abb91c/japan-green-tea-time-day-10--reigi-ayamaru)
 - Official JGT podcast feed: [Japan Green Tea Time on Spreaker](https://www.spreaker.com/podcast/japan-green-tea-time--7078992)
 
