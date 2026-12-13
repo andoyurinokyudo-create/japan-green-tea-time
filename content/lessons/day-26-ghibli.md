@@ -118,3 +118,10 @@ Studio Ghibli is a major Japanese animation studio with a distinctive body of wo
 - [ ] Check rights and permissions for all artwork, stills, trailers and audio.
 - [ ] Confirm the matching podcast episode and individual media URLs.
 - [ ] User review before member-facing publication.
+
+## JGT audio & video references
+
+- Day 26 Studio Ghibli video: https://youtu.be/HZd-vLLeSt0?si=HoBN87TnxRWO2aM8
+- Official JGT podcast feed (no individual Day 26 episode URL verified in the audit): [Japan Green Tea Time on Spreaker](https://www.spreaker.com/podcast/japan-green-tea-time--7078992)
+- Cross-link the supplementary Anime & Comics feature and Day 20 Movies without merging their distinct lesson identities.
+
