@@ -337,3 +337,14 @@ The user has confirmed that https://sites.google.com/view/kolplp/trains belongs 
 ### Owner confirmation — Day 13 / Kaisha / Office (14 December 2026)
 
 The user has reconfirmed that https://sites.google.com/view/yuririyiuiui/musica-2/culture/office?authuser=0 is the intended **Day 13 — Kaisha / Office** source. Keep it alongside the previously recovered Office source https://sites.google.com/view/jikmujp/office. The separate https://sites.google.com/view/kolplp/trains URL remains assigned to Day 12 only.
+
+
+### Day 15 additional source URL update (14 December 2026)
+
+User-provided Day 15 Onsen source:
+https://sites.google.com/view/yuririyiuiui/musica-2/culture/onsen?authuser=0
+
+Keep this alongside the previously recovered Day 15 source:
+https://sites.google.com/view/kom-yuky/onsen
+
+Do not replace either source. The newly supplied exact URL has been recorded; its page text, embedded media and images have not yet been verified.
