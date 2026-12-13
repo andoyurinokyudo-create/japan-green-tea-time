@@ -53,3 +53,19 @@ Each draft should be reviewed against the following before approval:
 - Day 28 now has a Kōshien cultural/language spotlight and more explanatory quiz feedback.
 - Day 25, Day 27 and Day 21 now have expanded quiz feedback.
 - Original source comparison, remaining quiz-feedback improvements, native-speaker/Yurino audio, workbook production and final device testing remain open tasks.
+
+
+## Editorial pass — 14 December 2026 (continued)
+
+- Expanded quiz feedback so each option is explained, not just the answer letter, across Days 1 and 3–20, 22–24 and 26. Days 21, 25, 27 and 28 already received expanded explanations in the earlier pass. Day 2 now has option-by-option feedback at all three levels.
+- Added advanced, natural Japanese expression extensions across the reviewed lessons, with register notes and English glosses. Examples are labelled as supplementary teaching material and do not replace Yurino's original wording.
+- Strengthened Day 14's historical-method section: documented evidence, scholarly interpretation, and legend/later tradition are explicitly separated, with Japanese attribution phrases.
+- Created `content/workbooks/jgt-28-day-workbook-draft.md`, a private workbook draft with a vocabulary-card template, spaced-retrieval schedule, daily theme prompts, cumulative checkpoints and owner/editorial release checks.
+- Quiz and workbook material remains draft content. It still requires Japanese editorial proofing, comparison with original Google Sites material, and owner approval before any member-facing release.
+
+### Remaining lesson-quality work
+
+- Day 2 beginner feedback and its intermediate/advanced checks are present; confirm all three check blocks during final proofreading.
+- Day 10–16 and 17–20/22–24/26 quiz feedback has been expanded from the existing question options. Add listening-based and open-response assessment only when the actual source audio/transcript and marking rubric are available.
+- Review Days 21, 25, 27 and 28 again as part of the final consistency pass, even though their quiz feedback was improved earlier.
+- No audio recording is implied by the workbook or these edits. Yurino/native-speaker audio must be supplied and permission-checked before inclusion.
