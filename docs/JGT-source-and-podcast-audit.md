@@ -287,3 +287,25 @@ Keep this alongside the previously recovered Day 12 source:
 https://sites.google.com/view/kolplp/trains
 
 Do not replace either source. The newly supplied exact URL was retried with the browser reader on 14 December 2026 and was inaccessible; its page text, embedded media and images have not yet been verified. The Amazon Music Day 12 Trains/Densha episode mapping remains recorded above.
+
+
+### Day 12 additional source URL update — root page (14 December 2026)
+
+User-provided Day 12 Trains / Densha source:
+https://sites.google.com/view/kolplp?usp=sharing
+
+Keep this alongside both previously recorded Day 12 source pages:
+- https://sites.google.com/view/kolplp/trains
+- https://sites.google.com/view/yuririyiuiui/musica-2/culture/trains?authuser=0
+
+Do not replace or merge these source URLs. The exact root-page URL was retried with the browser reader on 14 December 2026 and was inaccessible; its page text, embedded media and images have not yet been verified.
+
+### Day 13 source URL update (14 December 2026)
+
+User-provided Day 13 Kaisha / Office source:
+https://sites.google.com/view/yuririyiuiui/musica-2/culture/office?authuser=0
+
+Keep this alongside the previously recovered Day 13 source:
+https://sites.google.com/view/jikmujp/office
+
+Do not replace either source. The newly supplied exact URL was retried with the browser reader on 14 December 2026 and was inaccessible; its page text, embedded media and images have not yet been verified.
