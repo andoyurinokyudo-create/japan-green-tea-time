@@ -1,22 +1,33 @@
 # Day 28 — Sports
 
-**Supōtsu · スポーツ · 運動する (undō suru)**
+**Supōtsu · スポーツ · 運動する (undō suru)**  
+**Category:** Health & Fitness
 
-> Editorial draft for the JGT member programme. Preserve and incorporate the user's original source-page material before publication. This draft is not a replacement for that material.
+> Expanded editorial working draft. It does not yet replace the original JGT source page or constitute an approved member-facing lesson.
 
 ## Discover
-Discussing sports, training, teams, rules and personal activity goals.
+
+Talk about sports, exercise, teams, training, competitions and personal activity goals. Learn to describe a sport, explain how often you practise and discuss a match. Sports language also offers a natural way to talk about teamwork, effort and fair play.
 
 ## Learning pathways
 
-### Beginner
-Recognise the theme vocabulary and use the model phrase in a short, supported exchange. Practise asking and answering one practical question.
+### Beginner — Sports you enjoy
+- Name familiar sports and say which ones you like.
+- Ask someone what sport they play or watch.
+- **Speaking task:** Describe your favourite sport and say how often you do it.
+- **Can-do goal:** Exchange basic information about sports and activity.
 
-### Intermediate
-Explain a preference, plan or experience with a reason and a follow-up detail. Combine two or more ideas using the grammar focus.
+### Intermediate — Training and matches
+- Describe training routines, match results and team roles.
+- Use frequency expressions, ～ことがあります and ～ために.
+- **Speaking task:** Explain how you prepare for a match or improve a skill.
+- **Can-do goal:** Describe a sports experience with reasons and details.
 
-### Advanced
-Discuss the theme with nuance, compare perspectives and qualify opinions. Distinguish personal experience from general statements and support an explanation with an example.
+### Advanced — Performance and sports culture
+- Discuss tactics, teamwork, competition and the role of sport in communities.
+- Compare individual and team sports and support an opinion with examples.
+- **Speaking task:** Present a short analysis of a match or sporting event, distinguishing observation from personal interpretation.
+- **Can-do goal:** Discuss sports with nuance and context.
 
 ## Vocabulary
 
@@ -24,43 +35,83 @@ Discuss the theme with nuance, compare perspectives and qualify opinions. Distin
 |---|---|---|
 | スポーツ | supōtsu | sports |
 | 運動 | うんどう / undō | exercise |
-| 試合 | しあい / shiai | match / game |
-| 選手 | せんしゅ / senshu | athlete / player |
-| 練習 | れんしゅう / renshū | practice / training |
+| 試合 | しあい / shiai | match; game |
+| 選手 | せんしゅ / senshu | athlete; player |
+| 練習 | れんしゅう / renshū | practice; training |
+| チーム | chīmu | team |
+| 勝つ | かつ / katsu | to win |
+| 負ける | まける / makeru | to lose |
+| 応援 | おうえん / ōen | cheering; support |
+| 競技 | きょうぎ / kyōgi | sporting event; discipline |
+| 記録 | きろく / kiroku | record; result |
+| 目標 | もくひょう / mokuhyō | goal; target |
 
-## Useful expression
-週に三回、運動しています。— Shū ni sankai, undō shite imasu. — I exercise three times a week.
+## Useful expressions
+
+- 週に三回、運動しています。— Shū ni sankai, undō shite imasu. — I exercise three times a week.
+- どのチームを応援していますか。— Dono chīmu o ōen shite imasu ka. — Which team do you support?
+- 昨日の試合はどうでしたか。— Kinō no shiai wa dō deshita ka. — How was yesterday's match?
+- 試合に勝つために、毎日練習しています。— Shiai ni katsu tame ni, mainichi renshū shite imasu. — I practise every day in order to win the match.
+- 一度、その競技を見たことがあります。— Ichido, sono kyōgi o mita koto ga arimasu. — I have seen that sport once.
 
 ## Grammar and communication focus
-Use frequency expressions such as 週に三回; use ～ことがあります to describe experience.
+
+**1. Frequency expressions:** Use 週に三回, 毎日, 月に一度 and similar phrases.  
+例：週に二回、テニスをします。— I play tennis twice a week.
+
+**2. ～ことがあります:** Describe an experience.  
+例：日本でラグビーの試合を見たことがあります。— I have watched a rugby match in Japan.
+
+**3. ～ために:** Explain a goal or purpose.  
+例：体力をつけるために、走っています。— I run to build stamina.
+
+**4. ～ながら:** Describe simultaneous actions.  
+例：音楽を聞きながら、ストレッチをします。— I stretch while listening to music.
 
 ## Listen and experience
-Use the matching JGT podcast episode and any original audio or video supplied for this day. Do not claim that a recording exists or display an episode player until the individual episode URL and media rights have been checked. Listen for key vocabulary, note one natural expression and repeat the model phrase.
+
+Use the matching JGT podcast episode and any original audio or video supplied for this day. Do not display a player or claim that a recording exists until the individual episode URL and media rights have been checked. Listen for team names, scores, action verbs and expressions of support. Note whether the speaker is describing a result, a personal reaction or a tactical opinion.
 
 ## Practise
-- **Beginner:** complete the model sentence and say it aloud.
-- **Intermediate:** add a reason, example or follow-up question.
-- **Advanced:** compare alternatives and explain a cultural or practical nuance.
+
+**Scenario A — Ask about a sport:**  
+どんなスポーツをしていますか。— What sport do you play?
+
+**Scenario B — Describe a routine:**  
+毎週末、友達とサッカーをしています。— I play football with friends every weekend.
+
+**Scenario C — Discuss a match:**  
+チーム全員が協力したので、いい試合になりました。— It was a good match because the whole team worked together.
+
+- **Beginner:** Name a sport, say whether you play or watch it and give one reason.
+- **Intermediate:** Describe a training routine with frequency, purpose and one experience.
+- **Advanced:** Analyse a match using observations about tactics or teamwork, then clearly label your personal opinion.
 
 ## Mini quiz
-What does 試合 mean? A. Training B. Match C. Player
 
-**Answer:** B — match.
+**1.** What does 試合 mean? A. Training B. Match C. Player  
+**2.** Which word means “to support/cheer for a team”? A. 応援 B. 改札 C. 香水  
+**3.** Which expression introduces the purpose of training? A. ～ために B. ～そうです C. ～ながらも
+
+**Answers:** 1—B, match. 2—A, support or cheer. 3—A, ～ために expresses purpose.
 
 ## Cultural note
-Sports culture differs by school, club, professional league and region. Explain the context of a team or event rather than generalising.
 
-## Six-step JGT learning journey
-1. Discover the theme and original JGT material.
-2. Learn level-appropriate vocabulary and grammar.
+Sports culture differs by school, club, professional league, region and individual. Some sports have distinctive traditions and supporter customs, but avoid assuming every team or event follows the same practices. Verify current schedules, results, athlete information and event details before adding them to the published lesson. Respect venue rules and media rights for match footage and photographs.
+
+## Six-step lesson journey
+
+1. Discover the theme and review the original JGT material.
+2. Learn sports, training and competition vocabulary.
 3. Listen to the verified matching episode or supplied audio.
-4. Experience the real-life or cultural context.
-5. Practise through speaking, writing and scenario work.
+4. Explore a verified sports example or event.
+5. Practise describing routines, matches and opinions.
 6. Complete the quiz and save progress.
 
 ## Content transfer checklist
-- [ ] Review and preserve the user's original page text, images and links.
+
+- [ ] Preserve the user's original page text, images, examples and links.
+- [ ] Verify current team, event and athlete information before publication.
+- [ ] Check image, video and broadcast rights for sports media.
 - [ ] Confirm the matching podcast episode and individual media URLs.
-- [ ] Add Yurino's original audio and verified native-speaker audio where supplied.
-- [ ] Expand the quiz with listening, matching and scenario questions.
 - [ ] User review before member-facing publication.
