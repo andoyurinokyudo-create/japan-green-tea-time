@@ -81,7 +81,21 @@ Then practise ordering: point to an item and say **これをください。**
    - B. を
    - C. に
 
-**Answers:** 1-B, 2-C, 3-A.
+**Answers and detailed feedback**
+
+**1. B — Food.** 食べ物（たべもの）means food. 飲み物（のみもの）means drink; レストラン means restaurant.
+
+**2. C — これをください.** This means “This one, please.” これは何ですか asks “What is this?”; おいしいです means “It is delicious” and does not make a request.
+
+**3. A — が.** The natural sentence is **ご飯が好きです** (“I like rice / meals”). 好き is a na-adjective-like expression that commonly marks the liked item with が. を marks a direct object with verbs such as 食べます; に has other roles and does not fit this pattern.
+
+### Advanced natural expression — making a request sound considerate
+
+**おすすめがあれば、教えていただけますか。**  
+*Osusume ga areba, oshiete itadakemasu ka?*  
+“If you have a recommendation, could you let me know?”
+
+**～があれば** means “if there is / if you have…”, and **～ていただけますか** is a polite request. In a busy restaurant, a shorter **おすすめは何ですか** is also natural.
 
 ### Cultural note
 
