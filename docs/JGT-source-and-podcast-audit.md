@@ -268,3 +268,11 @@ https://sites.google.com/view/waraihu?usp=sharing
 Record this as the original Day 11 Owarai / Japanese comedy source page. The URL was checked with the browser reader on 14 December 2026, but the page was inaccessible to the reader; its visible text, embedded media and images have not been verified.
 
 Keep the owner-confirmed podcast mapping: use the Owarai/comedy portion of the combined “Day 8- Owarai/Kansai” episode for Day 11, while the Kansai portion belongs to Day 8. Preserve the separate Day 11 Google Sites source and do not assume it duplicates the podcast episode.
+
+
+### Side episode source — Japanese Theatre (14 December 2026)
+
+User-provided side-episode source:
+https://sites.google.com/view/yuririyiuiui/musica-2/culture/theatre?authuser=0
+
+Record this as a supplementary Japanese Theatre / performing-arts side episode, separate from the 28 core programme days. It may be cross-linked from relevant culture lessons where appropriate, but must retain its identity as a side episode. The URL is recorded; the page text, embedded media and images have not yet been verified.
