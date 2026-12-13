@@ -494,3 +494,11 @@ User-provided Day 28 source:
 https://sites.google.com/view/kim-moou/sports
 
 Record this as the original Day 28 Sports source, matching the existing Day 28 Sports lesson theme. The exact URL was checked with the browser reader on 14 December 2026 but was not retrievable; its visible text, embedded media and images have not been verified. Do not treat the access failure as evidence that the page has been deleted.
+
+
+### Day 27 source URL update (14 December 2026)
+
+User-provided Day 27 source:
+https://sites.google.com/view/iujujujujin?usp=sharing
+
+Record this as the original Day 27 Kenkou / Health & Everyday Wellbeing (健康) source, matching the existing Day 27 lesson theme. The exact URL was checked with the browser reader on 14 December 2026 but was inaccessible; its visible text, embedded media and images have not been verified. Do not treat the access error as evidence that the page has been deleted.
