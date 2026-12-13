@@ -46,7 +46,7 @@ export default async function LearnPage({ searchParams }: { searchParams: Promis
     .eq('user_id', user.id);
 
   const completed = new Set((progress || [])
-    .filter((item) => item.completed)
+    .filter((item) => item.completed && allowedLevels.includes(item.learning_level as Level))
     .map((item) => `${item.learning_level}:${item.theme_day}`));
   const total = allowedLevels.length * siteData.themes.length;
   const finished = completed.size;
