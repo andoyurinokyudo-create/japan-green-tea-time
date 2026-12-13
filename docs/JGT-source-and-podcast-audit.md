@@ -1,0 +1,71 @@
+# JGT source and podcast audit
+
+**Review date:** 14 December 2026  
+**Working branch:** `jgt-membership-preview`  
+**Status:** In progress — source comparison is blocked by inaccessible original Google Sites content.
+
+## Executive status
+
+- All 28 lesson Markdown drafts exist in `content/lessons/`.
+- The expanded drafts are working editorial material, not verified reproductions of the original Google Sites pages.
+- The supplied Google Sites URLs could not be retrieved by the available browser/source reader. This does not prove that the pages are unpublished or unavailable to the owner.
+- The podcast show page is publicly discoverable. Its Amazon Music episode listing exposes a number of JGT episode titles and direct episode pages.
+- Do not publish unverified episode links, original photographs, named venue recommendations, or copied third-party media as if their provenance and permissions were confirmed.
+
+## Original source pages to compare
+
+| Source | Intended use | Retrieval status |
+|---|---|---|
+| https://sites.google.com/view/rfgtcc/food | Original JGT Food page and source material | Direct retrieval unavailable in this review |
+| https://sites.google.com/view/rfgtcc?usp=sharing | Original JGT site / programme | Direct retrieval unavailable in this review |
+| https://sites.google.com/view/ppppppppaasn/bakery | Day 3 Breakfast & Bakeries source | Direct retrieval unavailable in this review |
+| https://www.spreaker.com/podcast/japan-green-tea-time--7078992 | Official JGT Spreaker show | Show page accessible; individual episode index is incomplete in the browser extraction |
+
+The Day 3 draft currently preserves known topic pointers from prior project work: shio pan, cream pan, melon pan, kare pan, taiyaki, Japanese breakfast and obento, and bakery visits associated with Asakusa and Ebina. These are not yet checked against the complete source page, and specific business details must not be invented.
+
+## Podcast episode cross-check
+
+The following direct episode pages were visible in the public Amazon Music listing for **Japan Green tea Time**. The links are useful corroboration of episode existence and titles; they are not proof that an episode fully matches the corresponding lesson draft.
+
+| Programme day | Visible episode title | Mapping status |
+|---|---|---|
+| 1 | [Episode-1 Food/tabemono](https://music.amazon.co.jp/podcasts/61e3f442-f6ac-49d3-b613-3e9b29bf3823/episodes/176f4837-aa3e-4e43-8224-4cba52328086/japan-green-tea-time-episode-1-food-tabemono) | Title matches Day 1 |
+| 2 | [Day2- Drinks/Nomimono](https://music.amazon.co.jp/podcasts/61e3f442-f6ac-49d3-b613-3e9b29bf3823/episodes/d07732bf-d562-4b3f-975a-da58d749793a/japan-green-tea-time-day2--drinks-nomimono) | Title matches Day 2 |
+| 3 | [Day 3- Asagohan to pan](https://music.amazon.co.jp/podcasts/61e3f442-f6ac-49d3-b613-3e9b29bf3823/episodes/6524249b-a8a6-45e7-b056-68acbd0ba01e/japan-green-tea-time-day-3--asagohan-to-pan) | Title matches Day 3 |
+| 4 | [Day 4- Konbini to Okashi](https://music.amazon.co.jp/podcasts/61e3f442-f6ac-49d3-b613-3e9b29bf3823/episodes/b10c5f95-2016-4f18-a6da-6f9fb20fb89b/japan-green-tea-time-day-4--konbini-to-okashi) | Title matches Day 4 |
+| 5 | [Day 5- Karaoke to Uta](https://music.amazon.co.jp/podcasts/61e3f442-f6ac-49d3-b613-3e9b29bf3823/episodes/f045e920-1d64-4c4e-8cfc-224934201d96/japan-green-tea-time-day-5--karaoke-to-uta) | Title matches Day 5 |
+| 6 | [Day 6-Tohoku](https://music.amazon.co.jp/podcasts/61e3f442-f6ac-49d3-b613-3e9b29bf3823/episodes/f333366d-d703-422f-b00d-898ef72c53f6/japan-green-tea-time-day-6-tohoku) | Title matches Day 6 |
+| 7 | [Day 7-Fujisan](https://music.amazon.co.jp/podcasts/61e3f442-f6ac-49d3-b613-3e9b29bf3823/episodes/d408e119-8296-4b1a-bda2-ec2f1bdf4a28/japan-green-tea-time-day-7-fujisan) | Title matches Day 7 |
+| 8 | [Day 8- Owarai/Kansai](https://music.amazon.co.jp/podcasts/61e3f442-f6ac-49d3-b613-3e9b29bf3823/episodes/6270c74c-bec3-4699-b07b-82573af8a5d7/japan-green-tea-time-day-8--owarai-kansai) | Combined title; confirm whether it covers both Day 8 Kansai and Day 11 Owarai |
+| 9 | [Day 9-Kanji](https://music.amazon.co.jp/podcasts/61e3f442-f6ac-49d3-b613-3e9b29bf3823/episodes/9dd81f85-5e50-4519-a2e9-24b818a7657b/japan-green-tea-time-day-9-kanji) | Title matches Day 9 |
+| 10 | [Day 10- Reigi (ayamaru)](https://music.amazon.co.jp/podcasts/61e3f442-f6ac-49d3-b613-3e9b29bf3823/episodes/de6784da-e1ce-4006-8122-43fdc3abb91c/japan-green-tea-time-day-10--reigi-ayamaru) | Title matches Day 10 |
+| 11 | No separate Day 11 title visible in the retrieved listing | Unverified; do not attach Day 8 combined episode without confirmation |
+| 12 | [Day 12- Trains/densha](https://music.amazon.co.jp/podcasts/61e3f442-f6ac-49d3-b613-3e9b29bf3823/episodes/8f0ccef2-23ee-4528-ba01-3d7cd60382e7/japan-green-tea-time-day-12--trains-densha) | Title matches Day 12 |
+| 13–28 | No matching day-specific title visible in the retrieved listing | Unverified in the public listing reviewed; may exist elsewhere or be unpublished |
+
+### Additional episode-title anomalies
+
+- A separate episode titled **“Day 6- Tourism/Ryokousuru”** is listed, but its description says **“Day 8- tourism”**. It should remain unassigned until the episode audio and the programme numbering are checked.
+- The listing also includes **“Day 8- Owarai/Kansai”**, while the programme has separate Day 8 Kansai and Day 11 Owarai themes. Confirm whether this is a combined episode, a numbering change, or an earlier version.
+- Other visible items include introduction/greetings, Colors and Weather, Kazoku/Family, an ongoing side episode, Shodō, and a continuous episode about months/dates. These may be valuable supporting content, but they should not be silently substituted for one of the 28 theme episodes.
+
+## Lesson-file review checklist
+
+For every day, compare the draft with the original page and mark each item as **preserve**, **correct**, **add**, or **not present in source**:
+
+1. Exact theme title, Japanese spelling, reading and category.
+2. Yurino's original copy, voice, anecdotes and teaching explanations.
+3. Original vocabulary and example sentences.
+4. Named locations, shops, products, artists, works and recommendations.
+5. Original photos, diagrams, worksheets, PDFs and external links.
+6. Matching podcast episode and any YouTube/audio/video references.
+7. Beginner, Intermediate and Advanced depth without changing the theme.
+8. Grammar accuracy, natural Japanese, quiz answers and accessibility.
+9. Copyright, permissions, current factual claims and safety checks.
+10. Final owner approval before member-facing publication.
+
+## Required source material to complete exact comparison
+
+The source pages did not load through the available reader and no complete Google Sites export was found in the accessible project files during this pass. To finish a true line-by-line transfer audit, provide an export of the original Google Site (HTML or PDF) or the original page text and image assets. A browser-accessible published link or a Google Drive export would also work if shared with access.
+
+Until that material is available, keep all 28 drafts labelled as review drafts and retain the source-transfer checklists. Do not mark source verification complete.
