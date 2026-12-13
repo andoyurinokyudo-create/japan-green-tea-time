@@ -1,84 +1,209 @@
 # Day 5 — Karaoke & Songs
 
-**Karaoke to Uta · カラオケと歌 · 歌う (utau)**  
+**Karaoke to Uta · カラオケと歌うこと**  
 **Category:** Entertainment
 
-> Editorial draft for the JGT member programme. The theme and vocabulary are a starting point for review; this is not yet a replacement for the user's original source-page material or a published lesson.
+> Editorial working draft. This lesson expands the theme for three learning levels. The original Google Sites page remains the source of truth; its exact copy, song examples, recommendations, images and links must be checked before approval. Song lyrics and recordings must only be included where permitted.
 
 ## Discover
-Choosing songs, taking turns and talking about music preferences.
+
+Karaoke is a familiar social activity in Japan, from a relaxed evening with friends to a celebration or work gathering. This lesson helps learners choose a song, take turns, talk about music and share opinions politely.
 
 ## Learning pathways
 
-### Beginner
-- Recognise the theme and use the core vocabulary in short, supported sentences.
-- Ask and answer one practical question using the model phrase.
-- **Speaking task:** Suggest a song, ask whose turn it is, and politely adjust the volume.
+### Beginner — Choose a song
 
-### Intermediate
-- Explain preferences, plans or experiences with a reason and one follow-up detail.
-- Combine two or more ideas using the grammar focus below.
-- **Speaking task:** Give a short explanation about karaoke & songs and respond to a follow-up question.
+**Can-do goal:** Say what song you want to sing, ask whose turn it is and express a simple music preference.
 
-### Advanced
-- Discuss the theme with nuance, compare perspectives and qualify opinions.
-- Distinguish personal experience from general statements and support an explanation with an example.
-- **Speaking task:** Present a considered viewpoint about karaoke & songs, then respond naturally to a different opinion.
-
-## Vocabulary
+**Core vocabulary**
 
 | Japanese | Reading | English |
 |---|---|---|
-| 歌 | うた / uta | song |
-| 歌手 | かしゅ / kashu | singer |
-| 曲 | きょく / kyoku | piece / track |
-| 予約 | よやく / yoyaku | reservation |
-| 音量 | おんりょう / onryō | volume |
-| 順番 | じゅんばん / junban | turn / order |
+| カラオケ | karaoke | karaoke |
+| 歌 | うた (uta) | song / singing |
+| 歌う | うたう (utau) | to sing |
+| 曲 | きょく (kyoku) | song / musical track |
+| 歌手 | かしゅ (kashu) | singer |
+| 好き | すき (suki) | liked / favourite |
+| 順番 | じゅんばん (junban) | turn / order |
+| 声 | こえ (koe) | voice |
+| 音楽 | おんがく (ongaku) | music |
 
-## Useful expression
+**Useful language**
 
-次はこの曲を歌いたいです。— Tsugi wa kono kyoku o utaitai desu. — I’d like to sing this song next.
+- この曲が好きです。— Kono kyoku ga suki desu. — I like this song.
+- 次はこの曲を歌いたいです。— Tsugi wa kono kyoku o utaitai desu. — I'd like to sing this song next.
+- 誰の番ですか。— Dare no ban desu ka? — Whose turn is it?
+- 一緒に歌いませんか。— Issho ni utaimasen ka? — Would you like to sing together?
 
-## Grammar and communication focus
+**Grammar focus: ～たいです and ～ませんか**
 
-Use ～たいです for wants; use ～てもいいですか to ask permission.
+Use **verb stem + たいです** to say what you want to do: 歌いたいです (I want to sing). Use **～ませんか** to invite someone to do something: 歌いませんか (Would you like to sing?).
+
+**Mini dialogue**
+
+A: 次は何を歌いますか。  
+B: この曲を歌いたいです。  
+A: いいですね。一緒に歌いませんか。  
+B: はい、ぜひ。
+
+A: What shall we sing next?  
+B: I'd like to sing this song.  
+A: Sounds good. Would you like to sing together?  
+B: Yes, definitely.
+
+**Practice**
+
+1. Say the name or type of music you like.
+2. Invite a friend to sing with you.
+3. Ask whose turn it is.
+
+**Beginner check**
+
+Which expression means “I'd like to sing this song next”?
+
+A. 次はこの曲を歌いたいです。  
+B. 次はこの曲を聞きました。  
+C. 次はこの曲がありません。
+
+**Answer:** A.
+
+### Intermediate — Talk about music and the karaoke experience
+
+**Can-do goal:** Explain why you like a song, describe the mood and invite someone to join in.
+
+**Vocabulary**
+
+| Japanese | Reading | English |
+|---|---|---|
+| 歌詞 | かし (kashi) | song lyrics |
+| メロディー | merodī | melody |
+| 音量 | おんりょう (onryō) | volume |
+| 盛り上がる | もりあがる (moriagaru) | to get lively / excited |
+| 懐かしい | なつかしい (natsukashii) | nostalgic |
+| 雰囲気 | ふんいき (fun'iki) | atmosphere |
+| 予約 | よやく (yoyaku) | reservation |
+| 採点 | さいてん (saiten) | scoring / score |
+| デュエット | duetto | duet |
+
+**Useful language**
+
+- この曲を聞くと、学生時代を思い出します。  
+  — Kono kyoku o kiku to, gakusei jidai o omoidasimasu.  
+  — When I hear this song, it reminds me of my student days.
+- メロディーが覚えやすいので、一緒に歌いやすいです。  
+  — Merodī ga oboeyasui node, issho ni utaiyasui desu.  
+  — The melody is easy to remember, so it's easy to sing together.
+- 音量を少し下げてもいいですか。  
+  — Onryō o sukoshi sagete mo ii desu ka?  
+  — May I lower the volume a little?
+
+**Grammar focus**
+
+- **～と、～** — when/if …, … (for natural results or memories).
+- **～ので** — because / since.
+- **～てもいいですか** — May I …? / Is it okay if I …?
+- **～やすい / ～にくい** — easy / difficult to do.
+
+**Practice**
+
+1. Explain why a particular melody or song is memorable.
+2. Ask permission to change a setting.
+3. Invite a friend to sing a duet and give a reason.
+
+**Intermediate check**
+
+What does 音量を少し下げてもいいですか mean?
+
+A. May I lower the volume a little?  
+B. Can you choose a song?  
+C. I like loud music.
+
+**Answer:** A.
+
+### Advanced — Discuss music, performance and social context
+
+**Can-do goal:** Discuss the role of karaoke in social settings, express nuanced opinions about performance and respond tactfully to different preferences.
+
+**Extended vocabulary**
+
+| Japanese | Reading | English |
+|---|---|---|
+| 選曲 | せんきょく (senkyoku) | song selection |
+| 音程 | おんてい (ontei) | pitch |
+| 表現力 | ひょうげんりょく (hyōgenryoku) | expressiveness |
+| 盛り上げる | もりあげる (moriageru) | to liven up / energise |
+| 気兼ねなく | きがねなく (kiganenaku) | without worrying about imposing |
+| 世代 | せだい (sedai) | generation |
+| 場に合わせる | ばにあわせる (ba ni awaseru) | to suit the occasion |
+| 選択肢 | せんたくし (sentakushi) | option / choice |
+
+**Useful language**
+
+- 選曲は、参加者の世代やその場の雰囲気によって変わることがあります。  
+  — Senkyoku wa, sankasha no sedai ya sono ba no fun'iki ni yotte kawaru koto ga arimasu.  
+  — Song choices can vary depending on the participants' generations and the atmosphere.
+- 必ずしも上手に歌うことが目的ではなく、みんなで楽しむことを重視する場合もあります。  
+  — Kanarazushimo jōzu ni utau koto ga mokuteki de wa naku, minna de tanoshimu koto o jūshi suru baai mo arimasu.  
+  — The aim is not necessarily to sing well; sometimes the emphasis is on everyone enjoying themselves.
+- 相手の好みを尊重しながら、誰もが参加しやすい選曲を心がけたいです。  
+  — Aite no konomi o sonchō shinagara, dare mo ga sanka shiyasui senkyoku o kokorogaketai desu.  
+  — I'd like to choose songs that make it easy for everyone to participate while respecting others' preferences.
+
+**Grammar and discussion focus**
+
+- **必ずしも～とは限りません** — not necessarily.
+- **～ながら** — while doing …
+- **～によって** — depending on …
+- **～を重視する** — place importance on …
+
+**Discussion task**
+
+Imagine organising a karaoke evening for a mixed group of friends, colleagues or family members. Explain how you would choose songs, invite quieter participants and balance individual preferences with the group atmosphere. Support your ideas with examples, while avoiding the assumption that everyone enjoys karaoke in the same way.
+
+**Advanced check**
+
+Which phrase means “not necessarily”?
+
+A. 必ずしも～とは限りません  
+B. ～たいです  
+C. ～をください
+
+**Answer:** A.
 
 ## Listen and experience
 
-Use the matching JGT podcast episode and any original audio or video supplied for this day. **Do not display a player or claim that a recording exists until the individual episode URL and media rights have been checked.** Learners can listen for the key vocabulary, note one natural expression and repeat the model phrase.
+Use the verified JGT episode for this theme and any original audio or video supplied for the day.
 
-## Practise
+1. Listen once for the overall topic and mood.
+2. Listen again for expressions about music preferences.
+3. Repeat the model dialogue, focusing on invitation and turn-taking intonation.
+4. Record a short recommendation of a song or music genre and explain why you chose it.
 
-Suggest a song, ask whose turn it is, and politely adjust the volume.
+**Media and copyright note:** Confirm the exact episode and original audio/video URLs before embedding. Do not reproduce copyrighted song lyrics or use commercial recordings without the appropriate rights. Short learner-created example sentences are preferred.
 
-- **Beginner:** complete the model sentence and say it aloud.
-- **Intermediate:** add a reason, example or follow-up question.
-- **Advanced:** compare alternatives and explain a cultural or practical nuance.
+## Real-life challenge
 
-## Mini quiz
-
-Which word means song/track? A. 曲 B. 順番 C. 音量
-
-**Answer and explanation:** A — 曲 (kyoku).
+Plan a short karaoke session for two or three people. Suggest a song, invite someone to sing, ask whose turn it is and politely request a volume adjustment. For an advanced extension, explain how you would make the song choices inclusive for people with different ages and music preferences.
 
 ## Cultural note
 
-Karaoke is often enjoyed in private rooms with friends, colleagues or family; song selection and group etiquette depend on the occasion.
+Karaoke is often enjoyed in private rooms, where groups can choose songs and take turns. The atmosphere varies: some groups focus on singing, while others treat karaoke as a relaxed social activity. At a group event, it is considerate to leave room for different levels of confidence and musical taste. Do not assume that every person wants to sing or that one style of participation is universal.
 
-## Six-step lesson journey
+## Six-step JGT learning journey
 
-1. Discover the theme and original JGT material.
-2. Learn the level-appropriate vocabulary and grammar.
-3. Listen to the verified matching episode or supplied audio.
-4. Experience the real-life or cultural context.
-5. Practise through speaking, writing and scenario work.
-6. Complete the quiz and save progress.
+1. **Discover** the theme and original JGT material.
+2. **Learn** level-appropriate vocabulary and grammar.
+3. **Listen** to the verified matching episode or supplied audio.
+4. **Experience** the real-life and cultural context.
+5. **Practise** through speaking, writing and scenario work.
+6. **Review** with the quiz and save progress.
 
 ## Content transfer checklist
 
-- [ ] Review and preserve the user's original page text, images and links.
-- [ ] Confirm the matching podcast episode and any individual media URLs.
+- [ ] Review the original Google Sites page and preserve its exact text, music references, images and links.
+- [ ] Verify any named songs, artists or venue recommendations; do not invent replacements.
+- [ ] Confirm the exact matching podcast episode and individual media URLs.
+- [ ] Check permissions before using music recordings, lyrics, videos or commercial artwork.
 - [ ] Add Yurino's original audio and verified native-speaker audio where supplied.
-- [ ] Expand the quiz with listening, matching and scenario questions.
-- [ ] User review before member-facing publication.
+- [ ] Obtain user review before member-facing publication.
