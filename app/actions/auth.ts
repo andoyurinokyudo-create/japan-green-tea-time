@@ -7,7 +7,7 @@ import { createClient } from '../../lib/supabase/server';
 const allowedPlans = ['beginner', 'intermediate', 'advanced', 'complete', 'lifetime'];
 
 async function siteUrl() {
-  const configuredUrl = process.env.NEXT_PUBLIC_SITE_URL?.replace(/\\/+$/, '');
+  const configuredUrl = process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/+$/, '');
   if (configuredUrl) return configuredUrl;
 
   const requestHeaders = await headers();
