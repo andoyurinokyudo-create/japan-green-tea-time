@@ -419,3 +419,14 @@ Keep this root-page URL alongside the previously supplied Day 18 page:
 https://sites.google.com/view/yuririyiuiui/musica-2/beauty/cosmetics/perfume?authuser=0
 
 Do not replace either source. The exact root-page URL was retried with the browser reader on 14 December 2026 and was inaccessible; its visible text, embedded media and images have not been verified.
+
+
+### Day 20 additional source URL update (14 December 2026)
+
+User-provided additional Day 20 Eiga / Movies source:
+https://sites.google.com/view/yuijoijm/movies
+
+Keep this alongside the previously supplied Day 20 source:
+https://sites.google.com/view/yuririyiuiui/musica-2/entertainment/amusement/movies?authuser=0
+
+Do not replace either source. The exact additional URL was checked with the browser reader on 14 December 2026 but was inaccessible; its visible text, embedded media and images have not been verified.
