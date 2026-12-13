@@ -33,6 +33,7 @@ The following exact URLs were recovered from the user's earlier messages and are
 | 2A | Drinks / Nomimono | https://sites.google.com/view/food-order-retaurant-japanese/drinks | Retrieved successfully on 14 December 2026; page text inspected |
 
 | 2B | How to Order Sake in Japanese / Nihonshu | https://sites.google.com/view/how-to-order-sake-in-japanese?usp=sharing | Retrieved successfully on 14 December 2026; page text inspected; supplementary Day 2 lesson |
+| 2C | Drinks / Nomimono — additional source page | https://sites.google.com/view/roooooollo?usp=sharing | URL supplied by user on 14 December 2026; browser retrieval unavailable |
 | 3A | Breakfast & Bakeries (Asagohan to Pan) — main site | https://sites.google.com/view/ppppppppaasn?usp=sharing | URL supplied by user on 14 December 2026; direct browser retrieval unavailable |
 | 3B | Breakfast & Bakeries — bakery page | https://sites.google.com/view/ppppppppaasn/bakery | Earlier user-provided URL; direct browser retrieval unavailable |\n| 4 | Konbini & Snacks / Convenience Stores | https://sites.google.com/view/uuuuuuuujij?usp=sharing | URL supplied by user on 14 December 2026; direct browser retrieval unavailable |
 | 12 | Trains / Densha | https://sites.google.com/view/kolplp/trains | URL recovered; page content inaccessible to reader |
@@ -165,3 +166,11 @@ User-provided Day 4 source:
 https://sites.google.com/view/uuuuuuuujij?usp=sharing
 
 Retried the exact URL with the browser reader on 14 December 2026; it returned an inaccessible response. A web search for the unique site identifier did not surface an indexed copy. The URL is recorded, but page text, embedded media and images are not yet verified.
+
+
+### Additional Day 2 Drinks source URL (14 December 2026)
+
+User-provided additional Day 2 Drinks / Nomimono source:
+https://sites.google.com/view/roooooollo?usp=sharing
+
+The exact URL was retried with the browser reader on 14 December 2026 and returned an inaccessible response. Record it as an additional Day 2 source page alongside the general Drinks / Nomimono page and the dedicated sake/nihonshu lesson. Do not infer its exact contents until the page can be retrieved or exported.
