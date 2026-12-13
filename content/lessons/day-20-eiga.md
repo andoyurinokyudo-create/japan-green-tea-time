@@ -3,27 +3,31 @@
 **Eiga · 映画 · 鑑賞する (kanshō suru)**  
 **Category:** Entertainment
 
-> Editorial draft for the JGT member programme. The theme and vocabulary are a starting point for review; this is not yet a replacement for the user's original source-page material or a published lesson.
+> Expanded editorial working draft. It does not yet replace the original JGT source page or constitute an approved member-facing lesson.
 
 ## Discover
-Discussing films, genres, performances and giving considered recommendations.
+
+Talk about films, genres, directors, actors and the feelings a story creates. Practise giving recommendations without spoilers and explaining what makes a film memorable. Film discussion is also a useful way to explore language, visual storytelling and cultural references.
 
 ## Learning pathways
 
-### Beginner
-- Recognise the theme and use the core vocabulary in short, supported sentences.
-- Ask and answer one practical question using the model phrase.
-- **Speaking task:** Recommend a film without spoilers and explain its genre, atmosphere and one strength.
+### Beginner — Film preferences
+- Name a few genres and say whether you like a film.
+- Describe a film with simple adjectives.
+- **Speaking task:** Recommend a film without spoilers and say why you enjoy it.
+- **Can-do goal:** Ask and answer basic questions about film preferences.
 
-### Intermediate
-- Explain preferences, plans or experiences with a reason and one follow-up detail.
-- Combine two or more ideas using the grammar focus below.
-- **Speaking task:** Give a short explanation about movies and respond to a follow-up question.
+### Intermediate — Giving a review
+- Summarise a story briefly and describe acting, music or visuals.
+- Use ～と思います, ～ので and ～けれど to express an opinion and support it.
+- **Speaking task:** Give a short review with a spoiler-free summary and two reasons for your recommendation.
+- **Can-do goal:** Explain a film preference with relevant detail.
 
-### Advanced
-- Discuss the theme with nuance, compare perspectives and qualify opinions.
-- Distinguish personal experience from general statements and support an explanation with an example.
-- **Speaking task:** Present a considered viewpoint about movies, then respond naturally to a different opinion.
+### Advanced — Film analysis
+- Discuss themes, character development, direction and audience interpretation.
+- Distinguish your interpretation from a director's stated intention or a critic's assessment.
+- **Speaking task:** Compare two films and explain how their visual or narrative approaches differ.
+- **Can-do goal:** Present a balanced interpretation and respond to another viewpoint.
 
 ## Vocabulary
 
@@ -33,52 +37,84 @@ Discussing films, genres, performances and giving considered recommendations.
 | 監督 | かんとく / kantoku | director |
 | 俳優 | はいゆう / haiyū | actor |
 | 脚本 | きゃくほん / kyakuhon | screenplay |
-| 作品 | さくひん / sakuhin | work / production |
-| 感動 | かんどう / kandō | being moved / emotion |
+| 作品 | さくひん / sakuhin | work; production |
+| 感動 | かんどう / kandō | being moved; emotion |
+| 映像 | えいぞう / eizō | visuals; footage |
+| 音楽 | おんがく / ongaku | music |
+| 主人公 | しゅじんこう / shujinkō | protagonist |
+| 登場人物 | とうじょうじんぶつ / tōjōjinbutsu | character |
+| 物語 | ものがたり / monogatari | story |
+| 評価 | ひょうか / hyōka | evaluation; review |
 
-## Useful expression
+## Useful expressions
 
-この映画は映像がとても美しいです。— Kono eiga wa eizō ga totemo utsukushii desu. — The visuals in this film are beautiful.
+- この映画は映像がとても美しいです。— Kono eiga wa eizō ga totemo utsukushii desu. — The visuals in this film are beautiful.
+- どんなジャンルの映画が好きですか。— Donna janru no eiga ga suki desu ka. — What kind of films do you like?
+- ネタバレなしで説明してもらえますか。— Netabare nashi de setsumei shite moraemasu ka. — Could you explain it without spoilers?
+- 主人公の成長に感動しました。— Shujinkō no seichō ni kandō shimashita. — I was moved by the protagonist's growth.
+- この作品をおすすめします。— Kono sakuhin o osusume shimasu. — I recommend this film.
 
 ## Grammar and communication focus
 
-Use ～と思います to state an opinion; use ～ので to explain a recommendation.
+**1. ～と思います:** Give an opinion.  
+例：この映画は家族で楽しめると思います。— I think the whole family can enjoy this film.
+
+**2. ～ので:** Explain a reason.  
+例：音楽が印象的なので、この映画が好きです。— I like this film because the music is memorable.
+
+**3. ～けれど:** Add a contrast or qualification.  
+例：少し長いけれど、最後まで飽きませんでした。— It is a little long, but I did not get bored until the end.
+
+**4. ～ことができます:** Describe what a film enables or offers.  
+例：この作品を通して、当時の生活を知ることができます。— Through this work, you can learn about life at that time.
 
 ## Listen and experience
 
-Use the matching JGT podcast episode and any original audio or video supplied for this day. **Do not display a player or claim that a recording exists until the individual episode URL and media rights have been checked.** Learners can listen for the key vocabulary, note one natural expression and repeat the model phrase.
+Use the matching JGT podcast episode and any original audio or video supplied for this day. Do not display a player or claim that a recording exists until the individual episode URL and media rights have been checked. Listen for genre words, emotional reactions and expressions of recommendation. If a clip is used, confirm that it is authorised for the intended use.
 
 ## Practise
 
-Recommend a film without spoilers and explain its genre, atmosphere and one strength.
+**Scenario A — Recommend a film:**  
+この映画は少し不思議な物語ですが、映像が美しいのでおすすめです。  
+This film has a slightly unusual story, but I recommend it because the visuals are beautiful.
 
-- **Beginner:** complete the model sentence and say it aloud.
-- **Intermediate:** add a reason, example or follow-up question.
-- **Advanced:** compare alternatives and explain a cultural or practical nuance.
+**Scenario B — Ask about preferences:**  
+最近見た映画の中で、何が一番面白かったですか。  
+Of the films you have seen recently, which was the most interesting?
+
+**Scenario C — Give a spoiler-free review:**  
+主人公は新しい町に引っ越し、そこでさまざまな人と出会います。  
+The main character moves to a new town and meets various people there.
+
+- **Beginner:** Name a genre, give one adjective and say whether you recommend it.
+- **Intermediate:** Give a 60-second review with a short spoiler-free summary and two reasons.
+- **Advanced:** Compare two films through theme, visual style or character development; label interpretation as your own opinion.
 
 ## Mini quiz
 
-What does 監督 mean? A. Director B. Audience C. Subtitle
+**1.** What does 監督 mean? A. Director B. Audience C. Subtitle  
+**2.** Which word means “protagonist”? A. 主人公 B. 屋台 C. 改札  
+**3.** Which phrase introduces a personal opinion? A. ～と思います B. ～に乗ります C. ～てしまいました
 
-**Answer and explanation:** A — director.
+**Answers:** 1—A, director. 2—A, protagonist. 3—A, “I think…”.
 
 ## Cultural note
 
-Film genres and viewing habits change over time. When discussing a film, distinguish personal interpretation from the director’s stated intention.
+Film genres, distribution and viewing habits change over time. When discussing a film, distinguish your interpretation from the director's stated intention and from a critic's evaluation. Avoid spoilers unless everyone agrees. Any film stills, trailers, posters or clips used in JGT need appropriate rights and attribution.
 
 ## Six-step lesson journey
 
-1. Discover the theme and original JGT material.
-2. Learn the level-appropriate vocabulary and grammar.
+1. Discover the theme and review the original JGT material.
+2. Learn film vocabulary and review expressions.
 3. Listen to the verified matching episode or supplied audio.
-4. Experience the real-life or cultural context.
-5. Practise through speaking, writing and scenario work.
+4. Experience a film example or authorised clip.
+5. Practise recommendations, summaries and comparisons.
 6. Complete the quiz and save progress.
 
 ## Content transfer checklist
 
-- [ ] Review and preserve the user's original page text, images and links.
-- [ ] Confirm the matching podcast episode and any individual media URLs.
+- [ ] Preserve the user's original page text, images, examples and links.
+- [ ] Verify film titles, credits, availability and all media usage rights.
+- [ ] Confirm the matching podcast episode and individual media URLs.
 - [ ] Add Yurino's original audio and verified native-speaker audio where supplied.
-- [ ] Expand the quiz with listening, matching and scenario questions.
 - [ ] User review before member-facing publication.
