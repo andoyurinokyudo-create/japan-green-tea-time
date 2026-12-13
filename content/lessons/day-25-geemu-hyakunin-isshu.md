@@ -117,3 +117,10 @@ Hyakunin Isshu is an anthology of 100 waka by 100 poets, traditionally associate
 - [ ] Verify poem texts, translations, recordings and image usage rights.
 - [ ] Confirm the matching podcast episode and individual media URLs.
 - [ ] User review before member-facing publication.
+
+## JGT audio & video references
+
+- Hyakunin Isshu (百人一首) video: https://youtu.be/CUNS2RX5olk?si=YFRN5q52CT81RG0t
+- Official JGT podcast feed (no individual Day 25 episode URL verified in the audit): [Japan Green Tea Time on Spreaker](https://www.spreaker.com/podcast/japan-green-tea-time--7078992)
+- Cross-link the separate Books & Novels feature; keep Hyakunin Isshu inside Day 25 and do not create a new programme day.
+
