@@ -96,7 +96,21 @@ A. Ticket　B. Timing or pause　C. Costume
 **3.** Which expression introduces an opinion?  
 A. ～と思います　B. ～てください　C. ～ませんでした
 
-**Answers and explanations:** 1—A, rakugo is a solo storytelling tradition that often uses multiple characters and a comic conclusion. 2—B, ma is the meaningful pause or timing. 3—A, ～と思います means “I think…”.
+**Answers and detailed feedback**
+
+**1. A — Traditional comic storytelling.** 落語（らくご）is a performance tradition in which one storyteller usually performs seated, shifting between characters through voice, expression and small gestures. A song contest and a sports match are different event types.
+
+**2. B — Timing or pause.** 間（ま）can refer to timing, interval or a meaningful pause. In performance, the effect depends on when a performer speaks or waits; it does not mean a ticket or costume.
+
+**3. A — ～と思います.** This pattern presents a thought or opinion (“I think…”). ～てください makes a request, while ～ませんでした is a negative past form.
+
+### Advanced natural expression — describing humour with nuance
+
+**面白いというより、意外性があるところに魅力を感じます。**  
+*Omoshiroi to iu yori, igai-sei ga aru tokoro ni miryoku o kanjimasu.*  
+“Rather than simply calling it funny, I find its unexpectedness appealing.”
+
+**～というより** means “rather than / more accurately”. It is useful when refining an opinion. Humour is subjective, so distinguish your response from a claim about what all audiences find funny.
 
 ## Cultural note
 
