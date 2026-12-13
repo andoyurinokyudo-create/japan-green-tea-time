@@ -100,7 +100,21 @@ A. を　B. に　C. で
 **3.** What does 乗り換え mean?  
 A. Reservation　B. Transfer　C. Departure time
 
-**Answers and explanations:** 1—A, 改札 is the ticket gate area. 2—B, the common pattern is ～に乗る. 3—B, 乗り換え is changing trains or transferring.
+**Answers and detailed feedback**
+
+**1. A — Ticket gate.** 改札（かいさつ）refers to the ticket-checking gate/area. Platform is 番線（ばんせん）or ホーム, while timetable is 時刻表（じこくひょう）.
+
+**2. B — に.** The standard pattern is **乗り物に乗る**: 新幹線に乗ります (“I take/board the Shinkansen”). を is used with a direct object, and で can mark means or location, but it is not the particle in this verb pattern.
+
+**3. B — Transfer.** 乗り換え（のりかえ）means changing from one train or line to another. Reservation is 予約（よやく）; departure time is 出発時刻（しゅっぱつじこく）.
+
+### Advanced natural expression — explaining a route clearly
+
+**新大阪で在来線に乗り換えれば、目的地まで行けます。**  
+*Shin-Ōsaka de zairaisen ni norikaereba, mokutekichi made ikemasu.*  
+“If you transfer to a conventional line at Shin-Osaka, you can reach your destination.”
+
+**～ば** expresses a condition (“if…”), and **乗り換える** means to transfer. For real journeys, check the operator's current route, service and platform information; example sentences are not live travel instructions.
 
 ## Cultural note
 
