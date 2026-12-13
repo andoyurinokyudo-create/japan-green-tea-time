@@ -486,3 +486,11 @@ The user clarified that the following Google Sites editor-style URL should also 
 https://sites.google.com/d/1tIzd6nWnq8vTkrQKmihuAmg739kpOo4y/p/16QiPOU80Y14sd0Y98fvNBhbUpnGVE1DL/edit
 
 This exact editor URL is already recorded as a Day 22 News / Media Literacy source reference. Per the owner's clarification, retain the same URL under both Day 22 and Day 24 (Asobigokoro / Playfulness & Creative Ideas); do not silently reassign it or infer that the two lessons are duplicates. It is an editor-style /edit URL rather than a public published page. The browser reader returned an internal/access error on 14 December 2026, so the page contents remain unverified. Ask for a published URL or export only if retrieval becomes necessary.
+
+
+### Day 28 source URL update (14 December 2026)
+
+User-provided Day 28 source:
+https://sites.google.com/view/kim-moou/sports
+
+Record this as the original Day 28 Sports source, matching the existing Day 28 Sports lesson theme. The exact URL was checked with the browser reader on 14 December 2026 but was not retrievable; its visible text, embedded media and images have not been verified. Do not treat the access failure as evidence that the page has been deleted.
