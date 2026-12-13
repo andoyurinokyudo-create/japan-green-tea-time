@@ -4,7 +4,7 @@ import { Layout, PageHead } from '../../../components/Site';
 import { createClient } from '../../../lib/supabase/server';
 import { toggleLessonProgress } from '../../actions/learning';
 import DayOneLesson from './DayOneLesson';
-import './day-one.css';
+import './dayone.css';
 
 const levels = ['beginner','intermediate','advanced'] as const;
 type Level = typeof levels[number];
