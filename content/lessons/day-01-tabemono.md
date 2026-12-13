@@ -271,6 +271,146 @@ The existing Spreaker catalogue currently has a Day 1 recording entry titled **F
 - [ ] Test each level with the corresponding membership entitlement.
 - [ ] Test saved progress after sign-out and sign-in.
 
+
+---
+
+# Original Day 1 material — preserve and build around
+
+The following subjects are identified from the user's original Google Sites Food page. They are the source material for the experience; the teaching activities below are additions, not replacements.
+
+## Food discoveries and places
+
+- Jimbocho Japanese curry, including its soup-curry-style gravy and spices.
+- Unagi (うなぎ) and kabayaki (蒲焼き), including bento.
+- Kakigori (かき氷) and fluffy mochi pancakes.
+- Onigirazu (おにぎらず) and kyaraben (キャラ弁).
+- Shizuoka seafood and Suruga Bay.
+- Jiro-style ramen, including noodle firmness, oil and vegetable options.
+- Yokocho, Yokohama and Kichijoji food and neighbourhood references.
+
+Retain the user's original descriptions, recommendations, photographs and page links when transferring the material. Do not invent restaurant names, addresses, prices or personal recommendations where the source page does not provide them.
+
+## 1. Japanese menu decoder
+
+A practical guide learners can use before ordering. Teach menu-reading in context, using examples that appear in the original lesson.
+
+| Japanese | Reading | Meaning |
+|---|---|---|
+| 食べ物 | tabemono | food |
+| うなぎ | unagi | freshwater eel |
+| 蒲焼き | kabayaki | grilled eel / fish with a sweet soy-based glaze |
+| かき氷 | kakigōri | shaved ice |
+| 焼き | yaki | grilled / cooked over heat |
+| 揚げ | age | deep-fried |
+| ご飯 | gohan | rice / meal |
+| 大盛り | ōmori | large serving |
+| 普通 | futsū | regular / normal |
+
+Menu terms should be checked against the actual menu examples in the original page before publication. Add image-backed examples from the source page where available.
+
+## 2. Real-life restaurant scenarios
+
+Use short branching situations with audio, model answers and a chance to record or type a response.
+
+**Scenario A — Ordering curry**
+- Ask what the staff recommends.
+- Ask how spicy the curry is.
+- Choose a portion.
+- Order politely.
+
+**Scenario B — Ordering Jiro-style ramen**
+- Choose noodle firmness.
+- Respond to questions about oil and vegetables.
+- Practise understanding a customised order.
+- Explain a preference politely.
+
+**Scenario C — Asking about unagi**
+- Identify unagi on a menu.
+- Ask how it is prepared.
+- Choose a meal or bento.
+- Ask for the bill.
+
+**Useful expressions**
+- おすすめは何ですか。— What do you recommend?
+- これをください。— This one, please.
+- もう少し少なくできますか。— Could I have a little less?
+- お会計をお願いします。— The bill, please.
+- お会計お願いします。— Could I have the bill, please?
+
+For each scenario, provide Beginner model phrases, Intermediate follow-up questions and Advanced natural alternatives.
+
+## 3. Food etiquette and cultural context
+
+Include concise, practical notes rather than presenting etiquette as rigid rules:
+- Say いただきます (itadakimasu) before eating and ごちそうさまでした (gochisōsama deshita) after a meal.
+- Avoid passing food chopstick-to-chopstick; this resembles a funeral ritual.
+- Do not leave chopsticks standing upright in a bowl of rice.
+- Use serving chopsticks where provided for shared dishes.
+- Slurping noodles is commonly accepted in many ramen settings, but it is not compulsory.
+- Restaurant customs vary; observe the setting and follow the staff's guidance.
+
+## 4. Pronunciation studio
+
+Create short listen-and-repeat clips, ideally using the user's audio and native-speaker audio where available.
+
+Practice set:
+- 食べ物 — tabemono
+- 食べる — taberu
+- うなぎ — unagi
+- 蒲焼き — kabayaki
+- かき氷 — kakigōri
+- おすすめ — osusume
+- お会計 — okaikei
+- いただきます — itadakimasu
+- ごちそうさまでした — gochisōsama deshita
+
+For each item show Japanese script, kana or reading support, romaji as optional scaffolding, English meaning and a replay control. Avoid claiming that a recording is native-speaker audio until the actual recording has been supplied and checked.
+
+## 5. Food-culture quiz
+
+Use a mix of question types, not only multiple choice:
+1. Match a Japanese food name to its photograph.
+2. Choose the correct menu description.
+3. Listen to a restaurant phrase and identify its meaning.
+4. Put a short ordering dialogue in the right order.
+5. Select the most suitable polite response in a restaurant scenario.
+6. Explain one difference between a food or preparation method from the lesson.
+
+Give immediate explanations after answers. Keep the Beginner quiz focused on recognition and polite requests; Intermediate on menu interpretation and dialogue; Advanced on nuance, cultural context and natural responses. The answers should explain why, not only show a letter.
+
+## 6. Food and travel guide
+
+Make the original locations and dishes discoverable through a small map or linked destination cards when verified place details are available:
+- Jimbocho — curry.
+- Shizuoka and Suruga Bay — seafood.
+- Yokohama and Kichijoji — neighbourhood and food references from the original page.
+- Yokocho — the atmosphere and vocabulary of Japanese food alleys.
+
+Do not add unverified venue pins or directions. The original page's specific links and descriptions should be carried over first.
+
+---
+
+## Expanded six-step JGT learning journey
+
+Use this sequence consistently as the proposed structure for the 28 themes:
+
+1. **Discover** — an editorial introduction to the theme, with the user's original content at the centre.
+2. **Learn** — level-specific vocabulary, phrases and grammar.
+3. **Listen** — the matching podcast, user's audio and verified native-speaker pronunciation.
+4. **Experience** — real-life situations, culture and travel context.
+5. **Practise** — interactive exercises, speaking prompts and scenario challenges.
+6. **Challenge** — a level-appropriate quiz, feedback and saved progress.
+
+Each theme should retain its own personality and source material. This is a reusable framework, not a requirement to make all 28 lessons identical.
+
+## Implementation notes
+
+- This file remains a content draft; it does not itself add member-facing UI or working interactions.
+- Quiz scoring, pronunciation playback, scenario branching, map cards and saved progress require separate implementation and testing.
+- Keep the original two YouTube links already recorded above.
+- Confirm the individual Day 1 Spreaker episode URL before embedding it as the episode player.
+- Obtain the user's review of the original-content transfer before replacing or removing anything on the Google Sites source.
+
 ## Reuse rule for Days 2–28
 
 Use this as the proposed content model: learning goals, vocabulary, useful phrases, grammar/discourse focus, practice, mini quiz with answers, cultural note, and media. Keep the same theme across levels while increasing complexity. Do not publish unverified recordings or invent user-supplied original material.
