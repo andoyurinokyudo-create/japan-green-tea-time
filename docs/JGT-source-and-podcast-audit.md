@@ -8,7 +8,7 @@
 
 - All 28 lesson Markdown drafts exist in `content/lessons/`.
 - The expanded drafts are working editorial material, not verified reproductions of the original Google Sites pages.
-- The supplied Google Sites URLs could not be retrieved by the available browser/source reader. This does not prove that the pages are unpublished or unavailable to the owner.
+- Source retrieval is partial: the Day 1 Food page, Day 2 Drinks and Sake pages, and Day 16 Fortune page were retrieved and their visible text inspected. Most other supplied Google Sites URLs could not be retrieved by the available browser/source reader. This does not prove those pages are unpublished or unavailable to the owner.
 - The podcast show page is publicly discoverable. Its Amazon Music episode listing exposes a number of JGT episode titles and direct episode pages.
 - Do not publish unverified episode links, original photographs, named venue recommendations, or copied third-party media as if their provenance and permissions were confirmed.
 
