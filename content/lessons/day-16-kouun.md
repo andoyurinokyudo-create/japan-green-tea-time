@@ -122,3 +122,16 @@ Omamori, omikuji and auspicious customs vary by shrine, temple, region and indiv
 - Day 16 Luck / Fortune video 2: https://youtu.be/R7wI90H6Wuc?si=vKJ73Xt0qTkd844y
 - Official JGT podcast feed (no individual Day 16 episode URL verified in the audit): [Japan Green Tea Time on Spreaker](https://www.spreaker.com/podcast/japan-green-tea-time--7078992)
 
+## Source-verified Fortune culture elements to preserve
+
+The original Day 16 Fortune page was retrieved and its visible content inspected. Preserve these specific topics in the lesson and check explanations against reliable cultural sources before publication:
+
+- Shinjiru (信じる) and the place of belief/fortune in everyday life.
+- Shrine (神社, jinja) and temple (寺, tera) manners.
+- Goshuin (御朱印) and Kunozan Toshogu (久能山東照宮) in Shizuoka.
+- Omamori (お守り) and omikuji (おみくじ), including the fortune grades 大吉, 吉, 中吉, 小吉, 凶 and 大凶.
+- Tying an omikuji paper at a shrine; ema (絵馬) and votive wishes.
+- Tanabata wishes, the Japanese zodiac (干支, eto), seiza uranai and tesou (手相).
+
+Original page: https://sites.google.com/view/yuririyiuiui/musica-2/culture/fortune?authuser=0
+
