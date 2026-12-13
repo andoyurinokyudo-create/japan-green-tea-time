@@ -93,7 +93,11 @@ Use the matching JGT podcast episode and any original audio or video supplied fo
 **2.** Which expression means “there is a possibility”? A. ～可能性があります B. ～てはいけません C. ～たことがあります  
 **3.** What does ～とは限りません communicate? A. Always true B. Not necessarily true C. Happened in the past
 
-**Answers:** 1—B, probability. 2—A, there is a possibility. 3—B, the statement is not necessarily true.
+**Answers with feedback:**
+
+1. **B — Probability.** 確率 (かくりつ) means probability or likelihood. 賞金 is prize money, and 番号 is a number.
+2. **A — ～可能性があります.** This means “there is a possibility”. ～てはいけません expresses prohibition, while ～たことがあります describes having had an experience.
+3. **B — Not necessarily true.** ～とは限りません challenges an absolute assumption. It means that something is not always or necessarily the case; it does not mean the opposite is guaranteed.
 
 ## Cultural note
 
