@@ -29,6 +29,7 @@ The following exact URLs were recovered from the user's earlier messages and are
 
 | Programme day | Theme | Exact user-provided Google Sites URL | Retrieval status |
 |---|---|---|---|
+| 1 | Food / Tabemono / Ordering food at a Japanese restaurant | https://sites.google.com/view/order-food-japanese-restaurant/food | URL supplied in current conversation; page content inaccessible to reader |
 | 2 | Drinks / Nomimono | https://sites.google.com/view/nommmmiiii/drinks | URL recovered; page content inaccessible to reader |
 | 3 | Breakfast & Bakeries | https://sites.google.com/view/ppppppppaasn/bakery | URL recovered; page content inaccessible to reader |
 | 12 | Trains / Densha | https://sites.google.com/view/kolplp/trains | URL recovered; page content inaccessible to reader |
@@ -43,7 +44,7 @@ Other previously supplied general/source URLs:
 - Main JGT food page: https://sites.google.com/view/rfgtcc/food
 - Main JGT site: https://sites.google.com/view/rfgtcc?usp=sharing
 
-**Still not recovered from the accessible prior-conversation context:** exact Google Sites URLs for Days 1, 4–11, 17–24, and 27–28. The current repository contains lesson drafts for those days, but their filenames or topic titles must not be used to guess Google Sites URLs.
+**Still not recovered from the accessible prior-conversation context:** exact Google Sites URLs for Days 4–11, 17–24, and 27–28. The current repository contains lesson drafts for those days, but their filenames or topic titles must not be used to guess Google Sites URLs.
 
 ## Podcast episode cross-check
 
