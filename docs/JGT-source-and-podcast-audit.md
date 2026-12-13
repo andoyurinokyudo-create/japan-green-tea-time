@@ -60,7 +60,7 @@ The following direct episode pages were visible in the public Amazon Music listi
 | 2 | [Day2- Drinks/Nomimono](https://music.amazon.co.jp/podcasts/61e3f442-f6ac-49d3-b613-3e9b29bf3823/episodes/d07732bf-d562-4b3f-975a-da58d749793a/japan-green-tea-time-day2--drinks-nomimono) | Title matches Day 2 |
 | 3 | [Day 3- Asagohan to pan](https://music.amazon.co.jp/podcasts/61e3f442-f6ac-49d3-b613-3e9b29bf3823/episodes/6524249b-a8a6-45e7-b056-68acbd0ba01e/japan-green-tea-time-day-3--asagohan-to-pan) | Title matches Day 3 |
 | 4 | [Day 4- Konbini to Okashi](https://music.amazon.co.jp/podcasts/61e3f442-f6ac-49d3-b613-3e9b29bf3823/episodes/b10c5f95-2016-4f18-a6da-6f9fb20fb89b/japan-green-tea-time-day-4--konbini-to-okashi) | Title matches Day 4 |
-| 5 | [Day 5- Karaoke to Uta](https://music.amazon.co.jp/podcasts/61e3f442-f6ac-49d3-b613-3e9b29bf3823/episodes/f045e920-1d64-4c4e-8cfc-224934201d96/japan-green-tea-time-day-5--karaoke-to-uta) | Title matches Day 5 |
+| 5 | Karaoke & Singing / Karaoke to Uta | https://sites.google.com/view/yuririyiuiui/musica-2/entertainment/sing | URL supplied by user on 14 December 2026; direct browser retrieval unavailable |
 | 6 | [Day 6-Tohoku](https://music.amazon.co.jp/podcasts/61e3f442-f6ac-49d3-b613-3e9b29bf3823/episodes/f333366d-d703-422f-b00d-898ef72c53f6/japan-green-tea-time-day-6-tohoku) **and** **Day 6- Tourism/Ryokousuru** (episode page identified in the source review; its description says “Day 8- tourism”; direct URL not yet verified here) | Owner instruction: use both the Tohoku and tourism episodes for Day 6; tourism episode's description labels it Day 8, so retain that discrepancy in the audit. |
 | 7 | [Day 7-Fujisan](https://music.amazon.co.jp/podcasts/61e3f442-f6ac-49d3-b613-3e9b29bf3823/episodes/d408e119-8296-4b1a-bda2-ec2f1bdf4a28/japan-green-tea-time-day-7-fujisan) | Title matches Day 7 |
 | 8 | [Day 8- Owarai/Kansai](https://music.amazon.co.jp/podcasts/61e3f442-f6ac-49d3-b613-3e9b29bf3823/episodes/6270c74c-bec3-4699-b07b-82573af8a5d7/japan-green-tea-time-day-8--owarai-kansai) | Owner instruction: use both parts of this episode for Day 8 — Kansai and Owarai. Also cross-link its Owarai/comedy material to Day 11. |
@@ -174,3 +174,11 @@ User-provided additional Day 2 Drinks / Nomimono source:
 https://sites.google.com/view/roooooollo?usp=sharing
 
 The exact URL was retried with the browser reader on 14 December 2026 and returned an inaccessible response. Record it as an additional Day 2 source page alongside the general Drinks / Nomimono page and the dedicated sake/nihonshu lesson. Do not infer its exact contents until the page can be retrieved or exported.
+
+
+### Day 5 source URL update (14 December 2026)
+
+User-provided Day 5 source:
+https://sites.google.com/view/yuririyiuiui/musica-2/entertainment/sing
+
+The exact URL was retried with the browser reader on 14 December 2026 and returned an inaccessible response. Record it as the original Day 5 source; the lesson page's text, embedded audio/video and images have not yet been verified.
