@@ -34,7 +34,8 @@ The following exact URLs were recovered from the user's earlier messages and are
 
 | 2B | How to Order Sake in Japanese / Nihonshu | https://sites.google.com/view/how-to-order-sake-in-japanese?usp=sharing | Retrieved successfully on 14 December 2026; page text inspected; supplementary Day 2 lesson |
 | 3A | Breakfast & Bakeries (Asagohan to Pan) — main site | https://sites.google.com/view/ppppppppaasn?usp=sharing | URL supplied by user on 14 December 2026; direct browser retrieval unavailable |
-| 3B | Breakfast & Bakeries — bakery page | https://sites.google.com/view/ppppppppaasn/bakery | Earlier user-provided URL; direct browser retrieval unavailable |\n| 12 | Trains / Densha | https://sites.google.com/view/kolplp/trains | URL recovered; page content inaccessible to reader |
+| 3B | Breakfast & Bakeries — bakery page | https://sites.google.com/view/ppppppppaasn/bakery | Earlier user-provided URL; direct browser retrieval unavailable |\n| 4 | Konbini & Snacks / Convenience Stores | https://sites.google.com/view/uuuuuuuujij?usp=sharing | URL supplied by user on 14 December 2026; direct browser retrieval unavailable |
+| 12 | Trains / Densha | https://sites.google.com/view/kolplp/trains | URL recovered; page content inaccessible to reader |
 | 13 | Kaisha / Office | https://sites.google.com/view/jikmujp/office | URL recovered; page content inaccessible to reader |
 | 14 | Rekishi / History | https://sites.google.com/view/remishiop/history | URL recovered; page content inaccessible to reader |
 | 15 | Onsen | https://sites.google.com/view/kom-yuky/onsen | URL recovered; page content inaccessible to reader |
@@ -156,3 +157,11 @@ Keep this alongside the previously supplied bakery subpage:
 https://sites.google.com/view/ppppppppaasn/bakery
 
 Both URLs were retried in the browser reader on 14 December 2026 and returned an inaccessible response. The main URL should not replace or overwrite the bakery subpage URL; treat both as source pages within the Day 3 theme. No new original page text or embedded assets could be verified in this retrieval attempt.
+
+
+### Day 4 source URL update (14 December 2026)
+
+User-provided Day 4 source:
+https://sites.google.com/view/uuuuuuuujij?usp=sharing
+
+Retried the exact URL with the browser reader on 14 December 2026; it returned an inaccessible response. A web search for the unique site identifier did not surface an indexed copy. The URL is recorded, but page text, embedded media and images are not yet verified.
