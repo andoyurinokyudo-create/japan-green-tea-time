@@ -258,18 +258,19 @@ These are the two existing Day 1 links in the JGT project. Keep their current la
 1. [Tabemono — Featured video 1](https://youtu.be/viQPExRmxdk?is=hvtULi8kANVcbFzJ)
 2. [Tabemono — Featured video 2](https://youtu.be/DX_vfm7_M_o?is=72AqCt4BfUaCKTrD)
 
-The existing Spreaker catalogue currently has a Day 1 recording entry titled **Food / Tabemono** (12 min), linked to the JGT Spreaker show. Its individual episode destination should be confirmed before it is presented as a direct episode link.
+The Day 1 recording is publicly listed as **Episode-1 Food/tabemono** (12 min). A confirmed listening destination is [Amazon Music — Episode 1: Food / Tabemono](https://music.amazon.com/podcasts/61e3f442-f6ac-49d3-b613-3e9b29bf3823/episodes/176f4837-aa3e-4e43-8224-4cba52328086/japan-green-tea-time-episode-1-food-tabemono). The individual Spreaker episode URL remains to be confirmed before replacing this fallback with a native Spreaker player.
 
 ## Completion checklist for the Day 1 pilot
 
 - [ ] User reviews and approves the newly drafted lesson text.
 - [ ] Confirm whether any original Day 1 script or worksheet should replace or supplement this draft.
-- [ ] Confirm the Day 1 Spreaker episode destination.
-- [ ] Build the lesson view for members, with level access enforced server-side.
-- [ ] Add interactive quiz scoring and feedback.
-- [ ] Save lesson and quiz completion to the signed-in member's own progress record.
+- [x] Identify a public 12-minute Day 1 podcast listening destination (Amazon Music); native Spreaker episode URL still pending.
+- [x] Build the member lesson view with server-side level access checks.
+- [x] Add interactive quiz scoring and answer explanations (score currently remains in browser state).
+- [x] Save lesson completion to the signed-in member's existing progress record.
 - [ ] Test each level with the corresponding membership entitlement.
 - [ ] Test saved progress after sign-out and sign-in.
+- [ ] Run a successful Vercel preview build and browser test.
 
 
 ---
