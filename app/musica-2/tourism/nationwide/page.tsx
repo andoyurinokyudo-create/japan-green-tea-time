@@ -18,6 +18,15 @@ export default function Page() {
         <div className="grid">{sections.map(([title, copy]) => <article className="tile" key={title}><h3>{title}</h3><p>{copy}</p></article>)}</div>
       </section>
       <section className="section">
+        <div className="eyebrow">Explore Japan by region</div>
+        <h2>Choose your next journey.</h2>
+        <div className="grid">
+          <a className="tile" href="/musica-2/tourism/north-japan"><small>Regional guide</small><h3>North Japan · 北日本</h3><p>Hokkaido, Tohoku, seasonal landscapes and northern culture.</p><span className="textlink">Explore North Japan →</span></a>
+          <a className="tile" href="/musica-2/tourism/central-japan"><small>Regional guide</small><h3>Central Japan · 中部地方</h3><p>Shizuoka, the Japanese Alps, historic routes and regional culture.</p><span className="textlink">Explore Central Japan →</span></a>
+          <a className="tile" href="/musica-2/tourism/central-japan/shizuoka-walking-map"><small>Local walking guide</small><h3>Shizuoka Walking Map · 静岡散策</h3><p>Explore Shizuoka on foot, one neighbourhood and discovery at a time.</p><span className="textlink">Open the walking map →</span></a>
+        </div>
+      </section>
+      <section className="section">
         <div className="eyebrow">Learn through real situations</div>
         <h2>Language, place and culture.</h2>
         <p className="sectionintro">The redesigned edition will bring together the original page's media and recommendations with practical Japanese, cultural context and carefully checked travel information. Original content remains available through the source link above.</p>
