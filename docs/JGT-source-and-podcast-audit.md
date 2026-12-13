@@ -387,3 +387,11 @@ User-provided Day 18 source:
 https://sites.google.com/view/yuririyiuiui/musica-2/beauty/cosmetics/perfume?authuser=0
 
 Record this as the original Day 18 Kosui / Perfume (香水) source. Keep the topic under the existing 28-day programme and preserve its connection to the supplementary Cosmetics / Beauty feature without merging the two pages. The exact URL was checked with the browser reader on 14 December 2026 but was inaccessible; its visible text, embedded media and images have not been verified.
+
+
+### Day 19 source URL update (14 December 2026)
+
+User-provided Day 19 source:
+https://sites.google.com/view/yuririyiuiui/musica-2/beauty/fashion/kimono/matsuri?authuser=0
+
+Record this as the original Day 19 Matsuri (祭り / Japanese festivals) source. Preserve the existing Day 19 theme and its connection to kimono/festival clothing where relevant; do not merge it with Day 17 Kimono or the separate Cosmetics side episode. The exact URL was checked with the browser reader on 14 December 2026 but was inaccessible; its visible text, embedded media and images have not been verified.
