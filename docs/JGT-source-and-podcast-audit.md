@@ -478,3 +478,11 @@ User reconfirmed the Day 25 Games & Traditional Poetry source:
 https://sites.google.com/view/chihiuy?usp=sharing
 
 This exact URL was already recorded as the original Day 25 Games / Traditional Poetry source. Keep the existing entry; do not create a duplicate. Preserve Hyakunin Isshu (百人一首) within Day 25 and cross-link the Books & Novels feature rather than creating a separate day. The page's original text, embedded media and images remain unverified unless separately retrieved.
+
+
+### Day 24 additional source reference — shared Google Sites editor URL (14 December 2026)
+
+The user clarified that the following Google Sites editor-style URL should also be associated with Day 24, in addition to its previously supplied published-style URL:
+https://sites.google.com/d/1tIzd6nWnq8vTkrQKmihuAmg739kpOo4y/p/16QiPOU80Y14sd0Y98fvNBhbUpnGVE1DL/edit
+
+This exact editor URL is already recorded as a Day 22 News / Media Literacy source reference. Per the owner's clarification, retain the same URL under both Day 22 and Day 24 (Asobigokoro / Playfulness & Creative Ideas); do not silently reassign it or infer that the two lessons are duplicates. It is an editor-style /edit URL rather than a public published page. The browser reader returned an internal/access error on 14 December 2026, so the page contents remain unverified. Ask for a published URL or export only if retrieval becomes necessary.
