@@ -379,3 +379,11 @@ User-provided Day 17 source:
 https://sites.google.com/view/yuririyiuiui/musica-2/beauty/fashion/kimono?authuser=0
 
 Record this as the original Day 17 Fuku / Furugi / Kimono (fashion, second-hand clothing and kimono) source. Keep it alongside the previously recovered Day 17 source https://sites.google.com/view/yujhmmmo/fortune only if later owner confirmation establishes that URL as an intentional cross-reference; note that the previously listed URL appears to be the Day 16 Fortune page and should not be treated as a verified Day 17 source. The newly supplied exact URL was checked with the browser reader on 14 December 2026 but was inaccessible; its visible text, embedded media and images have not been verified.
+
+
+### Day 18 source URL update (14 December 2026)
+
+User-provided Day 18 source:
+https://sites.google.com/view/yuririyiuiui/musica-2/beauty/cosmetics/perfume?authuser=0
+
+Record this as the original Day 18 Kosui / Perfume (香水) source. Keep the topic under the existing 28-day programme and preserve its connection to the supplementary Cosmetics / Beauty feature without merging the two pages. The exact URL was checked with the browser reader on 14 December 2026 but was inaccessible; its visible text, embedded media and images have not been verified.
