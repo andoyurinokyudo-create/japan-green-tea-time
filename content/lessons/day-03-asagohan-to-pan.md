@@ -1,84 +1,218 @@
-# Day 3 — Breakfast & Bread
+# Day 3 — Breakfast & Bakeries
 
-**Asagohan to Pan · 朝ごはんとパン · 作る (tsukuru) / 匂う (niou)**  
+**Asagohan to Pan · 朝ごはんとパン**  
 **Category:** Food & Drink
 
-> Editorial draft for the JGT member programme. The theme and vocabulary are a starting point for review; this is not yet a replacement for the user's original source-page material or a published lesson.
+> Editorial working draft for the JGT member programme. This version incorporates the known Day 3 source topics—Japanese bakery favourites, breakfast and obento, and bakery visits associated with Asakusa and Ebina. The original Google Sites page remains the source of truth: its exact wording, named recommendations, photos and links must still be checked and transferred before approval.
 
 ## Discover
-Talking about breakfast routines, bakery items and morning preferences.
+
+Japanese breakfast is not one fixed menu. Some people enjoy rice, miso soup and other traditional dishes; others choose toast, pastries, a bakery sandwich or a café breakfast set. This lesson explores morning routines and the variety of bread and bakery culture in Japan.
 
 ## Learning pathways
 
-### Beginner
-- Recognise the theme and use the core vocabulary in short, supported sentences.
-- Ask and answer one practical question using the model phrase.
-- **Speaking task:** Describe a usual breakfast and compare it with a Japanese breakfast or bakery visit.
+### Beginner — Talk about breakfast
 
-### Intermediate
-- Explain preferences, plans or experiences with a reason and one follow-up detail.
-- Combine two or more ideas using the grammar focus below.
-- **Speaking task:** Give a short explanation about breakfast & bread and respond to a follow-up question.
+**Can-do goal:** Say what you eat in the morning and ask a simple question about a bakery item.
 
-### Advanced
-- Discuss the theme with nuance, compare perspectives and qualify opinions.
-- Distinguish personal experience from general statements and support an explanation with an example.
-- **Speaking task:** Present a considered viewpoint about breakfast & bread, then respond naturally to a different opinion.
-
-## Vocabulary
+**Vocabulary**
 
 | Japanese | Reading | English |
 |---|---|---|
-| 朝ごはん | あさごはん / asagohan | breakfast |
-| 食パン | しょくパン / shokupan | loaf-style Japanese bread |
-| 卵 | たまご / tamago | egg |
-| 焼く | やく / yaku | to grill / toast |
-| バター | バター / batā | butter |
-| 香り | かおり / kaori | aroma |
+| 朝ごはん | あさごはん (asagohan) | breakfast |
+| パン | pan | bread |
+| 食パン | しょくパン (shokupan) | Japanese sliced loaf bread |
+| 卵 | たまご (tamago) | egg |
+| 牛乳 | ぎゅうにゅう (gyūnyū) | milk |
+| バター | batā | butter |
+| パン屋 | パンや (panya) | bakery |
+| おいしい | oishii | delicious |
 
-## Useful expression
+**Useful language**
 
-朝はパンを食べます。— Asa wa pan o tabemasu. — I eat bread in the morning.
+- 朝はパンを食べます。— Asa wa pan o tabemasu. — I eat bread in the morning.
+- 朝ごはんに何を食べますか。— Asagohan ni nani o tabemasu ka? — What do you eat for breakfast?
+- このパンはおいしいです。— Kono pan wa oishii desu. — This bread is delicious.
 
-## Grammar and communication focus
+**Grammar focus: ～を食べます / ～に**
 
-Use ～を食べます for what you eat; use ～たり～たりします to list routine activities at higher levels.
+Use **[food] を食べます** to say what you eat. Use **朝ごはんに** to identify something you have for breakfast.
+
+**Mini dialogue**
+
+A: 朝ごはんに何を食べますか。  
+B: パンと卵を食べます。  
+A: そうですか。私はご飯を食べます。
+
+A: What do you eat for breakfast?  
+B: I eat bread and eggs.  
+A: I see. I eat rice.
+
+**Practice**
+
+1. Say three foods you sometimes eat for breakfast.
+2. Ask a partner what they eat in the morning.
+3. Describe one bread item using おいしい or 甘い.
+
+**Beginner check**
+
+What does パン屋 mean?
+
+A. Bakery  
+B. Breakfast  
+C. Butter
+
+**Answer:** A. Bakery.
+
+### Intermediate — Explore Japanese bakery favourites
+
+**Can-do goal:** Describe a bakery item, explain what is inside it, and recommend something to a friend.
+
+**Bakery vocabulary**
+
+| Japanese | Reading | English |
+|---|---|---|
+| 塩パン | しおパン (shio pan) | salt bread / salted roll |
+| クリームパン | kurīmu pan | sweet bun filled with custard cream |
+| メロンパン | meron pan | sweet bun with a crisp, biscuit-like topping |
+| カレーパン | karē pan | curry-filled bread, often coated and fried |
+| あんパン | an pan | bread filled with sweet red-bean paste |
+| たい焼き | taiyaki | fish-shaped cake traditionally filled with sweet bean paste |
+| 中身 | なかみ (nakami) | filling / contents |
+| 焼きたて | やきたて (yakitate) | freshly baked |
+
+**Useful language**
+
+- 中にカスタードクリームが入っています。  
+  — Naka ni kasutādo kurīmu ga haitte imasu.  
+  — It has custard cream inside.
+- 甘いパンより、塩パンのほうが好きです。  
+  — Amai pan yori, shio pan no hō ga suki desu.  
+  — I prefer salt bread to sweet bread.
+- これは友達におすすめです。  
+  — Kore wa tomodachi ni osusume desu.  
+  — I recommend this to a friend.
+
+**Grammar focus**
+
+- **～が入っています** — contains / has … inside.
+- **A より B のほうが…** — B is more … than A.
+- **～てみたいです** — would like to try doing / trying …
+
+**Practice**
+
+1. Choose two bakery items and compare them.
+2. Recommend one item and give a reason.
+3. Describe the filling or texture without relying only on “delicious”.
+
+**Intermediate check**
+
+Which phrase means “It has curry inside”?
+
+A. カレーが好きです。  
+B. 中にカレーが入っています。  
+C. カレーを食べません。
+
+**Answer:** B. 中にカレーが入っています。
+
+### Advanced — Compare breakfast habits and bakery culture
+
+**Can-do goal:** Discuss how breakfast habits vary, describe regional or shop-specific bakery discoveries, and make a thoughtful recommendation.
+
+**Extended vocabulary**
+
+| Japanese | Reading | English |
+|---|---|---|
+| 朝食 | ちょうしょく (chōshoku) | breakfast (more formal) |
+| 惣菜パン | そうざいパン (sōzai pan) | savoury filled or topped bread |
+| 菓子パン | かしパン (kashi pan) | sweet bread / pastry-style bun |
+| 食感 | しょっかん (shokkan) | texture / mouthfeel |
+| 生地 | きじ (kiji) | dough |
+| 具材 | ぐざい (guzai) | ingredients / filling |
+| 食べ歩き | たべあるき (tabearuki) | sampling food while walking around |
+| 地域性 | ちいきせい (chiikisei) | regional character |
+
+**Useful language**
+
+- 日本の朝食は、家庭や生活習慣によってかなり異なります。  
+  — Nihon no chōshoku wa, katei ya seikatsu shūkan ni yotte kanari kotonarimasu.  
+  — Breakfast in Japan varies considerably depending on the household and lifestyle.
+- 甘い菓子パンだけでなく、惣菜パンも朝食として選ばれています。  
+  — Amai kashipan dake de naku, sōzai pan mo chōshoku to shite erabarete imasu.  
+  — Savoury bread is also chosen for breakfast, not only sweet buns.
+- 店ごとの生地や具材の違いを比べると、その店ならではの特徴が見えてきます。  
+  — Mise-goto no kiji ya guzai no chigai o kuraberu to, sono mise narade wa no tokuchō ga miete kimasu.  
+  — Comparing each shop's dough and fillings can reveal what makes that bakery distinctive.
+
+**Grammar and discussion focus**
+
+- **～によって異なります** — differs depending on …
+- **～だけでなく、～も** — not only … but also …
+- **～と、～が見えてきます** — when …, … becomes apparent.
+- Use **一方で** to present a contrasting perspective.
+
+**Cultural and location task**
+
+The original JGT material includes bakery discoveries and recommendations connected with Asakusa and Ebina. Once the original page is checked, retain its exact shop names, locations, photographs and links. Use those recommendations to build a mini food walk: identify what to try, how to describe it, and what makes each stop distinctive. Do not substitute unverified shops or invent addresses.
+
+**Advanced check**
+
+Choose the most natural completion: 家庭や生活習慣（　）朝食の内容は異なります。
+
+A. によって  
+B. ください  
+C. が好き
+
+**Answer:** A. によって.
+
+## Breakfast beyond bread
+
+Connect the bakery theme with the wider morning-food material in the original JGT page. Compare a simple bread breakfast with a Japanese-style breakfast and with an obento prepared for later in the day.
+
+Useful words:
+
+- お弁当 (obentō) — packed meal / lunch box
+- おにぎり (onigiri) — rice ball
+- 味噌汁 (misoshiru) — miso soup
+- 焼き魚 (yakizakana) — grilled fish
+- おかず (okazu) — side dish
+
+A learner can make a short comparison: “What might I eat at home, buy at a bakery, or prepare in an obento?”
 
 ## Listen and experience
 
-Use the matching JGT podcast episode and any original audio or video supplied for this day. **Do not display a player or claim that a recording exists until the individual episode URL and media rights have been checked.** Learners can listen for the key vocabulary, note one natural expression and repeat the model phrase.
+Use the verified JGT episode for this theme and any original audio or video supplied for the day. Listen for food names, descriptions and expressions of preference.
 
-## Practise
+1. Listen once for the overall topic.
+2. Listen again and note three food words.
+3. Repeat one full expression, copying rhythm and intonation.
+4. Record a short recommendation for a bakery item.
 
-Describe a usual breakfast and compare it with a Japanese breakfast or bakery visit.
+**Media verification note:** Do not display a player or claim that a particular recording exists until its individual URL and rights have been checked.
 
-- **Beginner:** complete the model sentence and say it aloud.
-- **Intermediate:** add a reason, example or follow-up question.
-- **Advanced:** compare alternatives and explain a cultural or practical nuance.
+## Real-life challenge
 
-## Mini quiz
-
-What does 朝ごはん mean? A. Dinner B. Breakfast C. Lunch
-
-**Answer and explanation:** B — breakfast.
+Visit a bakery or imagine choosing items for breakfast. Select one sweet item and one savoury item. Describe their appearance, filling and texture, then recommend one to a friend. For an advanced extension, compare the bakery experience with breakfast at home and explain how location or lifestyle might affect the choice.
 
 ## Cultural note
 
-Japanese breakfasts can include rice, soup and grilled fish as well as toast, pastries and café-style sets.
+Japanese bakeries offer both sweet and savoury choices. Names such as meron pan, curry pan and cream pan describe familiar styles, but recipes and textures vary between shops. Taiyaki is a related Japanese snack to explore, although it is generally made from a batter cooked in a fish-shaped mould rather than ordinary bread dough. Breakfast habits also vary: rice-based meals, toast, bakery items and café sets can all be part of contemporary life.
 
-## Six-step lesson journey
+## Six-step JGT learning journey
 
-1. Discover the theme and original JGT material.
-2. Learn the level-appropriate vocabulary and grammar.
-3. Listen to the verified matching episode or supplied audio.
-4. Experience the real-life or cultural context.
-5. Practise through speaking, writing and scenario work.
-6. Complete the quiz and save progress.
+1. **Discover** the theme and original JGT material.
+2. **Learn** level-appropriate vocabulary and grammar.
+3. **Listen** to the verified matching episode or supplied audio.
+4. **Experience** the real-life and cultural context.
+5. **Practise** through speaking, writing and scenario work.
+6. **Review** with the quiz and save progress.
 
 ## Content transfer checklist
 
-- [ ] Review and preserve the user's original page text, images and links.
-- [ ] Confirm the matching podcast episode and any individual media URLs.
+- [ ] Check the original Day 3 Google Sites page and preserve its exact text and voice.
+- [ ] Transfer the original shio pan, cream pan, melon pan, curry pan and taiyaki material.
+- [ ] Verify and retain the original Asakusa and Ebina bakery recommendations, photos, maps and links.
+- [ ] Preserve the original breakfast and obento content.
+- [ ] Confirm the exact matching podcast episode and individual media URLs.
 - [ ] Add Yurino's original audio and verified native-speaker audio where supplied.
-- [ ] Expand the quiz with listening, matching and scenario questions.
-- [ ] User review before member-facing publication.
+- [ ] Obtain user review before member-facing publication.
