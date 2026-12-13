@@ -206,3 +206,10 @@ Convenience stores in Japan commonly sell food, drinks and everyday essentials, 
 - [ ] Add Yurino's original audio and verified native-speaker audio where supplied.
 - [ ] Expand quizzes with listening, matching and realistic counter scenarios.
 - [ ] Obtain user review before member-facing publication.
+
+## JGT audio & video references
+
+- Convenience-store theme video: https://youtu.be/KFt6tZLXIs4?si=s2Ba8vLAEtQC0kWa
+- Podcast episode: [Day 4 — Konbini to Okashi](https://music.amazon.co.jp/podcasts/61e3f442-f6ac-49d3-b613-3e9b29bf3823/episodes/b10c5f95-2016-4f18-a6da-6f9fb20fb89b/japan-green-tea-time-day-4--konbini-to-okashi)
+- Official JGT podcast feed: [Japan Green Tea Time on Spreaker](https://www.spreaker.com/podcast/japan-green-tea-time--7078992)
+
