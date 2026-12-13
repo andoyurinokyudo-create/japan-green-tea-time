@@ -77,10 +77,26 @@ export async function requestPasswordReset(formData: FormData) {
   const email = String(formData.get('email') || '').trim();
   if (!email) redirect('/login?error=Please%20enter%20your%20email%20address.');
   const supabase = await createClient();
-  await supabase.auth.resetPasswordForEmail(email, {
-    redirectTo: (await siteUrl()) + '/auth/callback?next=/reset-password',
+  const { error } = await supabase.auth.resetPasswordForEmail(email, {
+    redirectTo: (await siteUrl()) + '/auth/confirm?next=/reset-password',
   });
-  redirect('/login?message=If%20an%20account%20exists%20for%20that%20address,%20a%20password%20reset%20email%20has%20been%20sent.');
+  if (error) {
+    redirect(`/login?error=${encodeURIComponent('We could not send a password reset email just now. Please wait and try again.')}`);
+  }
+  redirect('/login?message=If%20an%20account%20exists%20for%20that%20address,%20a%20new%20password%20reset%20email%20has%20been%20sent.');
+}
+
+export async function verifyPasswordRecovery(formData: FormData) {
+  const tokenHash = String(formData.get('token_hash') || '').trim();
+  if (!tokenHash || tokenHash.length > 512) {
+    redirect('/login?error=This%20password%20reset%20link%20is%20invalid.%20Please%20request%20a%20new%20one.');
+  }
+  const supabase = await createClient();
+  const { error } = await supabase.auth.verifyOtp({ token_hash: tokenHash, type: 'recovery' });
+  if (error) {
+    redirect('/login?error=This%20password%20reset%20link%20has%20expired%20or%20was%20already%20used.%20Please%20request%20a%20new%20one.');
+  }
+  redirect('/reset-password');
 }
 
 export async function updatePassword(formData: FormData) {
