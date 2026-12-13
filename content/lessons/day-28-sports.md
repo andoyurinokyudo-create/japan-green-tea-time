@@ -93,11 +93,38 @@ Use the matching JGT podcast episode and any original audio or video supplied fo
 **2.** Which word means “to support/cheer for a team”? A. 応援 B. 改札 C. 香水  
 **3.** Which expression introduces the purpose of training? A. ～ために B. ～そうです C. ～ながらも
 
-**Answers:** 1—B, match. 2—A, support or cheer. 3—A, ～ために expresses purpose.
+**Answers with feedback:**
+
+1. **B — Match.** 試合 (しあい) means a match or game. 練習 (れんしゅう) is practice, while 選手 (せんしゅ) is a player or athlete.
+2. **A — Support/cheer.** 応援 (おうえん) means support or cheering, as in a supporter cheering for a team. 改札 is a station ticket gate; 香水 is perfume.
+3. **A — ～ために.** This pattern expresses purpose: 体力をつけるために走っています means “I run in order to build stamina.” ～ながら means “while doing”, and ～そうです can express hearsay or appearance depending on its form.
 
 ## Cultural note
 
 Sports culture differs by school, club, professional league, region and individual. Some sports have distinctive traditions and supporter customs, but avoid assuming every team or event follows the same practices. Verify current schedules, results, athlete information and event details before adding them to the published lesson. Respect venue rules and media rights for match footage and photographs.
+
+## Kōshien spotlight — 高校野球 and school sports culture
+
+Kōshien (甲子園) is closely associated with Japan's national high-school baseball tournaments and Hanshin Kōshien Stadium. It offers a useful way to explore how sport can connect with school identity, teamwork, supporters and regional pride. Keep this as a cultural case study within Day 28, not as gambling content.
+
+### Useful vocabulary
+
+| Japanese | Reading | English |
+|---|---|---|
+| 高校野球 | こうこうやきゅう / kōkō yakyū | high-school baseball |
+| 甲子園 | こうしえん / Kōshien | Kōshien; the stadium and tournament shorthand |
+| 応援団 | おうえんだん / ōendan | cheering squad |
+| 吹奏楽部 | すいそうがくぶ / suisōgakubu | school wind ensemble / brass band club |
+| 開会式 | かいかいしき / kaikaishiki | opening ceremony |
+| 決勝戦 | けっしょうせん / kesshōsen | final match |
+
+### Discussion task
+
+- **Beginner:** どのチームを応援していますか。 — Which team are you supporting?
+- **Intermediate:** 学校の応援団は、試合でどんな役割をしますか。 — What role does a school's cheering squad play at a match?
+- **Advanced:** 高校スポーツは、選手や地域にとってどのような意味があると思いますか。 — What significance do you think high-school sport has for athletes and their communities?
+
+Use the owner-supplied Kōshien video as a listening/viewing prompt. Before publication, verify any specific tournament dates, results, school names or historical claims against current authoritative sources; do not infer them from the video URL alone.
 
 ## Six-step lesson journey
 
