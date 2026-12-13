@@ -454,3 +454,11 @@ User-provided Day 23 source/editor URL:
 https://sites.google.com/d/1lDcEllUbCafPQlP69P0pYsOhxnuAnT-Y/p/1UE2gxKM90OK0NcWnXj-yRaYRZElYB6Cp/edit
 
 Record this as the user-supplied Day 23 source reference for Natsuasobi / Summer Activities (夏遊び), matching the existing Day 23 lesson theme. Important: this is a Google Sites editor-style URL ending in /edit, not a public published-page URL. Preserve it as supplied, but do not assume it is publicly accessible or that its content has been inspected. A published/share URL or exported PDF may be needed to retrieve the original page content. The page text, embedded media and images remain unverified.
+
+
+### Day 22 source URL update (14 December 2026)
+
+User-provided Day 22 source/editor URL:
+https://sites.google.com/d/1tIzd6nWnq8vTkrQKmihuAmg739kpOo4y/p/16QiPOU80Y14sd0Y98fvNBhbUpnGVE1DL/edit
+
+Record this as the user-supplied Day 22 News / Media Literacy source reference, matching the existing Day 22 lesson theme. This is a Google Sites editor-style URL ending in /edit, not a public published-page URL. Preserve it as supplied, but do not assume it is publicly accessible or that its content has been inspected. A published/share URL or exported PDF may be needed to retrieve the original page content. The page text, embedded media and images remain unverified.
