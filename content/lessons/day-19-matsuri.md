@@ -93,8 +93,21 @@ Use the matching JGT podcast episode and any original audio or video supplied fo
 **2.** Which pattern lists example activities? A. ～たり～たりする B. ～たことがない C. ～なければならない  
 **3.** What should visitors do at a local procession? A. Ignore barriers B. Follow local instructions and keep routes clear C. Enter restricted areas for photos
 
-**Answers:** 1—A, food stall. 2—A, ～たり～たりする lists representative activities. 3—B, follow organisers' directions and respect restricted areas.
+**Answers and detailed feedback**
 
+**1. A — Food stall.** 屋台（やたい）is a temporary stall, often selling food or festival goods. A shrine gate is 鳥居（とりい）; a drum is 太鼓（たいこ）.
+
+**2. A — ～たり～たりする.** This pattern gives representative examples of actions, such as 食べたり、踊ったりします (“eat, dance and do things like that”). ～たことがない means “have never done”; ～なければならない means “must”.
+
+**3. B — Follow local instructions and keep routes clear.** Processions and festival areas may have designated routes and safety rules. Ignoring barriers or entering restricted areas for photographs can obstruct participants and create risks.
+
+### Advanced natural expression — describing an event's local character
+
+**祭りの内容や進行は、地域によって異なります。**  
+*Matsuri no naiyō ya shinkō wa, chiiki ni yotte kotonarimasu.*  
+“The content and running of a festival differ by region.”
+
+**進行** refers to how an event proceeds. Use **地域によって** to allow for local variation; do not present one festival's programme or custom as universal across Japan.
 ## Cultural note
 
 Festivals may be religious, seasonal, neighbourhood-based or contemporary. Some involve processions, sacred objects or community responsibilities; others are public entertainment events. Follow local instructions, respect private spaces and avoid blocking routes or photographing people where it is unwelcome. Dates, access and transport should be checked for each event before publication.
