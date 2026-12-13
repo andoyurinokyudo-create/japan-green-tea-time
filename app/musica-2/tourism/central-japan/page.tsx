@@ -15,7 +15,7 @@ export default function Page() {
       </div>
       <section className="section">
         <div className="eyebrow">Explore the region</div>
-        <div className="grid">{sections.map(([title, copy]) => <article className="tile" key={title}><h3>{title}</h3><p>{copy}</p></article>)}</div>
+        <div className="grid">{sections.map(([title, copy]) => <article className="tile" key={title}><h3>{title}</h3><p>{copy}</p></article>)}</div><p><a className="textlink" href="/musica-2/tourism/central-japan/mt-fuji">Explore Fuji-san · 富士山 →</a></p>
       </section>
       <section className="section">
         <div className="eyebrow">Travel with context</div>
