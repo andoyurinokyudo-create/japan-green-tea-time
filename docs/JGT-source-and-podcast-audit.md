@@ -61,7 +61,8 @@ The following direct episode pages were visible in the public Amazon Music listi
 | 3 | [Day 3- Asagohan to pan](https://music.amazon.co.jp/podcasts/61e3f442-f6ac-49d3-b613-3e9b29bf3823/episodes/6524249b-a8a6-45e7-b056-68acbd0ba01e/japan-green-tea-time-day-3--asagohan-to-pan) | Title matches Day 3 |
 | 4 | [Day 4- Konbini to Okashi](https://music.amazon.co.jp/podcasts/61e3f442-f6ac-49d3-b613-3e9b29bf3823/episodes/b10c5f95-2016-4f18-a6da-6f9fb20fb89b/japan-green-tea-time-day-4--konbini-to-okashi) | Title matches Day 4 |
 | 5 | Karaoke & Singing / Karaoke to Uta | https://sites.google.com/view/yuririyiuiui/musica-2/entertainment/sing | URL supplied by user on 14 December 2026; direct browser retrieval unavailable |
-| 6 | [Day 6-Tohoku](https://music.amazon.co.jp/podcasts/61e3f442-f6ac-49d3-b613-3e9b29bf3823/episodes/f333366d-d703-422f-b00d-898ef72c53f6/japan-green-tea-time-day-6-tohoku) **and** **Day 6- Tourism/Ryokousuru** (episode page identified in the source review; its description says “Day 8- tourism”; direct URL not yet verified here) | Owner instruction: use both the Tohoku and tourism episodes for Day 6; tourism episode's description labels it Day 8, so retain that discrepancy in the audit. |
+| 6A | Day 6 — original source page 1 (theme to confirm from page content) | https://sites.google.com/view/ttyttuuuoooo?usp=sharing | URL supplied by user on 14 December 2026; browser retrieval unavailable |
+| 6B | Day 6 — additional original source page 2 (theme to confirm from page content) | https://sites.google.com/view/nouui?usp=sharing | URL supplied by user on 14 December 2026; browser retrieval unavailable |
 | 7 | [Day 7-Fujisan](https://music.amazon.co.jp/podcasts/61e3f442-f6ac-49d3-b613-3e9b29bf3823/episodes/d408e119-8296-4b1a-bda2-ec2f1bdf4a28/japan-green-tea-time-day-7-fujisan) | Title matches Day 7 |
 | 8 | [Day 8- Owarai/Kansai](https://music.amazon.co.jp/podcasts/61e3f442-f6ac-49d3-b613-3e9b29bf3823/episodes/6270c74c-bec3-4699-b07b-82573af8a5d7/japan-green-tea-time-day-8--owarai-kansai) | Owner instruction: use both parts of this episode for Day 8 — Kansai and Owarai. Also cross-link its Owarai/comedy material to Day 11. |
 | 9 | [Day 9-Kanji](https://music.amazon.co.jp/podcasts/61e3f442-f6ac-49d3-b613-3e9b29bf3823/episodes/9dd81f85-5e50-4519-a2e9-24b818a7657b/japan-green-tea-time-day-9-kanji) | Title matches Day 9 |
@@ -182,3 +183,12 @@ User-provided Day 5 source:
 https://sites.google.com/view/yuririyiuiui/musica-2/entertainment/sing
 
 The exact URL was retried with the browser reader on 14 December 2026 and returned an inaccessible response. Record it as the original Day 5 source; the lesson page's text, embedded audio/video and images have not yet been verified.
+
+
+### Day 6 source URL update (14 December 2026)
+
+The user supplied two original Google Sites URLs for Day 6:
+1. https://sites.google.com/view/ttyttuuuoooo?usp=sharing
+2. https://sites.google.com/view/nouui?usp=sharing
+
+Both exact URLs were retried with the browser reader on 14 December 2026 and returned inaccessible responses. Record both as Day 6 source pages. Do not assign distinct subthemes to them until their contents can be inspected; preserve both pages under Day 6 in the meantime.
