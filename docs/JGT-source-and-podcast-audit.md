@@ -202,3 +202,11 @@ The user supplied two original Google Sites URLs for Day 7:
 2. https://sites.google.com/view/huyghyt/shizuoka-walking-map
 
 Both exact URLs were retried with the browser reader on 14 December 2026 and returned inaccessible responses. Record both under Day 7. The second URL path identifies a Shizuoka walking map, but its contents and its exact relationship to the Day 7 Fujisan theme have not been verified; retain it as an additional source and do not assume the map content.
+
+
+### Day 8 source URL update (14 December 2026)
+
+User-provided Day 8 source:
+https://sites.google.com/view/kolpoooo?usp=sharing
+
+Record this as an original Day 8 source page alongside the owner-confirmed podcast mapping already noted above: use the Kansai portion of the combined “Day 8- Owarai/Kansai” episode for Day 8, while cross-linking the Owarai/comedy portion to Day 11. The Google Sites URL has been recorded; its page text, embedded media and images have not yet been verified.
