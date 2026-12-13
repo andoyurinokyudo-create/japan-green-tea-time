@@ -415,3 +415,9 @@ Each theme should retain its own personality and source material. This is a reus
 ## Reuse rule for Days 2–28
 
 Use this as the proposed content model: learning goals, vocabulary, useful phrases, grammar/discourse focus, practice, mini quiz with answers, cultural note, and media. Keep the same theme across levels while increasing complexity. Do not publish unverified recordings or invent user-supplied original material.
+
+## JGT audio & video references
+
+- Podcast episode: [Episode 1 — Food / Tabemono](https://music.amazon.co.jp/podcasts/61e3f442-f6ac-49d3-b613-3e9b29bf3823/episodes/176f4837-aa3e-4e43-8224-4cba52328086/japan-green-tea-time-episode-1-food-tabemono)
+- Official JGT podcast feed: [Japan Green Tea Time on Spreaker](https://www.spreaker.com/podcast/japan-green-tea-time--7078992)
+
