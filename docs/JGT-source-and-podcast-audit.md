@@ -371,3 +371,11 @@ User-provided side-episode source:
 https://sites.google.com/view/yuririyiuiui/musica-2/beauty/cosmetics?authuser=0
 
 Record this as a standalone supplementary Beauty / Cosmetics feature, outside the 28 core programme days. The page was successfully retrieved by the browser reader on 14 December 2026. Visible content includes emo fashion; seasonal fashion (fall/spring); kokkaku (骨格, body-frame/style analysis); colour coordination; charisma bangs; makeup and cheek styling; lip products; Korean cosmetics (kankoku cosme); Shin-Okubo / Korean Town; Japanese retail destinations including PLAZA, Tokyu Hands, drugstores (including Welcia and Kyorindo), LOFT and Shinjuku Lumine; and shopping phrases including “Mou chotto yasui no arimasuka” and “Chigau saizu no orimasuka?” Preserve the source's mix of Japanese beauty, fashion, Korean cosmetics and practical shopping language. Verify product claims, current retailer details, image permissions and translations before publication. The browser extraction does not verify all embedded images or their original provenance.
+
+
+### Day 17 source URL update (14 December 2026)
+
+User-provided Day 17 source:
+https://sites.google.com/view/yuririyiuiui/musica-2/beauty/fashion/kimono?authuser=0
+
+Record this as the original Day 17 Fuku / Furugi / Kimono (fashion, second-hand clothing and kimono) source. Keep it alongside the previously recovered Day 17 source https://sites.google.com/view/yujhmmmo/fortune only if later owner confirmation establishes that URL as an intentional cross-reference; note that the previously listed URL appears to be the Day 16 Fortune page and should not be treated as a verified Day 17 source. The newly supplied exact URL was checked with the browser reader on 14 December 2026 but was inaccessible; its visible text, embedded media and images have not been verified.
