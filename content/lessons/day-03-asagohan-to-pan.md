@@ -216,3 +216,12 @@ Japanese bakeries offer both sweet and savoury choices. Names such as meron pan,
 - [ ] Confirm the exact matching podcast episode and individual media URLs.
 - [ ] Add Yurino's original audio and verified native-speaker audio where supplied.
 - [ ] Obtain user review before member-facing publication.
+
+## JGT audio & video references
+
+- Pan video 1: https://youtu.be/6nmSwws8n1Y?si=jFyRs2F6Nz56Ulsl
+- Pan video 2: https://youtu.be/s1fev59gjgY?si=BB4DWtNtOPIig1wR
+- Pan video 3: https://youtu.be/mY_6pzGXUJE?si=ApL0Nrx-mHdHc_dl
+- Podcast episode: [Day 3 — Asagohan to Pan](https://music.amazon.co.jp/podcasts/61e3f442-f6ac-49d3-b613-3e9b29bf3823/episodes/6524249b-a8a6-45e7-b056-68acbd0ba01e/japan-green-tea-time-day-3--asagohan-to-pan)
+- Official JGT podcast feed: [Japan Green Tea Time on Spreaker](https://www.spreaker.com/podcast/japan-green-tea-time--7078992)
+
