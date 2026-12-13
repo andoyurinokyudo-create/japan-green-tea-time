@@ -408,3 +408,14 @@ User-provided Day 20 source:
 https://sites.google.com/view/yuririyiuiui/musica-2/entertainment/amusement/movies?authuser=0
 
 Record this as the original Day 20 Eiga / Movies (映画) source. Preserve the existing Day 20 theme and distinguish this original page from the broader Studio Ghibli / animation lesson on Day 26. The exact URL was opened with the browser reader on 14 December 2026 but returned an internal/access error. A web search did not surface an indexed copy of this specific user-owned page; unrelated movie pages appeared and were not used as substitutes. The page's visible text, embedded media and images remain unverified.
+
+
+### Day 18 additional source URL update (14 December 2026)
+
+User-provided additional Day 18 Kosui / Perfume source:
+https://sites.google.com/view/iterfum?usp=sharing
+
+Keep this root-page URL alongside the previously supplied Day 18 page:
+https://sites.google.com/view/yuririyiuiui/musica-2/beauty/cosmetics/perfume?authuser=0
+
+Do not replace either source. The exact root-page URL was retried with the browser reader on 14 December 2026 and was inaccessible; its visible text, embedded media and images have not been verified.
