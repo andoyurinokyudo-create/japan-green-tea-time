@@ -95,7 +95,21 @@ A. ～てもいいですか　B. ～てしまいました　C. ～たいです
 **3.** What can すみません express, depending on context?  
 A. Only “goodbye”　B. An apology, an attention-getter or thanks　C. Only “congratulations”
 
-**Answers and explanations:** 1—A, 感謝 (kansha) means gratitude. 2—A asks whether doing something is permitted. 3—B; the intended meaning depends on the situation and tone.
+**Answers and detailed feedback**
+
+**1. A — 感謝 (kansha), gratitude.** 礼儀 means manners or etiquette; 敬語 means honorific language. These are related to respectful interaction but are not synonyms for gratitude.
+
+**2. A — ～てもいいですか.** This asks whether an action is permitted (“May I…?”). ～てしまいました reports that an action has been completed, often with regret or an unintended result; ～たいです expresses desire (“I want to…”).
+
+**3. B — an apology, an attention-getter or thanks, depending on context.** すみません can attract someone's attention, apologise, or acknowledge trouble/inconvenience. It does not mean only goodbye or congratulations; tone and situation guide the interpretation.
+
+### Advanced natural expression — apologising without sounding formulaic
+
+**確認が遅れてしまい、申し訳ありません。**  
+*Kakunin ga okurete shimai, mōshiwake arimasen.*  
+“I’m very sorry that my confirmation was delayed.”
+
+**～てしまう** can present an outcome as regrettable or unintended; **申し訳ありません** is a more formal apology than **すみません**. Choose the level of apology to match the actual responsibility and workplace relationship.
 
 ## Cultural note
 
