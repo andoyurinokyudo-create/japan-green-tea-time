@@ -58,9 +58,7 @@ export default async function LearnPage({ searchParams }: { searchParams: Promis
       <span className="member-kicker">YOUR LEARNING PROGRESS</span>
       <h2>{finished} of {total} themes completed</h2>
       <p>{plan === 'lifetime' ? 'Lifetime' : plan ? plan.charAt(0).toUpperCase() + plan.slice(1) : 'Member'} access · {allowedLevels.length} learning level{allowedLevels.length === 1 ? '' : 's'} · 28 original themes.</p>
-      <div className="member-progress-track" role="progressbar" aria-label="Learning progress" aria-valuemin={0} aria-valuemax={total} aria-valuenow={Math.min(finished, total)}>
-        <span style={{ width: `${total ? Math.min(100, (finished / total) * 100) : 0}%` }} />
-      </div>
+      <progress aria-label="Learning progress" value={Math.min(finished, total)} max={total || 1} style={{ width: "100%", height: "8px", accentColor: "var(--green)" }} />
     </section>
 
     {allowedLevels.length === 0 && <section className="member-panel"><h2>Membership access needs attention</h2><p>Your account is active, but the learning level could not be matched to a current JGT plan. Please contact JGT support.</p></section>}
