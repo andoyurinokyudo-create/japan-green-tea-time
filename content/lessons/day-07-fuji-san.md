@@ -206,3 +206,11 @@ Mount Fuji has significance beyond its physical landscape, including connections
 - [ ] Check current official climbing rules and access information before publishing practical details.
 - [ ] Add Yurino's original audio and verified native-speaker audio where supplied.
 - [ ] Obtain user review before member-facing publication.
+
+## JGT audio & video references
+
+- Main Day 7 video: https://youtu.be/dawrQnvwMTY?si=7_cqJpfpBM2uM79d
+- Supporting Day 7 video: https://youtu.be/iBDnRK9ACTY?si=-SDewVvazXOBMVY6
+- Official JGT podcast feed (no individual Day 7 episode URL verified in the audit): [Japan Green Tea Time on Spreaker](https://www.spreaker.com/podcast/japan-green-tea-time--7078992)
+- Preserve the existing Shizuoka walking-map resource as a separate supporting resource.
+
