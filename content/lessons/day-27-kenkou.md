@@ -115,3 +115,13 @@ Health experiences are individual, and healthcare systems and appointment proced
 - [ ] Confirm the matching podcast episode and individual media URLs.
 - [ ] Add Yurino's original audio and verified native-speaker audio where supplied.
 - [ ] User review before member-facing publication.
+
+## JGT audio & video references
+
+- Health video 1: https://youtu.be/3ugnQu5Pr30?si=BbqMnHMd1om6M55F
+- Health video 2: https://youtu.be/UE4ICJDkcVg?si=deOkxbJZ20dVN_vS
+- Health video 3: https://youtu.be/aRDURmIYBZ4?si=yxQR6Fl5ks-t2iQy
+- Health video 4: https://youtu.be/vNd-xdN7hQE?si=Ipw7Suvg-uus0Jcf
+- Official JGT podcast feed (no individual Day 27 episode URL verified in the audit): [Japan Green Tea Time on Spreaker](https://www.spreaker.com/podcast/japan-green-tea-time--7078992)
+- Cross-link Ofuro (お風呂) and Onsen (温泉) as related but distinct bathing topics.
+
