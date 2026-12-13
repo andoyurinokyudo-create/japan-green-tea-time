@@ -34,19 +34,20 @@ The following direct episode pages were visible in the public Amazon Music listi
 | 3 | [Day 3- Asagohan to pan](https://music.amazon.co.jp/podcasts/61e3f442-f6ac-49d3-b613-3e9b29bf3823/episodes/6524249b-a8a6-45e7-b056-68acbd0ba01e/japan-green-tea-time-day-3--asagohan-to-pan) | Title matches Day 3 |
 | 4 | [Day 4- Konbini to Okashi](https://music.amazon.co.jp/podcasts/61e3f442-f6ac-49d3-b613-3e9b29bf3823/episodes/b10c5f95-2016-4f18-a6da-6f9fb20fb89b/japan-green-tea-time-day-4--konbini-to-okashi) | Title matches Day 4 |
 | 5 | [Day 5- Karaoke to Uta](https://music.amazon.co.jp/podcasts/61e3f442-f6ac-49d3-b613-3e9b29bf3823/episodes/f045e920-1d64-4c4e-8cfc-224934201d96/japan-green-tea-time-day-5--karaoke-to-uta) | Title matches Day 5 |
-| 6 | [Day 6-Tohoku](https://music.amazon.co.jp/podcasts/61e3f442-f6ac-49d3-b613-3e9b29bf3823/episodes/f333366d-d703-422f-b00d-898ef72c53f6/japan-green-tea-time-day-6-tohoku) | Title matches Day 6 |
+| 6 | [Day 6-Tohoku](https://music.amazon.co.jp/podcasts/61e3f442-f6ac-49d3-b613-3e9b29bf3823/episodes/f333366d-d703-422f-b00d-898ef72c53f6/japan-green-tea-time-day-6-tohoku) **and** **Day 6- Tourism/Ryokousuru** (episode page identified in the source review; its description says “Day 8- tourism”; direct URL not yet verified here) | Owner instruction: use both the Tohoku and tourism episodes for Day 6; tourism episode's description labels it Day 8, so retain that discrepancy in the audit. |
 | 7 | [Day 7-Fujisan](https://music.amazon.co.jp/podcasts/61e3f442-f6ac-49d3-b613-3e9b29bf3823/episodes/d408e119-8296-4b1a-bda2-ec2f1bdf4a28/japan-green-tea-time-day-7-fujisan) | Title matches Day 7 |
-| 8 | [Day 8- Owarai/Kansai](https://music.amazon.co.jp/podcasts/61e3f442-f6ac-49d3-b613-3e9b29bf3823/episodes/6270c74c-bec3-4699-b07b-82573af8a5d7/japan-green-tea-time-day-8--owarai-kansai) | Combined title; confirm whether it covers both Day 8 Kansai and Day 11 Owarai |
+| 8 | [Day 8- Owarai/Kansai](https://music.amazon.co.jp/podcasts/61e3f442-f6ac-49d3-b613-3e9b29bf3823/episodes/6270c74c-bec3-4699-b07b-82573af8a5d7/japan-green-tea-time-day-8--owarai-kansai) | Owner instruction: use both parts of this episode for Day 8 — Kansai and Owarai. Also cross-link its Owarai/comedy material to Day 11. |
 | 9 | [Day 9-Kanji](https://music.amazon.co.jp/podcasts/61e3f442-f6ac-49d3-b613-3e9b29bf3823/episodes/9dd81f85-5e50-4519-a2e9-24b818a7657b/japan-green-tea-time-day-9-kanji) | Title matches Day 9 |
 | 10 | [Day 10- Reigi (ayamaru)](https://music.amazon.co.jp/podcasts/61e3f442-f6ac-49d3-b613-3e9b29bf3823/episodes/de6784da-e1ce-4006-8122-43fdc3abb91c/japan-green-tea-time-day-10--reigi-ayamaru) | Title matches Day 10 |
-| 11 | No separate Day 11 title visible in the retrieved listing | Unverified; do not attach Day 8 combined episode without confirmation |
+| 11 | Use the comedy/Owarai episode material from [Day 8- Owarai/Kansai](https://music.amazon.co.jp/podcasts/61e3f442-f6ac-49d3-b613-3e9b29bf3823/episodes/6270c74c-bec3-4699-b07b-82573af8a5d7/japan-green-tea-time-day-8--owarai-kansai) | Owner instruction: assign the comedy/Owarai content to Day 11 as well; keep the Kansai portion with Day 8. No separate Day 11 episode title was visible in the listing. |
 | 12 | [Day 12- Trains/densha](https://music.amazon.co.jp/podcasts/61e3f442-f6ac-49d3-b613-3e9b29bf3823/episodes/8f0ccef2-23ee-4528-ba01-3d7cd60382e7/japan-green-tea-time-day-12--trains-densha) | Title matches Day 12 |
 | 13–28 | No matching day-specific title visible in the retrieved listing | Unverified in the public listing reviewed; may exist elsewhere or be unpublished |
 
 ### Additional episode-title anomalies
 
-- A separate episode titled **“Day 6- Tourism/Ryokousuru”** is listed, but its description says **“Day 8- tourism”**. It should remain unassigned until the episode audio and the programme numbering are checked.
-- The listing also includes **“Day 8- Owarai/Kansai”**, while the programme has separate Day 8 Kansai and Day 11 Owarai themes. Confirm whether this is a combined episode, a numbering change, or an earlier version.
+- **Owner-confirmed mapping:** Day 6 uses both the Tohoku episode and the Tourism/Ryokousuru episode. The latter's description says “Day 8- tourism”; preserve that discrepancy in the notes rather than dropping the episode.
+- **Owner-confirmed mapping:** Day 8 uses both the Kansai and Owarai portions of the combined “Day 8- Owarai/Kansai” episode. Day 11 separately reuses the comedy/Owarai portion as its matching episode content.
+- This is an editorial mapping instruction, not confirmation that the episode title/description metadata has been corrected on the podcast platform.
 - Other visible items include introduction/greetings, Colors and Weather, Kazoku/Family, an ongoing side episode, Shodō, and a continuous episode about months/dates. These may be valuable supporting content, but they should not be silently substituted for one of the 28 theme episodes.
 
 ## Lesson-file review checklist
