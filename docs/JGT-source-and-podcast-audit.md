@@ -395,3 +395,8 @@ User-provided Day 19 source:
 https://sites.google.com/view/yuririyiuiui/musica-2/beauty/fashion/kimono/matsuri?authuser=0
 
 Record this as the original Day 19 Matsuri (祭り / Japanese festivals) source. Preserve the existing Day 19 theme and its connection to kimono/festival clothing where relevant; do not merge it with Day 17 Kimono or the separate Cosmetics side episode. The exact URL was checked with the browser reader on 14 December 2026 but was inaccessible; its visible text, embedded media and images have not been verified.
+
+
+### Day 19 Matsuri source retrieval retry (14 December 2026)
+
+At the user's request, retried the exact Day 19 Google Sites URL, the same path without the authuser query parameter, the site's root URL and its /musica-2 parent URL. The browser reader returned an access/internal error for the Matsuri page and could not access the root or parent pages. A web search for the site's distinctive name and Matsuri topic did not surface an indexed copy of this user's page. No original lesson text, images, or embedded media could be recovered in this attempt. Do not infer that the page is deleted; its content remains unverified due to reader access limitations. To retrieve the original faithfully, request a Google Sites published export/print-to-PDF or pasted page content if the owner can provide it.
