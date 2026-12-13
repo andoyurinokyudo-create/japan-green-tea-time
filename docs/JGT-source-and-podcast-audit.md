@@ -327,3 +327,8 @@ Keep this alongside the previously recovered Day 14 source:
 https://sites.google.com/view/remishiop/history
 
 Do not replace either source. The newly supplied exact URL was not yet content-verified; its page text, embedded media and images remain unverified.
+
+
+### Owner clarification — Day 12 / Trains URL (14 December 2026)
+
+The user has confirmed that https://sites.google.com/view/kolplp/trains belongs to **Day 12 — Trains / Densha**, not Day 13. Resolve the earlier apparent mismatch: the URL is a Day 12 source only. It is not a Day 13 Office source and should not be cross-assigned to Day 13.
