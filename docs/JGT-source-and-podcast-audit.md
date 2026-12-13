@@ -1,7 +1,7 @@
 # JGT source and podcast audit
 
 **Review date:** 14 December 2026  
-**Working branch:** `jgt-membership-preview`  
+**Working branch:** `integrate-original-google-sites`  
 **Status:** In progress — source comparison is blocked by inaccessible original Google Sites content.
 
 ## Executive status
@@ -538,3 +538,26 @@ The owner supplied six further Google Sites URLs as supplementary side-episode m
    - Topic/title not yet specified; page text, embedded media and images remain unverified.
 
 Treat all six as supplementary sources, retain them as separate entries, and do not merge them with existing side episodes (Theatre, Cosmetics, Anime & Comics, or Shikoku/Kyushu/Okinawa) without content review and owner confirmation.
+
+
+## Owner-supplied video and podcast integration update (14 December 2026)
+
+The owner supplied additional YouTube references for the 28-day programme and supplementary features. The exact links have been added to the corresponding private lesson review drafts under `content/lessons/`. They are retained as owner-supplied references; individual video contents/titles have not been independently verified, so no descriptions are inferred from the URLs.
+
+- Days 2–28 now include their supplied YouTube references in the corresponding lesson drafts. Day 1 has its verified podcast link; no Day 1 YouTube link was supplied in this update.
+- Day 2 ordering is owner-confirmed: Video 1 is the whole Nomimono theme; Video 2 is supporting material; the Sake video is a separate Nihonshu supplement.
+- Day 6 retains both supplied videos. Its podcast editorial mapping keeps both the Tohoku episode and the Tourism / Ryokousuru episode, even though the latter public listing description says “Day 8 — tourism”.
+- Day 8 retains the Kansai video and the combined Owarai/Kansai podcast. Use the Kansai portion for Day 8 and cross-link the Owarai portion to Day 11.
+- Day 10's third video (YouTube ID `CX-un4obyU0`) is also owner-assigned to Day 13 Workplace Culture. Keep both curriculum references; do not duplicate or replace the underlying video.
+- Day 11 retains both videos. Video 2 remains assigned to Day 11 and is additionally cross-linked to Day 15 Onsen.
+- Kōshien is a supplementary sports/school-culture feature cross-linked to Day 28 Sports, not Day 21 Gambling.
+- Ofuro and Onsen remain related but distinct; Summer and Yuki/Winter remain distinct; Anime & Comics remains distinct from Day 26 Studio Ghibli.
+- Supplementary owner-supplied videos are collected in `content/lessons/supplementary-episodes.md`, served in the private review area at `/preview/lesson-drafts/supplementary`.
+
+### Podcast link confidence
+
+Direct Amazon Music episode links are retained only for the episodes whose titles were visible and matched or were owner-mapped in the source audit: Days 1–4, 8–10 and 12. Day 11 reuses the Owarai segment from the combined Day 8 episode. For other days, the private lesson drafts link to the official Spreaker show feed as a discovery point; they do not invent individual episode URLs or claim a title-to-day match.
+
+### Review and release boundary
+
+The media links and supplementary index are part of the private editorial review drafts, not approved member-facing lessons. The original Google Sites source comparison remains incomplete where pages could not be retrieved. Keep the drafts private and retain the existing website design. No production deployment, PR merge, membership redesign, or changes to payment settings are authorised by this content update.
