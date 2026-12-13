@@ -276,3 +276,14 @@ User-provided side-episode source:
 https://sites.google.com/view/yuririyiuiui/musica-2/culture/theatre?authuser=0
 
 Record this as a supplementary Japanese Theatre / performing-arts side episode, separate from the 28 core programme days. It may be cross-linked from relevant culture lessons where appropriate, but must retain its identity as a side episode. The URL is recorded; the page text, embedded media and images have not yet been verified.
+
+
+### Day 12 additional source URL update (14 December 2026)
+
+User-provided Day 12 Trains / Densha source:
+https://sites.google.com/view/yuririyiuiui/musica-2/culture/trains?authuser=0
+
+Keep this alongside the previously recovered Day 12 source:
+https://sites.google.com/view/kolplp/trains
+
+Do not replace either source. The newly supplied exact URL was retried with the browser reader on 14 December 2026 and was inaccessible; its page text, embedded media and images have not yet been verified. The Amazon Music Day 12 Trains/Densha episode mapping remains recorded above.
