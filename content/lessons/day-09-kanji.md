@@ -67,6 +67,16 @@ C. Person
 
 **Answer:** A.
 
+**Feedback**
+- **A:** is the best explanation: surrounding words and sentence meaning help identify which reading and sense are intended.
+- **B:** is incorrect because context does not make every kanji have one fixed reading.
+- **C:** is incorrect because context supports vocabulary learning; it does not remove the need to learn words and readings.
+
+**Feedback**
+- **A — Water:** 水 is the common kanji for water; its usual kun-reading is みず (mizu), and it also appears in compounds such as 水曜日（すいようび）.
+- **B — Fire:** 火 means fire.
+- **C — Person:** 人 means person.
+
 ### Intermediate — Understand readings and character components
 
 **Can-do goal:** Explain the difference between on'yomi and kun'yomi, and use a character in more than one familiar word.
@@ -118,6 +128,11 @@ B. A kanji may have different readings depending on the word.
 C. On'yomi and kun'yomi are two writing systems.
 
 **Answer:** B.
+
+**Feedback**
+- **A:** is too absolute: many kanji have more than one reading, and the reading depends on the word and context.
+- **B:** correctly describes the common situation: a kanji may have different readings in different words.
+- **C:** confuses readings with writing systems; on'yomi and kun'yomi are reading categories, not separate scripts.
 
 ### Advanced — Analyse kanji in context and develop a learning strategy
 
@@ -184,6 +199,15 @@ Use the verified JGT episode for this theme and any original audio or video supp
 
 Choose five kanji you encounter in a sign, menu or short text. Record the complete word, its reading, its meaning and one example sentence. Do not guess a reading from the character alone; check a reliable dictionary or the surrounding context.
 
+
+
+### Advanced natural expression — discussing kanji with precision
+
+**同じ漢字でも、熟語によって読み方が変わることがあります。**  
+*Onaji kanji demo, jukugo ni yotte yomikata ga kawaru koto ga arimasu.*  
+“Even the same kanji can be read differently depending on the compound.”
+
+**～ことがあります** expresses that something can occur; it avoids claiming that it happens every time. Advanced learners should distinguish a character's possible readings from the reading of a particular word.
 ## Cultural note
 
 Japanese writing uses kanji together with hiragana and katakana. Kanji often contribute meaning, while kana show grammatical endings, particles and other words. Many kanji have multiple readings; learning vocabulary in context is therefore more reliable than assuming each character has one pronunciation.
