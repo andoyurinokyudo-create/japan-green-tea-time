@@ -518,3 +518,23 @@ User-provided Day 26 source:
 https://sites.google.com/view/yuririyiuiui?usp=sharing
 
 Record this as the original Day 26 Studio Ghibli & Japanese Animation source, matching the existing Day 26 lesson theme. The exact URL was checked with the browser reader on 14 December 2026 but was inaccessible; its visible text, embedded media and images have not been verified. Do not treat the access error as evidence that the page has been deleted.
+
+
+### Additional side-episode source URLs supplied by the owner (14 December 2026)
+
+The owner supplied six further Google Sites URLs as supplementary side-episode material. Keep these outside the 28 core programme days unless the owner later assigns one to a core day. Preserve the exact URLs and do not infer their detailed content from the URL alone.
+
+1. **Hot Limit / T.M.Revolution** — https://sites.google.com/view/hgbgb--bbb/hot-limit-tm-revolution
+   - URL path identifies the Hot Limit / T.M.Revolution topic; page text, embedded media and images remain unverified.
+2. **Fashion** — https://sites.google.com/view/bjlmk?usp=sharing
+   - Owner's label: “fashion”. Page text, embedded media and images remain unverified.
+3. **Thrift** — https://sites.google.com/view/fasioo?usp=sharing
+   - Owner's label: “thrift”. Page text, embedded media and images remain unverified.
+4. https://sites.google.com/view/yj-bnmm?usp=sharing
+   - Topic/title not yet specified; page text, embedded media and images remain unverified.
+5. https://sites.google.com/view/hygjii?usp=sharing
+   - Topic/title not yet specified; page text, embedded media and images remain unverified.
+6. https://sites.google.com/view/oppppppo?usp=sharing
+   - Topic/title not yet specified; page text, embedded media and images remain unverified.
+
+Treat all six as supplementary sources, retain them as separate entries, and do not merge them with existing side episodes (Theatre, Cosmetics, Anime & Comics, or Shikoku/Kyushu/Okinawa) without content review and owner confirmation.
