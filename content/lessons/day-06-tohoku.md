@@ -68,6 +68,13 @@ C. 海
 
 **Answer:** A. 温泉.
 
+**Feedback**
+- **A — 温泉（おんせん）:** means a hot spring or hot-spring bathing facility.
+- **B — 雪（ゆき）:** means snow.
+- **C — 海（うみ）:** means sea or ocean.
+
+**Answer:** A. 温泉.
+
 ### Intermediate — Compare places and make a travel plan
 
 **Can-do goal:** Describe a destination, compare seasons and explain a travel choice with reasons.
@@ -117,6 +124,13 @@ Choose the most natural expression for “Because I'm interested in regional foo
 A. 郷土料理に興味があるので、名物を食べてみたいです。  
 B. 郷土料理を食べませんかでした。  
 C. 郷土料理がどこですかを。
+
+**Answer:** A. 郷土料理に興味があるので、名物を食べてみたいです。
+
+**Feedback**
+- **A:** is grammatical and natural: に興味があるので gives the reason, and 食べてみたいです expresses wanting to try the local speciality.
+- **B:** combines incompatible forms: 食べませんか is an invitation, while でした is past copula; the sequence is not a natural sentence.
+- **C:** misplaces particles and combines a question pattern with を, so it does not form a grammatical sentence.
 
 **Answer:** A.
 
@@ -168,6 +182,13 @@ A. 六県それぞれ
 B. 六県しか  
 C. 六県まで
 
+**Answer:** A. 六県それぞれ.
+
+**Feedback**
+- **A — それぞれ:** means “each” or “respectively”, so 六県それぞれ means “each of the six prefectures”.
+- **B — しか:** means “only” and normally requires a negative predicate; it does not mean “each”.
+- **C — まで:** means “until” or “as far as”, not “each”.
+
 **Answer:** A.
 
 ## Listen and experience
@@ -189,6 +210,14 @@ Plan a two-day Tohoku visit for someone who enjoys nature, food or hot springs. 
 
 Tohoku is not a single uniform destination. Its six prefectures have distinct local histories, dialects, food traditions and landscapes. Climate and travel conditions vary across the region and by season. When discussing the area, name the specific prefecture or locality whenever possible rather than assuming one description applies everywhere.
 
+
+### Advanced natural expression — explaining a travel motive
+
+**郷土料理を目当てに、その地域を訪れる人も少なくありません。**  
+*Kyōdo ryōri o meate ni, sono chiiki o otozureru hito mo sukunaku arimasen.*  
+“Quite a few people visit the region specifically for its local cuisine.”
+
+**～を目当てに** means “with … as the main attraction / specifically for …”. **少なくありません** is a measured, formal way to say “there are quite a few”; it is not an exact statistic.
 ## Six-step JGT learning journey
 
 1. **Discover** the theme and original JGT material.
