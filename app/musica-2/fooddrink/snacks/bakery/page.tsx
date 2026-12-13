@@ -1,4 +1,4 @@
-import { Layout, PageHead } from '../../../../components/Site';
+import { Layout, PageHead } from '../../../../../components/Site';
 
 const originalUrl = 'https://sites.google.com/view/yuririyiuiui/musica-2/fooddrink/snacks/bakery?authuser=0';
 const sections = [["Japanese bakery favourites","Discover anpan, melon pan, curry pan, shokupan and the variety of breads found in Japan."],["Bakery culture","Explore bakery displays, trays, tongs and the self-service shopping experience."],["Useful phrases","Learn how to ask for a recommendation, confirm quantity and request takeaway."]];
