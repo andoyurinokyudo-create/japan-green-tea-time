@@ -95,7 +95,26 @@ According to the records ____, but there is another interpretation.
 **2.** Which form is useful for “was built”? A. Passive form B. Potential form C. Volitional form  
 **3.** What does 史料 refer to? A. Historical source material B. Train ticket C. Weather forecast
 
-**Answers:** 1—A, era or period. 2—A, the passive can describe what was built. 3—A, 史料 means historical source material.
+**Answers and detailed feedback**
+
+**1. A — Era / period.** 時代（じだい）means an era or historical period. A map is 地図（ちず）; a museum is 博物館（はくぶつかん）.
+
+**2. A — Passive form.** The passive can describe what was built, for example **この寺は江戸時代に建てられました** (“This temple was built in the Edo period”). The potential form expresses ability; the volitional form expresses intention or invitation.
+
+**3. A — Historical source material.** 史料（しりょう）means historical sources/materials used to investigate the past. A train ticket and a weather forecast are unrelated meanings.
+
+### Historical method — separate evidence from interpretation
+
+When presenting a historical statement, label its status:
+
+- **Documented fact:** a date, inscription, object or event supported by an identifiable primary source or reliable institutional record.
+- **Scholarly interpretation:** an explanation of why an event happened or what it meant; identify it as an interpretation and, where relevant, note that historians may disagree.
+- **Legend or later tradition:** a story preserved in later texts, local tradition or popular retelling; do not present it as a verified eyewitness account.
+
+Useful Japanese framing:
+- **史料によると…** — “According to the historical source…”
+- **…と考えられています。** — “It is considered / understood that…”
+- **伝承では…** — “According to tradition…”
 
 ## Cultural note
 
