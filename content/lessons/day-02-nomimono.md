@@ -170,6 +170,11 @@ C. 種類をください
 
 **Answer:** A. 種類によって.
 
+**Feedback**
+- **A — 種類によって:** means “depending on the type”; によって marks variation according to a factor.
+- **B — 種類が好きです:** means “I like the type(s)”; it expresses preference, not variation.
+- **C — 種類をください:** asks for a type to be given; it is a request, not the intended meaning.
+
 
 ### Advanced natural expression — qualifying a recommendation
 
