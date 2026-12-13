@@ -218,3 +218,11 @@ User-provided side-episode source:
 https://sites.google.com/view/g-can-ji?usp=sharing
 
 Owner clarification: this side episode covers **Shikoku, Kyushu and Okinawa**. Keep it in the supplementary podcast / regional-travel content inventory rather than assigning it to or replacing one of the 28 core programme days. It may be cross-linked from relevant regional tourism lessons where appropriate, while preserving its identity as a side episode. The URL is recorded; the page text, embedded media and images have not yet been verified.
+
+
+### Day 9 source URL update (14 December 2026)
+
+User-provided Day 9 source:
+https://sites.google.com/view/moomiju?usp=sharing
+
+Record this as the original Day 9 source page for the Kanji lesson. Keep it alongside the existing Day 9 Kanji podcast episode mapping. The URL is recorded; the Google Sites page text, embedded media and images have not yet been verified.
