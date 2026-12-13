@@ -21,7 +21,6 @@ A Japanese convenience store, or **konbini**, can be useful for much more than a
 |---|---|---|
 | コンビニ | konbini | convenience store |
 | お菓子 | おかし (okashi) | sweets / snacks |
-| おにぎり | onigiri | rice ball |
 | お弁当 | おべんとう (obentō) | packed meal |
 | おにぎり | onigiri | rice ball |
 | 飲み物 | のみもの (nomimono) | drink |
