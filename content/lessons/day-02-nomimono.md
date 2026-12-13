@@ -201,3 +201,12 @@ Japanese drinks include a wide range of teas, such as sencha-style green tea, hÅ
 - [ ] Check all cultural explanations and vocabulary against the user's original material.
 - [ ] Expand the quiz with listening, matching and scenario questions.
 - [ ] Obtain user review before member-facing publication.
+
+## JGT audio & video references
+
+- Main theme video 1 (whole Nomimono theme): https://youtu.be/o1sUaVJUeB0?si=bSUQ3HoRGBs9CZ0f
+- Supporting Drinks video 2: https://youtu.be/sgCUsApR6ew?si=Duj1EA9oiSd2yvMq
+- Sake supplementary lesson video: https://youtu.be/ZKr_b4glJlQ?si=iC1bSpqbcvM8ZOqC
+- Podcast episode: [Day 2 â€” Drinks / Nomimono](https://music.amazon.co.jp/podcasts/61e3f442-f6ac-49d3-b613-3e9b29bf3823/episodes/d07732bf-d562-4b3f-975a-da58d749793a/japan-green-tea-time-day2--drinks-nomimono)
+- Official JGT podcast feed: [Japan Green Tea Time on Spreaker](https://www.spreaker.com/podcast/japan-green-tea-time--7078992)
+
