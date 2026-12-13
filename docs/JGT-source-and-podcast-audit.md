@@ -63,7 +63,8 @@ The following direct episode pages were visible in the public Amazon Music listi
 | 5 | Karaoke & Singing / Karaoke to Uta | https://sites.google.com/view/yuririyiuiui/musica-2/entertainment/sing | URL supplied by user on 14 December 2026; direct browser retrieval unavailable |
 | 6A | Day 6 — original source page 1 (theme to confirm from page content) | https://sites.google.com/view/ttyttuuuoooo?usp=sharing | URL supplied by user on 14 December 2026; browser retrieval unavailable |
 | 6B | Day 6 — additional original source page 2 (theme to confirm from page content) | https://sites.google.com/view/nouui?usp=sharing | URL supplied by user on 14 December 2026; browser retrieval unavailable |
-| 7 | [Day 7-Fujisan](https://music.amazon.co.jp/podcasts/61e3f442-f6ac-49d3-b613-3e9b29bf3823/episodes/d408e119-8296-4b1a-bda2-ec2f1bdf4a28/japan-green-tea-time-day-7-fujisan) | Title matches Day 7 |
+| 7A | Day 7 — original source page 1 (theme to confirm from page content) | https://sites.google.com/view/uoilgh?usp=sharing | URL supplied by user on 14 December 2026; browser retrieval unavailable |
+| 7B | Day 7 — Shizuoka walking map / additional source | https://sites.google.com/view/huyghyt/shizuoka-walking-map | URL supplied by user on 14 December 2026; browser retrieval unavailable |
 | 8 | [Day 8- Owarai/Kansai](https://music.amazon.co.jp/podcasts/61e3f442-f6ac-49d3-b613-3e9b29bf3823/episodes/6270c74c-bec3-4699-b07b-82573af8a5d7/japan-green-tea-time-day-8--owarai-kansai) | Owner instruction: use both parts of this episode for Day 8 — Kansai and Owarai. Also cross-link its Owarai/comedy material to Day 11. |
 | 9 | [Day 9-Kanji](https://music.amazon.co.jp/podcasts/61e3f442-f6ac-49d3-b613-3e9b29bf3823/episodes/9dd81f85-5e50-4519-a2e9-24b818a7657b/japan-green-tea-time-day-9-kanji) | Title matches Day 9 |
 | 10 | [Day 10- Reigi (ayamaru)](https://music.amazon.co.jp/podcasts/61e3f442-f6ac-49d3-b613-3e9b29bf3823/episodes/de6784da-e1ce-4006-8122-43fdc3abb91c/japan-green-tea-time-day-10--reigi-ayamaru) | Title matches Day 10 |
@@ -192,3 +193,12 @@ The user supplied two original Google Sites URLs for Day 6:
 2. https://sites.google.com/view/nouui?usp=sharing
 
 Both exact URLs were retried with the browser reader on 14 December 2026 and returned inaccessible responses. Record both as Day 6 source pages. Do not assign distinct subthemes to them until their contents can be inspected; preserve both pages under Day 6 in the meantime.
+
+
+### Day 7 source URL update (14 December 2026)
+
+The user supplied two original Google Sites URLs for Day 7:
+1. https://sites.google.com/view/uoilgh?usp=sharing
+2. https://sites.google.com/view/huyghyt/shizuoka-walking-map
+
+Both exact URLs were retried with the browser reader on 14 December 2026 and returned inaccessible responses. Record both under Day 7. The second URL path identifies a Shizuoka walking map, but its contents and its exact relationship to the Day 7 Fujisan theme have not been verified; retain it as an additional source and do not assume the map content.
