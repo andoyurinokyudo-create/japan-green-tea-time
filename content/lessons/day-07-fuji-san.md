@@ -3,82 +3,206 @@
 **Fuji-san · 富士山 · 登る (noboru)**  
 **Category:** Tourism
 
-> Editorial draft for the JGT member programme. The theme and vocabulary are a starting point for review; this is not yet a replacement for the user's original source-page material or a published lesson.
+> Editorial working draft. The original Google Sites page remains the source of truth; its exact stories, photographs, links and recommendations must be checked and transferred before approval. Climbing rules and access details are time-sensitive and must be verified against official sources before publication.
 
 ## Discover
-Describing Mount Fuji, hiking preparation, weather and respectful nature travel.
+
+Mount Fuji is one of Japan's most recognisable natural and cultural landmarks. Learners use this theme to describe its appearance, talk about views and seasons, make plans and discuss safe, respectful visits. The lesson distinguishes viewing the mountain from climbing it: a climb requires preparation and current official information.
 
 ## Learning pathways
 
-### Beginner
-- Recognise the theme and use the core vocabulary in short, supported sentences.
-- Ask and answer one practical question using the model phrase.
-- **Speaking task:** Explain what you would pack and how you would decide whether conditions are safe.
+### Beginner — Describe Mount Fuji
 
-### Intermediate
-- Explain preferences, plans or experiences with a reason and one follow-up detail.
-- Combine two or more ideas using the grammar focus below.
-- **Speaking task:** Give a short explanation about mount fuji and respond to a follow-up question.
+**Can-do goal:** Name the mountain, describe the weather and say what you would like to see or do.
 
-### Advanced
-- Discuss the theme with nuance, compare perspectives and qualify opinions.
-- Distinguish personal experience from general statements and support an explanation with an example.
-- **Speaking task:** Present a considered viewpoint about mount fuji, then respond naturally to a different opinion.
-
-## Vocabulary
+**Core vocabulary**
 
 | Japanese | Reading | English |
 |---|---|---|
-| 富士山 | ふじさん / Fujisan | Mount Fuji |
-| 登山 | とざん / tozan | mountain climbing |
-| 山頂 | さんちょう / sanchō | summit |
-| 天気 | てんき / tenki | weather |
-| 景色 | けしき / keshiki | view / scenery |
-| 準備 | じゅんび / junbi | preparation |
+| 富士山 | ふじさん (Fujisan) | Mount Fuji |
+| 山 | やま (yama) | mountain |
+| 登山 | とざん (tozan) | mountain climbing |
+| 山頂 | さんちょう (sanchō) | summit |
+| 景色 | けしき (keshiki) | scenery / view |
+| 天気 | てんき (tenki) | weather |
+| 雪 | ゆき (yuki) | snow |
+| 写真 | しゃしん (shashin) | photograph |
+| 準備 | じゅんび (junbi) | preparation |
 
-## Useful expression
+**Useful language**
 
-天気を確認してから出発します。— Tenki o kakunin shite kara shuppatsu shimasu. — I’ll check the weather before setting out.
+- 富士山は高い山です。— Fujisan wa takai yama desu. — Mount Fuji is a high mountain.
+- 富士山を見たいです。— Fujisan o mitai desu. — I want to see Mount Fuji.
+- 今日は天気がいいです。— Kyō wa tenki ga ii desu. — The weather is good today.
+- 写真を撮ってもいいですか。— Shashin o totte mo ii desu ka? — May I take a photo?
 
-## Grammar and communication focus
+**Grammar focus: adjectives and ～たいです**
 
-Use ～てから to show sequence; use ～なければなりません for obligations.
+Use an adjective before a noun: 高い山 (a high mountain), きれいな景色 (beautiful scenery). Use **～たいです** to express what you want to do: 見たいです (want to see).
+
+**Mini dialogue**
+
+A: 富士山を見たことがありますか。  
+B: いいえ、まだありません。でも、見たいです。  
+A: いつ行きたいですか。  
+B: 天気のいい日に行きたいです。
+
+A: Have you ever seen Mount Fuji?  
+B: No, not yet. But I'd like to.  
+A: When would you like to go?  
+B: I'd like to go on a day with good weather.
+
+**Practice**
+
+1. Describe Mount Fuji using two adjectives.
+2. Say whether you want to see it or climb it.
+3. Ask a partner what they would like to do there.
+
+**Beginner check**
+
+What does 山頂 mean?
+
+A. Summit  
+B. Weather  
+C. Photograph
+
+**Answer:** A.
+
+### Intermediate — Plan a visit and explain preparation
+
+**Can-do goal:** Describe a plan, explain a sequence and give basic preparation advice without relying on outdated climbing information.
+
+**Vocabulary**
+
+| Japanese | Reading | English |
+|---|---|---|
+| 登山道 | とざんどう (tozandō) | mountain trail / route |
+| 登山口 | とざんぐち (tozanguchi) | trailhead |
+| 天気予報 | てんきよほう (tenki yohō) | weather forecast |
+| 防寒具 | ぼうかんぐ (bōkangū) | cold-weather clothing |
+| 水分 | すいぶん (suibun) | fluids / hydration |
+| 休憩 | きゅうけい (kyūkei) | break / rest |
+| 予約 | よやく (yoyaku) | reservation |
+| 注意事項 | ちゅういじこう (chūi jikō) | points to note / precautions |
+
+**Useful language**
+
+- 出発する前に、天気予報を確認します。  
+  — Shuppatsu suru mae ni, tenki yohō o kakunin shimasu.  
+  — I'll check the weather forecast before setting out.
+- 必要なものを準備してから出発します。  
+  — Hitsuyō na mono o junbi shite kara shuppatsu shimasu.  
+  — I'll prepare what I need before departing.
+- 無理をしないで、十分に休憩を取ることが大切です。  
+  — Muri o shinaide, jūbun ni kyūkei o toru koto ga taisetsu desu.  
+  — It's important not to push yourself and to take enough breaks.
+
+**Grammar focus**
+
+- **～てから** — after doing …
+- **～前に** — before doing …
+- **～ことが大切です** — it is important to …
+- **～ないで** — without doing …
+
+**Practice**
+
+1. Put three preparation actions in order using ～てから and ～前に.
+2. Explain why checking the forecast matters.
+3. Give a friend two general safety reminders.
+
+**Intermediate check**
+
+Which sentence means “I'll check the forecast before departing”?
+
+A. 出発する前に、天気予報を確認します。  
+B. 出発したい天気です。  
+C. 天気予報を出発しました。
+
+**Answer:** A.
+
+### Advanced — Consider tourism, heritage and environmental responsibility
+
+**Can-do goal:** Discuss the mountain as a natural and cultural symbol, consider the impact of tourism and explain why safety guidance matters.
+
+**Extended vocabulary**
+
+| Japanese | Reading | English |
+|---|---|---|
+| 世界文化遺産 | せかいぶんかいさん (sekai bunka isan) | World Cultural Heritage |
+| 信仰 | しんこう (shinkō) | faith / religious belief |
+| 景観 | けいかん (keikan) | landscape / scenic environment |
+| 登山者 | とざんしゃ (tozansha) | climber |
+| 混雑 | こんざつ (konzatsu) | congestion / crowds |
+| 環境保全 | かんきょうほぜん (kankyō hozen) | environmental conservation |
+| 入山規制 | にゅうざんきせい (nyūzan kisei) | mountain-entry restrictions |
+| 安全対策 | あんぜんたいさく (anzen taisaku) | safety measures |
+
+**Useful language**
+
+- 富士山は自然景観であると同時に、信仰や芸術とも深く関わってきました。  
+  — Fujisan wa shizen keikan de aru to dōji ni, shinkō ya geijutsu to mo fukaku kakawatte kimashita.  
+  — Mount Fuji is a natural landscape and has also been deeply connected with faith and art.
+- 観光客が増える一方で、環境保全や登山者の安全をどう確保するかが課題になります。  
+  — Kankōkyaku ga fueru ippō de, kankyō hozen ya tozansha no anzen o dō kakuho suru ka ga kadai ni narimasu.  
+  — As visitor numbers increase, how to protect the environment and ensure climbers' safety becomes an issue.
+- 登山を計画する際は、最新の公式情報を確認し、規則に従う必要があります。  
+  — Tozan o keikaku suru sai wa, saishin no kōshiki jōhō o kakunin shi, kisoku ni shitagau hitsuyō ga arimasu.  
+  — When planning a climb, it is necessary to check the latest official information and follow the rules.
+
+**Grammar and discussion focus**
+
+- **～と同時に** — at the same time as / while also being …
+- **～一方で** — while / on the other hand.
+- **～際は** — when / on the occasion of …
+- **～必要があります** — it is necessary to …
+
+**Discussion task**
+
+Prepare a short presentation on how visitors can appreciate Mount Fuji responsibly. Include its cultural significance, one tourism pressure and one practical safety consideration. Do not provide specific route opening dates, fees, access rules or emergency advice without checking current official sources.
+
+**Advanced check**
+
+Which phrase means “when planning a climb”?
+
+A. 登山を計画する際は  
+B. 登山を計画したい山  
+C. 登山が計画をください
+
+**Answer:** A.
 
 ## Listen and experience
 
-Use the matching JGT podcast episode and any original audio or video supplied for this day. **Do not display a player or claim that a recording exists until the individual episode URL and media rights have been checked.** Learners can listen for the key vocabulary, note one natural expression and repeat the model phrase.
+Use the verified JGT episode for this theme and any original audio or video supplied for the day.
 
-## Practise
+1. Listen for descriptive words about the mountain.
+2. Listen again and note expressions about plans or preparation.
+3. Repeat the model dialogue, focusing on question intonation.
+4. Record a short description of how you would prepare for a visit.
 
-Explain what you would pack and how you would decide whether conditions are safe.
+**Media verification note:** Confirm the matching episode URL, original audio/video and usage rights before embedding.
 
-- **Beginner:** complete the model sentence and say it aloud.
-- **Intermediate:** add a reason, example or follow-up question.
-- **Advanced:** compare alternatives and explain a cultural or practical nuance.
+## Real-life challenge
 
-## Mini quiz
-
-What does 山頂 mean? A. Trailhead B. Summit C. Weather
-
-**Answer and explanation:** B — summit.
+Create a short visitor guide for someone who wants to see Mount Fuji. Explain what kind of day might offer a good view, what to prepare for a sightseeing visit, and where to check official information if planning a climb. Keep viewing and climbing as separate activities and do not imply that climbing is suitable for everyone.
 
 ## Cultural note
 
-Climbing seasons, access rules and safety requirements can change. Always check current official guidance before planning a climb.
+Mount Fuji has significance beyond its physical landscape, including connections with religious practice, art and literature. It was inscribed as a UNESCO World Cultural Heritage site for its cultural significance. Weather, access and climbing arrangements can change, so anyone considering a climb should consult current official guidance rather than relying on an old travel article or a language lesson.
 
-## Six-step lesson journey
+## Six-step JGT learning journey
 
-1. Discover the theme and original JGT material.
-2. Learn the level-appropriate vocabulary and grammar.
-3. Listen to the verified matching episode or supplied audio.
-4. Experience the real-life or cultural context.
-5. Practise through speaking, writing and scenario work.
-6. Complete the quiz and save progress.
+1. **Discover** the theme and original JGT material.
+2. **Learn** level-appropriate vocabulary and grammar.
+3. **Listen** to the verified matching episode or supplied audio.
+4. **Experience** the real-life and cultural context.
+5. **Practise** through speaking, writing and scenario work.
+6. **Review** with the quiz and save progress.
 
 ## Content transfer checklist
 
-- [ ] Review and preserve the user's original page text, images and links.
-- [ ] Confirm the matching podcast episode and any individual media URLs.
+- [ ] Review the original Google Sites page and preserve exact wording, stories, images and links.
+- [ ] Verify any named viewing spots, routes or recommendations.
+- [ ] Confirm the exact matching podcast episode and individual media URLs.
+- [ ] Check current official climbing rules and access information before publishing practical details.
 - [ ] Add Yurino's original audio and verified native-speaker audio where supplied.
-- [ ] Expand the quiz with listening, matching and scenario questions.
-- [ ] User review before member-facing publication.
+- [ ] Obtain user review before member-facing publication.
