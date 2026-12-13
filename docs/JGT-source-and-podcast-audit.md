@@ -359,3 +359,15 @@ Keep this alongside the previously recovered Day 16 source:
 https://sites.google.com/view/yujhmmmo/fortune
 
 Do not replace either source. The newly supplied exact URL has been recorded; its page text, embedded media and images have not yet been verified.
+
+
+### Day 16 content retrieval update (14 December 2026)
+
+The Day 16 Culture / Fortune page was successfully retrieved by the browser reader on 14 December 2026. Visible content includes the heading “Omikuji”; Shinjiru; shrine (jinja) and temple (tera) manners; goshuin and Kunozan Toshogu in Shizuoka; omamori (御守 / お守り); omikuji fortune grades (大吉 daikichi, 吉 kichi, 中吉 chukichi, 小吉 shokichi, 凶 kyo, 大凶 daikyo); tying an omikuji paper at a shrine; ema (絵馬) and votive offerings; Tanabata wishes; the Japanese zodiac (干支 eto), twelve zodiac signs, seiza uranai and tesou (palm reading). Preserve these elements as the source's actual visible content; verify cultural/religious explanations and image permissions before publication. The page also links to Kunozan Toshogu and Shimizu Tanabata Festival. The browser extraction does not verify all embedded images or their original provenance.
+
+### Supplementary side episode — Cosmetics / Beauty (14 December 2026)
+
+User-provided side-episode source:
+https://sites.google.com/view/yuririyiuiui/musica-2/beauty/cosmetics?authuser=0
+
+Record this as a standalone supplementary Beauty / Cosmetics feature, outside the 28 core programme days. The page was successfully retrieved by the browser reader on 14 December 2026. Visible content includes emo fashion; seasonal fashion (fall/spring); kokkaku (骨格, body-frame/style analysis); colour coordination; charisma bangs; makeup and cheek styling; lip products; Korean cosmetics (kankoku cosme); Shin-Okubo / Korean Town; Japanese retail destinations including PLAZA, Tokyu Hands, drugstores (including Welcia and Kyorindo), LOFT and Shinjuku Lumine; and shopping phrases including “Mou chotto yasui no arimasuka” and “Chigau saizu no orimasuka?” Preserve the source's mix of Japanese beauty, fashion, Korean cosmetics and practical shopping language. Verify product claims, current retailer details, image permissions and translations before publication. The browser extraction does not verify all embedded images or their original provenance.
