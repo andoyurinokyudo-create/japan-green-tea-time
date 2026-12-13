@@ -1,7 +1,7 @@
 import type { ReactNode } from 'react';
 
 function inline(text: string): ReactNode[] {
-  const tokenPattern = /(\[[^\]]+\]\(https?:\/\/[^)]+\)|\*\*[^*]+\*\*|`[^`]+`)/g;
+  const tokenPattern = /(\[[^\]]+\]\(https?:\/\/[^)]+\)|https?:\/\/\S+|\*\*[^*]+\*\*|`[^`]+`)/g;
   return text.split(tokenPattern).filter(Boolean).map((part, index) => {
     const link = part.match(/^\[([^\]]+)\]\((https?:\/\/[^)]+)\)$/);
     if (link) return <a className="textlink" href={link[2]} target="_blank" rel="noreferrer" key={index}>{link[1]}</a>;
