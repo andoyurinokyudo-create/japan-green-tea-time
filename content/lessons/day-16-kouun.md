@@ -3,27 +3,31 @@
 **Kōun · 幸運 · 呼ぶ (yobu)**  
 **Category:** Culture
 
-> Editorial draft for the JGT member programme. The theme and vocabulary are a starting point for review; this is not yet a replacement for the user's original source-page material or a published lesson.
+> Expanded editorial working draft. It does not yet replace the original JGT source page or constitute an approved member-facing lesson.
 
 ## Discover
-Talking about luck, wishes, charms and seasonal traditions without overgeneralising.
+
+Explore how people talk about luck, wishes, auspicious symbols and charms. Learn to describe a custom respectfully and explain what it means to the people who practise it. A charm or tradition can carry personal, cultural or religious meaning; it should not be presented as a guarantee that an event will happen.
 
 ## Learning pathways
 
-### Beginner
-- Recognise the theme and use the core vocabulary in short, supported sentences.
-- Ask and answer one practical question using the model phrase.
-- **Speaking task:** Describe a charm or custom you have encountered and explain what it symbolises.
+### Beginner — Wishes and charms
+- Recognise common words for luck, wishes and protective charms.
+- Say a simple wish using ～ように.
+- **Speaking task:** Describe a charm or lucky object you have seen and say what it is for.
+- **Can-do goal:** Express a simple hope and ask what an object represents.
 
-### Intermediate
-- Explain preferences, plans or experiences with a reason and one follow-up detail.
-- Combine two or more ideas using the grammar focus below.
-- **Speaking task:** Give a short explanation about good fortune and respond to a follow-up question.
+### Intermediate — Explaining customs
+- Describe where a custom takes place and why someone might take part.
+- Use ～ために, ～ように and ～といいですね to explain purpose and hopes.
+- **Speaking task:** Explain a seasonal custom or visit to a shrine or temple.
+- **Can-do goal:** Give a short explanation with context and a reason.
 
-### Advanced
-- Discuss the theme with nuance, compare perspectives and qualify opinions.
-- Distinguish personal experience from general statements and support an explanation with an example.
-- **Speaking task:** Present a considered viewpoint about good fortune, then respond naturally to a different opinion.
+### Advanced — Belief, symbolism and perspective
+- Compare customs without assuming that everyone shares the same beliefs.
+- Distinguish symbolic meaning, personal belief and a documented explanation.
+- **Speaking task:** Discuss how symbols of good fortune appear in different cultures and respond to a contrasting view.
+- **Can-do goal:** Speak about belief and tradition with sensitivity and nuance.
 
 ## Vocabulary
 
@@ -33,52 +37,81 @@ Talking about luck, wishes, charms and seasonal traditions without overgeneralis
 | お守り | おまもり / omamori | protective charm |
 | 願い | ねがい / negai | wish |
 | 神社 | じんじゃ / jinja | Shinto shrine |
-| 縁起 | えんぎ / engi | auspiciousness / omen |
-| 招く | まねく / maneku | to invite / bring about |
+| 縁起 | えんぎ / engi | auspiciousness; omen |
+| 招く | まねく / maneku | to invite; bring about |
+| おみくじ | omikuji | fortune slip |
+| 初詣 | はつもうで / hatsumōde | first shrine or temple visit of the year |
+| 福 | ふく / fuku | good fortune; blessing |
+| 願う | ねがう / negau | to wish; hope |
+| お祝い | おいわい / oiwai | celebration; congratulations |
+| 象徴 | しょうちょう / shōchō | symbol |
 
-## Useful expression
+## Useful expressions
 
-良い一年になりますように。— Yoi ichinen ni narimasu yō ni. — May it be a good year.
+- 良い一年になりますように。— Yoi ichinen ni narimasu yō ni. — May it be a good year.
+- これは何を願うお守りですか。— Kore wa nani o negau omamori desu ka. — What is this charm for?
+- 合格を願っています。— Gōkaku o negatte imasu. — I’m hoping for success in the exam.
+- うまくいくといいですね。— Umaku iku to ii desu ne. — I hope it goes well.
+- この模様は幸運の象徴です。— Kono moyō wa kōun no shōchō desu. — This pattern is a symbol of good fortune.
 
 ## Grammar and communication focus
 
-Use ～ように to express a wish; compare ～といいですね for a hopeful comment.
+**1. ～ように:** Express a wish or hope.  
+例：家族が健康でありますように。— May my family be healthy.
+
+**2. ～といいですね:** Respond to someone's hope with “I hope so” or “That would be good”.  
+例：試験に合格するといいですね。— I hope you pass the exam.
+
+**3. ～ために:** Explain a purpose.  
+例：合格するために、毎日勉強しています。— I study every day in order to pass.
+
+**4. ～とされています:** Present an attributed or commonly held explanation.  
+例：この動物は幸運を招くとされています。— This animal is considered to bring good fortune.
 
 ## Listen and experience
 
-Use the matching JGT podcast episode and any original audio or video supplied for this day. **Do not display a player or claim that a recording exists until the individual episode URL and media rights have been checked.** Learners can listen for the key vocabulary, note one natural expression and repeat the model phrase.
+Use the matching JGT podcast episode and any original audio or video supplied for this day. Do not display a player or claim that a recording exists until the individual episode URL and media rights have been checked. Listen for words about wishes, luck and symbolism. Note whether a speaker describes a personal belief, a custom or a general explanation.
 
 ## Practise
 
-Describe a charm or custom you have encountered and explain what it symbolises.
+**Scenario A — Ask about a charm:**  
+このお守りは何のためのものですか。— What is this charm for?
 
-- **Beginner:** complete the model sentence and say it aloud.
-- **Intermediate:** add a reason, example or follow-up question.
-- **Advanced:** compare alternatives and explain a cultural or practical nuance.
+**Scenario B — Make a wish:**  
+みんなが健康で幸せに過ごせますように。— May everyone live in good health and happiness.
+
+**Scenario C — Explain a symbol:**  
+日本では、＿＿＿が幸運の象徴として知られています。— In Japan, ____ is known as a symbol of good fortune.
+
+- **Beginner:** Match three objects or symbols to short descriptions and say one wish aloud.
+- **Intermediate:** Explain one custom using its setting, purpose and a personal reaction.
+- **Advanced:** Compare two symbols from different cultures, identifying similarities without claiming they mean exactly the same thing.
 
 ## Mini quiz
 
-What does お守り mean? A. Souvenir food B. Protective charm C. Train pass
+**1.** What does お守り mean? A. Souvenir food B. Protective charm C. Train pass  
+**2.** Which expression introduces a wish? A. ～ように B. ～ながら C. ～たことがある  
+**3.** What is 初詣? A. First shrine or temple visit of the year B. A summer festival C. A graduation ceremony
 
-**Answer and explanation:** B — protective charm.
+**Answers:** 1—B, protective charm. 2—A, ～ように can express a wish. 3—A, hatsumōde is the first shrine or temple visit of the new year.
 
 ## Cultural note
 
-Omamori and auspicious customs vary by shrine, temple and region. Explain them as traditions rather than guarantees of outcomes.
+Omamori, omikuji and auspicious customs vary by shrine, temple, region and individual practice. Omamori are commonly associated with particular wishes or forms of protection, while omikuji are fortune slips. Explain these as cultural and religious practices rather than guarantees of outcomes. Follow the guidance of the place where an item is obtained.
 
 ## Six-step lesson journey
 
-1. Discover the theme and original JGT material.
-2. Learn the level-appropriate vocabulary and grammar.
+1. Discover the theme and review the original JGT material.
+2. Learn vocabulary for luck, wishes and symbols.
 3. Listen to the verified matching episode or supplied audio.
-4. Experience the real-life or cultural context.
-5. Practise through speaking, writing and scenario work.
+4. Explore one custom with its actual context.
+5. Practise expressing wishes and explaining symbolism.
 6. Complete the quiz and save progress.
 
 ## Content transfer checklist
 
-- [ ] Review and preserve the user's original page text, images and links.
-- [ ] Confirm the matching podcast episode and any individual media URLs.
+- [ ] Preserve the user's original page text, images, examples and links.
+- [ ] Verify any named shrine, temple, custom or historical claim.
+- [ ] Confirm the matching podcast episode and individual media URLs.
 - [ ] Add Yurino's original audio and verified native-speaker audio where supplied.
-- [ ] Expand the quiz with listening, matching and scenario questions.
 - [ ] User review before member-facing publication.
