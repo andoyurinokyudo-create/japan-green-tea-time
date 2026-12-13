@@ -3,76 +3,112 @@
 **Owarai · お笑い · 笑う (warau)**  
 **Category:** Entertainment
 
-> Editorial draft for the JGT member programme. The theme and vocabulary are a starting point for review; this is not yet a replacement for the user's original source-page material or a published lesson.
+> Editorial draft for the JGT member programme. This expanded lesson is a working draft, not a verified transfer of the original Google Sites material or an approved member-facing replacement.
 
 ## Discover
-Understanding comedy formats, timing, reactions and humour vocabulary.
+
+Japanese comedy includes a range of performance styles, from fast-paced manzai to the solo storytelling tradition of rakugo. Humour can depend on timing, repetition, wordplay, shared references and the relationship between performers and audience. This lesson gives learners language for describing what makes something funny while exploring why jokes do not always translate directly.
 
 ## Learning pathways
 
-### Beginner
-- Recognise the theme and use the core vocabulary in short, supported sentences.
-- Ask and answer one practical question using the model phrase.
-- **Speaking task:** Describe a comedy format you enjoy and explain why timing or wordplay matters.
+### Beginner — Talking about what makes you laugh
+- Name simple comedy-related ideas and describe whether something is funny.
+- Use 好きです／面白いです and give one short reason.
+- **Speaking task:** Describe a comedy show, character or funny moment you enjoy.
+- **Can-do goal:** Say what you find funny and ask another person about their preferences.
 
-### Intermediate
-- Explain preferences, plans or experiences with a reason and one follow-up detail.
-- Combine two or more ideas using the grammar focus below.
-- **Speaking task:** Give a short explanation about japanese comedy and respond to a follow-up question.
+### Intermediate — Explaining humour
+- Describe the structure of a joke or performance in a few connected sentences.
+- Use ～と思います, ～ので and ～けれど to explain an opinion and contrast styles.
+- **Speaking task:** Compare two comedy formats and explain which one you prefer.
+- **Can-do goal:** Summarise a short comic exchange without needing to translate every word.
 
-### Advanced
-- Discuss the theme with nuance, compare perspectives and qualify opinions.
-- Distinguish personal experience from general statements and support an explanation with an example.
-- **Speaking task:** Present a considered viewpoint about japanese comedy, then respond naturally to a different opinion.
+### Advanced — Language, culture and interpretation
+- Discuss timing, irony, dialect, social expectations and cultural references.
+- Explain why a joke may work for one audience but not another.
+- **Speaking task:** Present a short analysis of a comedy performance, including what may be difficult to translate.
+- **Can-do goal:** Evaluate humour with nuance and avoid assuming that one style represents all Japanese comedy.
 
 ## Vocabulary
 
 | Japanese | Reading | English |
 |---|---|---|
-| お笑い | owarai | comedy |
+| お笑い | おわらい / owarai | comedy |
 | 漫才 | まんざい / manzai | Japanese comedy duo act |
 | 落語 | らくご / rakugo | traditional comic storytelling |
 | 冗談 | じょうだん / jōdan | joke |
 | 笑う | わらう / warau | to laugh |
-| 間 | ま / ma | timing / pause |
+| 面白い | おもしろい / omoshiroi | funny; interesting |
+| 芸人 | げいにん / geinin | comedian; performer |
+| 観客 | かんきゃく / kankyaku | audience |
+| 間 | ま / ma | timing; pause |
+| 言葉遊び | ことばあそび / kotoba-asobi | wordplay |
 
-## Useful expression
+## Useful expressions
 
-その冗談は面白いですね。— Sono jōdan wa omoshiroi desu ne. — That joke is funny.
+- その冗談は面白いですね。— Sono jōdan wa omoshiroi desu ne. — That joke is funny.
+- どんなお笑いが好きですか。— Donna owarai ga suki desu ka. — What kind of comedy do you like?
+- オチが分かりました。— Ochi ga wakarimashita. — I understood the punchline.
+- もう一度説明してもらえますか。— Mō ichido setsumei shite moraemasu ka. — Could you explain it one more time?
 
 ## Grammar and communication focus
 
-Use ～そうです for impressions (面白そう); use ～のに to express contrast at higher levels.
+**1. ～そうです (appearance):** Describe how something seems.  
+例：このコントは面白そうです。— This sketch looks funny.
+
+**2. ～と思います:** Give an opinion.  
+例：漫才は会話のテンポが大切だと思います。— I think conversational rhythm is important in manzai.
+
+**3. ～のに:** Express an unexpected contrast.  
+例：短い冗談なのに、とても印象に残りました。— Although it was a short joke, it really stayed with me.
+
+**4. 何が面白いか:** Explain the source of humour.  
+例：言葉の使い方が面白いです。— The way the words are used is funny.
 
 ## Listen and experience
 
-Use the matching JGT podcast episode and any original audio or video supplied for this day. **Do not display a player or claim that a recording exists until the individual episode URL and media rights have been checked.** Learners can listen for the key vocabulary, note one natural expression and repeat the model phrase.
+Use the matching JGT podcast episode and any original audio or video supplied for this day. Do not display a player or claim that a recording exists until the individual episode URL and media rights have been checked. Listen for pauses, repeated phrases, changes in voice and audience reactions. Try to identify the moment when the punchline becomes clear, even if you do not understand every word.
 
 ## Practise
 
-Describe a comedy format you enjoy and explain why timing or wordplay matters.
+**Activity A — Your comedy profile:**  
+私は＿＿＿が好きです。＿＿＿ところが面白いです。  
+I like ____. The ____ part is funny.
 
-- **Beginner:** complete the model sentence and say it aloud.
-- **Intermediate:** add a reason, example or follow-up question.
-- **Advanced:** compare alternatives and explain a cultural or practical nuance.
+**Activity B — Compare formats:**  
+漫才と落語は、どちらも笑いを生みますが、表現の方法が違います。  
+Both manzai and rakugo create humour, but their methods of expression are different.
+
+**Activity C — Explain a joke:** Describe the setup, the pause and the punchline in your own words. If a cultural reference is unfamiliar, explain what information the audience may need.
+
+- **Beginner:** Complete the sentence frame and ask a partner what they like.
+- **Intermediate:** Compare two formats using けれど, ので or と思います.
+- **Advanced:** Explain how wordplay, dialect or timing affects translation and audience understanding.
 
 ## Mini quiz
 
-What is 落語? A. Comic storytelling B. A song contest C. A sports match
+**1.** What is 落語?  
+A. Traditional comic storytelling　B. A song contest　C. A sports match
 
-**Answer and explanation:** A — traditional comic storytelling.
+**2.** What does 間 (ma) mean in a performance context?  
+A. Ticket　B. Timing or pause　C. Costume
+
+**3.** Which expression introduces an opinion?  
+A. ～と思います　B. ～てください　C. ～ませんでした
+
+**Answers and explanations:** 1—A, rakugo is a solo storytelling tradition that often uses multiple characters and a comic conclusion. 2—B, ma is the meaningful pause or timing. 3—A, ～と思います means “I think…”.
 
 ## Cultural note
 
-Manzai and rakugo use different performance traditions. Wordplay, dialect and cultural references can make jokes difficult to translate directly.
+Manzai commonly features a duo with contrasting roles and rapid exchanges; rakugo is a solo storytelling performance in which one performer shifts between characters, often using voice and small gestures. These are distinct traditions, not the only forms of Japanese comedy. Wordplay, dialect and references to current events can be especially challenging to translate.
 
 ## Six-step lesson journey
 
-1. Discover the theme and original JGT material.
-2. Learn the level-appropriate vocabulary and grammar.
+1. Discover the theme and review the original JGT material.
+2. Learn the level-appropriate vocabulary and expressions.
 3. Listen to the verified matching episode or supplied audio.
-4. Experience the real-life or cultural context.
-5. Practise through speaking, writing and scenario work.
+4. Notice timing, repetition and the audience's role.
+5. Practise describing, comparing and interpreting humour.
 6. Complete the quiz and save progress.
 
 ## Content transfer checklist
