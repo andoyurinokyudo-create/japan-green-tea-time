@@ -3,27 +3,31 @@
 **Shinkansen / Densha · 新幹線・電車 · 乗る (noru)**  
 **Category:** Tourism
 
-> Editorial draft for the JGT member programme. The theme and vocabulary are a starting point for review; this is not yet a replacement for the user's original source-page material or a published lesson.
+> Editorial draft for the JGT member programme. This expanded lesson is a working draft, not a verified transfer of the original Google Sites material or an approved member-facing replacement.
 
 ## Discover
-Buying tickets, reading station signs, transfers and train etiquette.
+
+Japan's rail network connects city centres, regional communities and major travel destinations. Learn the language for buying or checking tickets, finding platforms, making transfers and asking for help. The focus is practical communication: understanding signs and announcements, confirming a route and travelling considerately.
 
 ## Learning pathways
 
-### Beginner
-- Recognise the theme and use the core vocabulary in short, supported sentences.
-- Ask and answer one practical question using the model phrase.
-- **Speaking task:** Ask for a ticket, confirm the platform and explain a transfer.
+### Beginner — Finding your train
+- Recognise common station words and identify a ticket gate, platform and train.
+- Ask where a train goes and confirm a destination.
+- **Speaking task:** Ask for a ticket, check the platform and say where you want to go.
+- **Can-do goal:** Use a short, clear question at a station.
 
-### Intermediate
-- Explain preferences, plans or experiences with a reason and one follow-up detail.
-- Combine two or more ideas using the grammar focus below.
-- **Speaking task:** Give a short explanation about bullet trains & trains and respond to a follow-up question.
+### Intermediate — Planning a journey
+- Explain a route with departure, destination, transfer and arrival information.
+- Use ～から～まで, ～で乗り換えます and ～に乗ります.
+- **Speaking task:** Explain a journey with one transfer and ask whether a train stops at your destination.
+- **Can-do goal:** Clarify a route and understand basic travel instructions.
 
-### Advanced
-- Discuss the theme with nuance, compare perspectives and qualify opinions.
-- Distinguish personal experience from general statements and support an explanation with an example.
-- **Speaking task:** Present a considered viewpoint about bullet trains & trains, then respond naturally to a different opinion.
+### Advanced — Handling changes and travel choices
+- Compare route options, explain a delay or missed connection and request assistance.
+- Use conditional and explanatory forms to describe what happened and what you need.
+- **Speaking task:** Explain a disrupted journey politely and ask staff about an alternative.
+- **Can-do goal:** Manage an unexpected travel problem with clear, respectful Japanese.
 
 ## Vocabulary
 
@@ -35,44 +39,80 @@ Buying tickets, reading station signs, transfers and train etiquette.
 | 改札 | かいさつ / kaisatsu | ticket gate |
 | 乗り換え | のりかえ / norikae | transfer |
 | 指定席 | していせき / shiteiseki | reserved seat |
+| 自由席 | じゆうせき / jiyūseki | non-reserved seat |
+| ホーム | hōmu | platform |
+| 時刻表 | じこくひょう / jikokuhyō | timetable |
+| 片道 | かたみち / katamichi | one-way |
+| 往復 | おうふく / ōfuku | round trip |
+| 遅延 | ちえん / chien | delay |
 
-## Useful expression
+## Useful expressions
 
-東京までの切符を一枚お願いします。— Tōkyō made no kippu o ichimai onegaishimasu. — One ticket to Tokyo, please.
+- 東京までの切符を一枚お願いします。— Tōkyō made no kippu o ichimai onegaishimasu. — One ticket to Tokyo, please.
+- 何番線ですか。— Nan-bansen desu ka. — Which platform/track is it?
+- どこで乗り換えますか。— Doko de norikaemasu ka. — Where do I transfer?
+- この電車は新宿に止まりますか。— Kono densha wa Shinjuku ni tomarimasu ka. — Does this train stop at Shinjuku?
+- 電車が遅れています。— Densha ga okurete imasu. — The train is delayed.
 
 ## Grammar and communication focus
 
-Use まで for destination limits; counters such as 一枚 (ichimai) count flat items like tickets.
+**1. ～から～まで:** State the start and end points.  
+例：東京から京都まで行きます。— I will go from Tokyo to Kyoto.
+
+**2. ～に乗る／～を降りる:** Use に with 乗る and を with 降りる.  
+例：新幹線に乗ります。京都で降ります。— I will take the Shinkansen and get off at Kyoto.
+
+**3. ～で乗り換える:** Say where you transfer.  
+例：名古屋で乗り換えます。— I will transfer at Nagoya.
+
+**4. Counters:** 一枚 (ichimai) counts flat items such as tickets. A seat may be counted with 席 (seki), depending on the expression.
 
 ## Listen and experience
 
-Use the matching JGT podcast episode and any original audio or video supplied for this day. **Do not display a player or claim that a recording exists until the individual episode URL and media rights have been checked.** Learners can listen for the key vocabulary, note one natural expression and repeat the model phrase.
+Use the matching JGT podcast episode and any original audio or video supplied for this day. Do not display a player or claim that a recording exists until the individual episode URL and media rights have been checked. Listen for station names, platform numbers, destinations and delay announcements. Practise recognising the key information rather than translating every word.
 
 ## Practise
 
-Ask for a ticket, confirm the platform and explain a transfer.
+**Scenario A — Buying a ticket:**  
+京都までの切符を一枚お願いします。— One ticket to Kyoto, please.
 
-- **Beginner:** complete the model sentence and say it aloud.
-- **Intermediate:** add a reason, example or follow-up question.
-- **Advanced:** compare alternatives and explain a cultural or practical nuance.
+**Scenario B — Checking a platform:**  
+すみません、東京行きは何番線ですか。— Excuse me, which platform is for the train to Tokyo?
+
+**Scenario C — Asking about a stop:**  
+この電車は品川に止まりますか。— Does this train stop at Shinagawa?
+
+**Scenario D — Explaining a route:**  
+大阪で乗り換えて、京都で降ります。— I will transfer at Osaka and get off at Kyoto.
+
+- **Beginner:** Match signs and vocabulary, then practise one station question.
+- **Intermediate:** Give a route with a departure point, destination and transfer.
+- **Advanced:** Role-play a delay or missed connection; explain the problem and ask for the next available option.
 
 ## Mini quiz
 
-What does 改札 mean? A. Ticket gate B. Platform C. Timetable
+**1.** What does 改札 mean?  
+A. Ticket gate　B. Platform　C. Timetable
 
-**Answer and explanation:** A — ticket gate.
+**2.** Which particle is used in 新幹線に乗ります?  
+A. を　B. に　C. で
+
+**3.** What does 乗り換え mean?  
+A. Reservation　B. Transfer　C. Departure time
+
+**Answers and explanations:** 1—A, 改札 is the ticket gate area. 2—B, the common pattern is ～に乗る. 3—B, 乗り換え is changing trains or transferring.
 
 ## Cultural note
 
-Train etiquette and ticketing options vary by operator and route. Check platform, service type and reservation details before boarding.
+Ticket types, reservation rules, IC-card coverage and service patterns vary by operator and route. A Shinkansen ticket may involve separate fare and limited-express components, depending on how it is purchased. Always check current operator information, the service name, destination, platform and reservation details before travel. On board, keep phone conversations quiet and be mindful of luggage and priority seating.
 
 ## Six-step lesson journey
 
-1. Discover the theme and original JGT material.
-2. Learn the level-appropriate vocabulary and grammar.
+1. Discover the theme and review the original JGT material.
+2. Learn station vocabulary, route expressions and particles.
 3. Listen to the verified matching episode or supplied audio.
-4. Experience the real-life or cultural context.
-5. Practise through speaking, writing and scenario work.
+4. Experience a station journey through signs, maps or a role-play.
+5. Practise asking for information and explaining a route.
 6. Complete the quiz and save progress.
 
 ## Content transfer checklist
