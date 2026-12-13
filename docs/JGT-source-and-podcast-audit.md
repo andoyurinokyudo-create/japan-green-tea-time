@@ -23,6 +23,28 @@
 
 The Day 3 draft currently preserves known topic pointers from prior project work: shio pan, cream pan, melon pan, kare pan, taiyaki, Japanese breakfast and obento, and bakery visits associated with Asakusa and Ebina. These are not yet checked against the complete source page, and specific business details must not be invented.
 
+## Recovered original Google Sites URL inventory
+
+The following exact URLs were recovered from the user's earlier messages and are recorded here so they are not requested again. Attempts to open these Google Sites pages through the available browser reader returned an inaccessible response; this is a retrieval limitation, not evidence that the pages are deleted.
+
+| Programme day | Theme | Exact user-provided Google Sites URL | Retrieval status |
+|---|---|---|---|
+| 2 | Drinks / Nomimono | https://sites.google.com/view/nommmmiiii/drinks | URL recovered; page content inaccessible to reader |
+| 3 | Breakfast & Bakeries | https://sites.google.com/view/ppppppppaasn/bakery | URL recovered; page content inaccessible to reader |
+| 12 | Trains / Densha | https://sites.google.com/view/kolplp/trains | URL recovered; page content inaccessible to reader |
+| 13 | Kaisha / Office | https://sites.google.com/view/jikmujp/office | URL recovered; page content inaccessible to reader |
+| 14 | Rekishi / History | https://sites.google.com/view/remishiop/history | URL recovered; page content inaccessible to reader |
+| 15 | Onsen | https://sites.google.com/view/kom-yuky/onsen | URL recovered; page content inaccessible to reader |
+| 16 | Kouun / Fortune | https://sites.google.com/view/yujhmmmo/fortune | URL recovered; page content inaccessible to reader |
+| 25 | Games / Gēmu / Traditional Poetry | https://sites.google.com/view/chihiuy?usp=sharing | URL recovered; page content inaccessible to reader |
+| 26 | Ghibli | https://sites.google.com/view/huimbgh?usp=sharing | URL recovered; page content inaccessible to reader |
+
+Other previously supplied general/source URLs:
+- Main JGT food page: https://sites.google.com/view/rfgtcc/food
+- Main JGT site: https://sites.google.com/view/rfgtcc?usp=sharing
+
+**Still not recovered from the accessible prior-conversation context:** exact Google Sites URLs for Days 1, 4–11, 17–24, and 27–28. The current repository contains lesson drafts for those days, but their filenames or topic titles must not be used to guess Google Sites URLs.
+
 ## Podcast episode cross-check
 
 The following direct episode pages were visible in the public Amazon Music listing for **Japan Green tea Time**. The links are useful corroboration of episode existence and titles; they are not proof that an episode fully matches the corresponding lesson draft.
