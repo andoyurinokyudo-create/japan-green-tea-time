@@ -210,3 +210,25 @@ Japanese drinks include a wide range of teas, such as sencha-style green tea, h�
 - Podcast episode: [Day 2 — Drinks / Nomimono](https://music.amazon.co.jp/podcasts/61e3f442-f6ac-49d3-b613-3e9b29bf3823/episodes/d07732bf-d562-4b3f-975a-da58d749793a/japan-green-tea-time-day2--drinks-nomimono)
 - Official JGT podcast feed: [Japan Green Tea Time on Spreaker](https://www.spreaker.com/podcast/japan-green-tea-time--7078992)
 
+## Source-verified original Drinks and Sake material
+
+The visible original Drinks and Sake pages were retrieved and inspected. Preserve the two distinct lesson strands:
+
+### Drinks / Nomimono (飲み物)
+- Action word: 飲む (nomu).
+- Featured song: “Whisky ga, Osuki desho” (ウイスキーが、お好きでしょ) by The Gospellers (ゴスペラーズ).
+- Commercial spotlight: Pocari Sweat (ポカリスエット), “Kimi no Yume wa Boku no Yume” (キミの夢は僕の夢).
+- Preserve the source's cultural contrast: energetic youth imagery in Pocari Sweat commercials versus relaxing evening/bar imagery associated with Suntory Whisky and jazz.
+- The original page includes drinks vocabulary and a vintage Japanese beer-poster image; verify image provenance and attribution before reusing the image.
+
+Original Drinks page: https://sites.google.com/view/food-order-retaurant-japanese/drinks
+
+### Sake / Nihonshu (日本酒) — supplementary Day 2 lesson
+- Keep Sake as a distinct extension of the broad Drinks theme, not as a replacement for it.
+- Preserve the original coverage: essential sake vocabulary; ordering at an izakaya; the distinction between the English word “sake” and 日本酒 (nihonshu); FAQs; weddings and regional nihonshu; depachika; and Niigata sake-tasting vending machines.
+- Include 乾杯 (kanpai) as the toast expression. The source gives the literal gloss “dry the cup”; explain its toast usage accurately rather than implying that this is the ordinary modern translation.
+- The source credits the song “Whisky ga Osukudesho” to “Gospellars”, while the Drinks page spells the group name “The Gospellers”. Flag this spelling discrepancy for owner confirmation rather than silently altering the source.
+- Verify the original ochoko cup image and its permission/attribution before reuse.
+
+Original Sake page: https://sites.google.com/view/how-to-order-sake-in-japanese?usp=sharing
+
