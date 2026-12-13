@@ -115,3 +115,10 @@ Playfulness can appear in packaging, public spaces, mascots, games, advertising 
 - [ ] Confirm the matching podcast episode and individual media URLs.
 - [ ] Add Yurino's original audio and verified native-speaker audio where supplied.
 - [ ] User review before member-facing publication.
+
+## JGT audio & video references
+
+- Main Day 24 Asobigokoro video: https://youtu.be/l446hUqQ7GY?si=r_WymHry1yPjv_l_
+- Additional Asobigokoro video: https://youtu.be/YZ6wH-MqZvM?si=y1bLpnXo0_gyucmI
+- Official JGT podcast feed (no individual Day 24 episode URL verified in the audit): [Japan Green Tea Time on Spreaker](https://www.spreaker.com/podcast/japan-green-tea-time--7078992)
+
