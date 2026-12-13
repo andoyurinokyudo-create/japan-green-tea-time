@@ -142,7 +142,7 @@ C. 京都と大阪がありません。
 - 関西という一つの地域の中にも、都市ごとに異なる文化や生活習慣があります。  
   — Kansai to iu hitotsu no chiiki no naka ni mo, toshi-goto ni 異なる bunka ya seikatsu shūkan ga arimasu.  
   — Even within the single region called Kansai, culture and daily customs differ from city to city.
-- 方言は地域の identity を表す一つの要素ですが、話し方には個人差もあります。  
+- 方言は地域の個性を表す一つの要素ですが、話し方には個人差もあります。  
   — Hōgen wa chiiki no identity o arawasu hitotsu no yōso desu ga, hanashikata ni wa kojin-sa mo arimasu.  
   — Dialect is one element of regional identity, but individual speaking styles also vary.
 - 観光地を訪れる際は、名所だけでなく、地域の日常生活にも目を向けたいです。  
