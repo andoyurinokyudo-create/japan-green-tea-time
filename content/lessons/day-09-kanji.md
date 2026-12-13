@@ -205,3 +205,10 @@ Japanese writing uses kanji together with hiragana and katakana. Kanji often con
 - [ ] Add Yurino's original audio and verified native-speaker audio where supplied.
 - [ ] Check the accuracy and level of all kanji examples with a reliable reference.
 - [ ] Obtain user review before member-facing publication.
+
+## JGT audio & video references
+
+- Day 9 Kanji video: https://youtu.be/D_xkQAxyf-o?si=uC7ZnwX47ub1fOL6
+- Podcast: [Day 9 — Kanji](https://music.amazon.co.jp/podcasts/61e3f442-f6ac-49d3-b613-3e9b29bf3823/episodes/9dd81f85-5e50-4519-a2e9-24b818a7657b/japan-green-tea-time-day-9-kanji)
+- Official JGT podcast feed: [Japan Green Tea Time on Spreaker](https://www.spreaker.com/podcast/japan-green-tea-time--7078992)
+
