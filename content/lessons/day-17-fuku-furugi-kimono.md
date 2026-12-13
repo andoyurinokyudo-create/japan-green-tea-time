@@ -115,3 +115,9 @@ Kimono and wafuku include many forms, materials, patterns and levels of formalit
 - [ ] Confirm the matching podcast episode and individual media URLs.
 - [ ] Add Yurino's original audio and verified native-speaker audio where supplied.
 - [ ] User review before member-facing publication.
+
+## JGT audio & video references
+
+- Day 17 Fashion / Kimono video: https://youtu.be/ny8EM9Sm-bo?si=bvyXsyxaPMoiSBqj
+- Official JGT podcast feed (no individual Day 17 episode URL verified in the audit): [Japan Green Tea Time on Spreaker](https://www.spreaker.com/podcast/japan-green-tea-time--7078992)
+
