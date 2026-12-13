@@ -89,14 +89,6 @@ Then practise ordering: point to an item and say **これをください。**
 
 **3. A — が.** The natural sentence is **ご飯が好きです** (“I like rice / meals”). 好き is a na-adjective-like expression that commonly marks the liked item with が. を marks a direct object with verbs such as 食べます; に has other roles and does not fit this pattern.
 
-### Advanced natural expression — making a request sound considerate
-
-**おすすめがあれば、教えていただけますか。**  
-*Osusume ga areba, oshiete itadakemasu ka?*  
-“If you have a recommendation, could you let me know?”
-
-**～があれば** means “if there is / if you have…”, and **～ていただけますか** is a polite request. In a busy restaurant, a shorter **おすすめは何ですか** is also natural.
-
 ### Cultural note
 
 In Japanese, ご飯 (gohan) can mean cooked rice, but it can also mean a meal. The meaning depends on context.
@@ -216,6 +208,14 @@ By the end of this lesson, learners can:
 - 旬の食材を使っているそうです。 — Shun no shokuzai o tsukatte iru sō desu. — I hear they're using seasonal ingredients.
 - もう少し控えめな味付けにできますか。 — Mō sukoshi hikaeme na ajitsuke ni dekimasu ka? — Could you make the seasoning a little lighter?
 - 地域によって味付けが違うのが面白いです。 — Chiiki ni yotte ajitsuke ga chigau no ga omoshiroi desu. — It's interesting how the seasoning differs by region.
+
+### Advanced natural expression — making a request sound considerate
+
+**おすすめがあれば、教えていただけますか。**  
+*Osusume ga areba, oshiete itadakemasu ka?*  
+“If you have a recommendation, could you let me know?”
+
+**～があれば** means “if there is / if you have…”, and **～ていただけますか** is a polite request. In a busy restaurant, a shorter **おすすめは何ですか** is also natural.
 
 ### Grammar and discourse focus
 
