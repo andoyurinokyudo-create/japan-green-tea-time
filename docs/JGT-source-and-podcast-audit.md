@@ -470,3 +470,11 @@ User-provided Day 24 source:
 https://sites.google.com/view/dwawwe?usp=sharing
 
 Record this as the original Day 24 Asobigokoro / Playfulness & Creative Ideas source, matching the existing Day 24 lesson theme. The exact URL was opened with the browser reader on 14 December 2026 but returned an internal/access error. Its visible text, embedded media and images have not been verified. Do not treat the access error as evidence that the page has been deleted.
+
+
+### Day 25 source URL reconfirmation (14 December 2026)
+
+User reconfirmed the Day 25 Games & Traditional Poetry source:
+https://sites.google.com/view/chihiuy?usp=sharing
+
+This exact URL was already recorded as the original Day 25 Games / Traditional Poetry source. Keep the existing entry; do not create a duplicate. Preserve Hyakunin Isshu (百人一首) within Day 25 and cross-link the Books & Novels feature rather than creating a separate day. The page's original text, embedded media and images remain unverified unless separately retrieved.
