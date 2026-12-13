@@ -3,27 +3,31 @@
 **Onsen · 温泉 · 入る (hairu)**  
 **Category:** Health & Fitness
 
-> Editorial draft for the JGT member programme. The theme and vocabulary are a starting point for review; this is not yet a replacement for the user's original source-page material or a published lesson.
+> Expanded editorial working draft. It does not yet replace the original JGT source page or constitute an approved member-facing lesson.
 
 ## Discover
-Understanding onsen vocabulary, facilities, bathing steps and respectful travel.
+
+Onsen culture brings together bathing, relaxation, travel and local hospitality. Learn the vocabulary for facilities, bathing areas and basic etiquette, then practise asking staff about a facility's own rules. Onsen facilities differ, so treat posted instructions and staff guidance as authoritative for each visit.
 
 ## Learning pathways
 
-### Beginner
-- Recognise the theme and use the core vocabulary in short, supported sentences.
-- Ask and answer one practical question using the model phrase.
-- **Speaking task:** Explain the usual bathing sequence and ask staff about a facility rule politely.
+### Beginner — First visit
+- Recognise the main facilities and bathing-related vocabulary.
+- Describe a simple sequence using ～前に and ～てから.
+- **Speaking task:** Ask where the changing room is and identify what you need before entering the bath.
+- **Can-do goal:** Understand basic signs and ask one simple question.
 
-### Intermediate
-- Explain preferences, plans or experiences with a reason and one follow-up detail.
-- Combine two or more ideas using the grammar focus below.
-- **Speaking task:** Give a short explanation about hot springs and respond to a follow-up question.
+### Intermediate — Explaining the experience
+- Describe the bathing sequence and explain preferences or concerns.
+- Use ～たほうがいい, ～てもいい and ～てはいけない to discuss advice, permission and prohibitions.
+- **Speaking task:** Explain the usual bathing steps to a visitor and ask about a facility policy.
+- **Can-do goal:** Communicate politely about practical rules.
 
-### Advanced
-- Discuss the theme with nuance, compare perspectives and qualify opinions.
-- Distinguish personal experience from general statements and support an explanation with an example.
-- **Speaking task:** Present a considered viewpoint about hot springs, then respond naturally to a different opinion.
+### Advanced — Facilities, access and local differences
+- Compare different types of bathing facilities and explain how policies vary.
+- Discuss accessibility, privacy, tattoo policies and other visitor considerations without generalising.
+- **Speaking task:** Help a visitor compare two facilities using verified policy information.
+- **Can-do goal:** Give careful, context-specific advice and direct people to official facility guidance.
 
 ## Vocabulary
 
@@ -35,50 +39,79 @@ Understanding onsen vocabulary, facilities, bathing steps and respectful travel.
 | 露天風呂 | ろてんぶろ / rotenburo | outdoor bath |
 | 湯船 | ゆぶね / yubune | bathtub |
 | 入浴 | にゅうよく / nyūyoku | bathing |
+| 洗い場 | あらいば / araiba | washing area |
+| 温度 | おんど / ondo | temperature |
+| 休憩 | きゅうけい / kyūkei | rest; break |
+| 貸切風呂 | かしきりぶろ / kashikiri-buro | private-use bath |
+| 施設 | しせつ / shisetsu | facility |
+| 注意事項 | ちゅういじこう / chūijikō | points to note; precautions |
 
-## Useful expression
+## Useful expressions
 
-入浴する前に体を洗います。— Nyūyoku suru mae ni karada o araimasu. — Wash your body before bathing.
+- 入浴する前に体を洗います。— Nyūyoku suru mae ni karada o araimasu. — Wash your body before bathing.
+- 脱衣所はどこですか。— Datsuijo wa doko desu ka. — Where is the changing room?
+- タオルを湯船に入れてもいいですか。— Taoru o yubune ni irete mo ii desu ka. — May I put my towel in the bath? (A useful question; many facilities ask bathers to keep towels out of the water.)
+- タトゥーについての決まりはありますか。— Tatū ni tsuite no kimari wa arimasu ka. — Do you have a policy about tattoos?
+- 貸切風呂を予約できますか。— Kashikiri-buro o yoyaku dekimasu ka. — Can I reserve a private bath?
 
 ## Grammar and communication focus
 
-Use ～前に for before; use ～てから for after completing a step.
+**1. ～前に:** Before doing something.  
+例：入る前に、体を洗います。— Before entering, wash your body.
+
+**2. ～てから:** After completing one action, do the next.  
+例：体を洗ってから、湯船に入ります。— After washing your body, enter the bath.
+
+**3. ～てもいいですか:** Ask permission.  
+例：ここで写真を撮ってもいいですか。— May I take a photo here? (In bathing areas, photography is generally prohibited; ask only in appropriate public areas and follow posted rules.)
+
+**4. ～てはいけません:** State a prohibition.  
+例：湯船にタオルを入れてはいけません。— Do not put a towel in the bath.
 
 ## Listen and experience
 
-Use the matching JGT podcast episode and any original audio or video supplied for this day. **Do not display a player or claim that a recording exists until the individual episode URL and media rights have been checked.** Learners can listen for the key vocabulary, note one natural expression and repeat the model phrase.
+Use the matching JGT podcast episode and any original audio or video supplied for this day. Do not display a player or claim that a recording exists until the individual episode URL and media rights have been checked. Listen for facility names, instructions and sequence words such as 前に and てから. Note any rules that are presented as specific to one establishment.
 
 ## Practise
 
-Explain the usual bathing sequence and ask staff about a facility rule politely.
+**Scenario A — Ask for a facility:**  
+すみません、露天風呂はどこですか。— Excuse me, where is the outdoor bath?
 
-- **Beginner:** complete the model sentence and say it aloud.
-- **Intermediate:** add a reason, example or follow-up question.
-- **Advanced:** compare alternatives and explain a cultural or practical nuance.
+**Scenario B — Explain the sequence:**  
+服を脱いで、体を洗ってから、湯船に入ります。— Take off your clothes, wash your body and then enter the bath.
+
+**Scenario C — Check a policy:**  
+利用する前に、注意事項を確認したいです。— I’d like to check the rules before using the facility.
+
+- **Beginner:** Put four illustrated bathing steps in order and describe them with simple verbs.
+- **Intermediate:** Explain three common etiquette points using ～てください and ～てはいけません.
+- **Advanced:** Compare two facilities using their actual published policies; identify what is common and what is facility-specific.
 
 ## Mini quiz
 
-What is 露天風呂? A. Outdoor bath B. Changing room C. Towel
+**1.** What is 露天風呂? A. Outdoor bath B. Changing room C. Towel  
+**2.** What does ～てから express? A. Before doing something B. After completing an action C. A hypothetical condition  
+**3.** What should a visitor do about tattoo policies? A. Assume every facility is the same B. Check the specific facility's rules C. Ignore posted information
 
-**Answer and explanation:** A — outdoor bath.
+**Answers:** 1—A, outdoor bath. 2—B, one action is completed before the next. 3—B, policies vary by facility and should be checked directly.
 
 ## Cultural note
 
-Facilities have their own rules, including policies on tattoos, swimwear and photography. Check the specific establishment’s guidance.
+Bathing customs and facility policies are not identical everywhere. Some places may have rules about tattoos, swimwear, children, photography, accessibility or private baths. Wash and rinse before entering a shared bath, keep towels out of the water where instructed, and follow signs and staff guidance. Avoid presenting one facility's policy as a universal rule.
 
 ## Six-step lesson journey
 
-1. Discover the theme and original JGT material.
-2. Learn the level-appropriate vocabulary and grammar.
+1. Discover the theme and review the original JGT material.
+2. Learn bathing vocabulary and sequence expressions.
 3. Listen to the verified matching episode or supplied audio.
-4. Experience the real-life or cultural context.
-5. Practise through speaking, writing and scenario work.
+4. Explore a facility's verified visitor guidance.
+5. Practise asking questions and explaining etiquette.
 6. Complete the quiz and save progress.
 
 ## Content transfer checklist
 
-- [ ] Review and preserve the user's original page text, images and links.
-- [ ] Confirm the matching podcast episode and any individual media URLs.
+- [ ] Preserve the user's original page text, images, examples and links.
+- [ ] Verify any named onsen, access details and facility policies before publication.
+- [ ] Confirm the matching podcast episode and individual media URLs.
 - [ ] Add Yurino's original audio and verified native-speaker audio where supplied.
-- [ ] Expand the quiz with listening, matching and scenario questions.
 - [ ] User review before member-facing publication.
