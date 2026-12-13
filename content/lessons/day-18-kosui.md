@@ -115,3 +115,9 @@ Fragrance preferences are personal and scent descriptions are subjective. Consid
 - [ ] Confirm the matching podcast episode and individual media URLs.
 - [ ] Add Yurino's original audio and verified native-speaker audio where supplied.
 - [ ] User review before member-facing publication.
+
+## JGT audio & video references
+
+- Day 18 Perfume video: https://youtu.be/9MjAJSoaoSo?si=VNXo3Iyd1rO4tgsh
+- Official JGT podcast feed (no individual Day 18 episode URL verified in the audit): [Japan Green Tea Time on Spreaker](https://www.spreaker.com/podcast/japan-green-tea-time--7078992)
+
