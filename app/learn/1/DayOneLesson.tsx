@@ -1,0 +1,99 @@
+'use client';
+
+import { useMemo, useState } from 'react';
+
+type Level = 'beginner' | 'intermediate' | 'advanced';
+
+const quizzes: Record<Level, {q:string; choices:string[]; answer:number; why:string}[]> = {
+  beginner: [
+    {q:'What does 食べ物 (tabemono) mean?',choices:['Drink','Food','Restaurant'],answer:1,why:'食べ物 means food. 食べる (taberu) is the verb “to eat”.'},
+    {q:'How do you politely say “This one, please”?',choices:['これをください。','おいしいです。','これは何ですか。'],answer:0,why:'これをください is a useful phrase when ordering or pointing to an item.'},
+    {q:'Complete: ご飯 ___ 好きです。',choices:['を','が','に'],answer:1,why:'好きです is commonly paired with が to mark the thing liked.'}
+  ],
+  intermediate: [
+    {q:'What does 材料 (zairyō) mean?',choices:['Ingredients','Dessert','Restaurant'],answer:0,why:'材料 refers to the ingredients or materials used to make something.'},
+    {q:'Which question asks what is inside a dish?',choices:['おすすめは何ですか。','これは何が入っていますか。','どんな料理が好きですか。'],answer:1,why:'何が入っていますか asks what ingredients are included.'},
+    {q:'Which means “I like cooking”?',choices:['料理を作るのが好きです。','料理を食べました。','料理は辛いです。'],answer:0,why:'A dictionary-form verb + のが好きです expresses an activity you enjoy.'}
+  ],
+  advanced: [
+    {q:'Which word means texture or mouthfeel?',choices:['産地','食感','旬'],answer:1,why:'食感 (shokkan) describes the texture or mouthfeel of food.'},
+    {q:'思ったよりあっさりしています means…',choices:['It is lighter than I expected.','It is more expensive than I expected.','It is hotter than I expected.'],answer:0,why:'思ったより means “than I expected”; あっさり describes a light flavour.'},
+    {q:'Which phrase means “depending on the region”?',choices:['地域のために','地域のように','地域によって'],answer:2,why:'～によって can express variation depending on place or circumstance.'}
+  ]
+};
+
+const menu = [
+  ['うなぎ','unagi','freshwater eel'],['蒲焼き','kabayaki','grilled eel or fish with a sweet soy-based glaze'],
+  ['かき氷','kakigōri','shaved ice'],['焼き','yaki','grilled / cooked over heat'],
+  ['揚げ','age','deep-fried'],['大盛り','ōmori','large serving'],['普通','futsū','regular / normal']
+];
+
+const scenarios = [
+  {title:'Ordering curry in Jimbocho',prompt:'You want to ask how spicy the curry is and order a regular portion.',lines:[['You','このカレーは辛いですか。','Is this curry spicy?'],['Staff','少し辛いです。','It is a little spicy.'],['You','普通の量でお願いします。','A regular portion, please.']]},
+  {title:'Customising Jiro-style ramen',prompt:'You are asked about your preferences. Explain that you want less oil.',lines:[['Staff','油はどうしますか。','What would you like for the oil?'],['You','油は少なめでお願いします。','Less oil, please.'],['You','野菜は普通でお願いします。','Regular vegetables, please.']]},
+  {title:'Ordering unagi',prompt:'You want to ask how the eel is prepared and then order politely.',lines:[['You','うなぎはどうやって調理しますか。','How is the eel prepared?'],['Staff','蒲焼きにします。','We prepare it kabayaki-style.'],['You','では、それをください。','In that case, I’ll have that.']]}
+];
+
+export default function DayOneLesson({level}:{level:Level}) {
+  const [answers,setAnswers]=useState<Record<number,number>>({});
+  const [scenario,setScenario]=useState(0);
+  const [showResults,setShowResults]=useState(false);
+  const questions=quizzes[level];
+  const score=useMemo(()=>questions.filter((q,i)=>answers[i]===q.answer).length,[answers,questions]);
+  const speak=(text:string)=> {
+    if (typeof window==='undefined' || !('speechSynthesis' in window)) return;
+    window.speechSynthesis.cancel();
+    const utterance=new SpeechSynthesisUtterance(text);
+    utterance.lang='ja-JP';
+    utterance.rate=0.88;
+    window.speechSynthesis.speak(utterance);
+  };
+  return <div className="dayone">
+    <section className="dayone-hero">
+      <div className="eyebrow">DAY 01 · FOOD & DRINK</div>
+      <p className="dayone-kanji">食べ物</p>
+      <h2>Tabemono</h2>
+      <p>One theme. One song. 28 days. A new way to experience Japanese.</p>
+      <div className="dayone-meta">Your pathway: {level.charAt(0).toUpperCase()+level.slice(1)}</div>
+    </section>
+
+    <section className="dayone-section">
+      <div className="eyebrow">01 · DISCOVER</div><h2>Food is a way into Japan.</h2>
+      <p>Explore the food stories and places from the original JGT Food page: curry in Jimbocho, unagi and kabayaki, kakigōri, fluffy mochi pancakes, onigirazu, kyaraben, Shizuoka seafood and Suruga Bay, Jiro-style ramen, yokocho, Yokohama and Kichijoji.</p>
+      <p>As you explore, notice how food connects language with place, season, preparation and everyday culture.</p>
+    </section>
+
+    <section className="dayone-section">
+      <div className="eyebrow">02 · LEARN</div><h2>Read the menu.</h2>
+      <p>Tap the speaker to hear each Japanese word. Speech uses your device’s available Japanese voice, if installed.</p>
+      <div className="dayone-vocab">{menu.map(([jp,romaji,meaning])=><article key={jp}><div><strong>{jp}</strong><span>{romaji}</span><p>{meaning}</p></div><button type="button" onClick={()=>speak(jp)} aria-label={'Hear '+jp}>▶ Listen</button></article>)}</div>
+      {level!=='beginner'&&<div className="dayone-note"><strong>Language focus</strong><p>{level==='intermediate'?'Use ～のが好きです to talk about activities: 料理を作るのが好きです。 (I like cooking). Ask about ingredients with これは何が入っていますか。':'Add nuance with ～より, ～そうです and ～によって. Example: 地域によって味付けが違います。 Food culture and seasoning differ by region.'}</p></div>}
+    </section>
+
+    <section className="dayone-section">
+      <div className="eyebrow">03 · LISTEN</div><h2>Hear it. Say it.</h2>
+      <p>Practise these expressions aloud. The audio button uses Japanese text-to-speech on your device; it is not a recording of Yurino or a native speaker.</p>
+      <div className="dayone-phrases">{[['いただきます','itadakimasu','Said before eating'],['ごちそうさまでした','gochisōsama deshita','Said after a meal'],['おすすめは何ですか。','osusume wa nan desu ka','What do you recommend?'],['お会計をお願いします。','okaikei o onegaishimasu','The bill, please']].map(([jp,romaji,meaning])=><div key={jp}><div><strong>{jp}</strong><small>{romaji} · {meaning}</small></div><button type="button" onClick={()=>speak(jp)}>▶</button></div>)}</div>
+      <div className="dayone-media"><h3>Your original Day 1 videos</h3><div className="dayone-video"><iframe src="https://www.youtube-nocookie.com/embed/viQPExRmxdk" title="Day 1 Tabemono featured video 1" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowFullScreen /></div><div className="dayone-video"><iframe src="https://www.youtube-nocookie.com/embed/DX_vfm7_M_o" title="Day 1 Tabemono featured video 2" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowFullScreen /></div></div>
+    </section>
+
+    <section className="dayone-section">
+      <div className="eyebrow">04 · EXPERIENCE</div><h2>Choose your restaurant moment.</h2><p>{scenarios[scenario].prompt}</p>
+      <div className="dayone-tabs">{scenarios.map((s,i)=><button type="button" key={s.title} className={scenario===i?'active':''} onClick={()=>setScenario(i)}>{s.title}</button>)}</div>
+      <div className="dayone-dialogue"><h3>{scenarios[scenario].title}</h3>{scenarios[scenario].lines.map(([who,jp,en],i)=><article key={i}><small>{who}</small><div><strong>{jp}</strong><p>{en}</p></div><button type="button" onClick={()=>speak(jp)}>▶</button></article>)}</div>
+    </section>
+
+    <section className="dayone-section">
+      <div className="eyebrow">05 · PRACTISE</div><h2>A little food culture.</h2>
+      <ul className="dayone-etiquette"><li>Say いただきます before eating and ごちそうさまでした after a meal.</li><li>Avoid passing food chopstick-to-chopstick or standing chopsticks upright in rice.</li><li>Use serving chopsticks where provided for shared dishes.</li><li>Slurping noodles is commonly accepted in many ramen settings, but it is not compulsory.</li><li>Restaurant customs vary; observe the setting and follow staff guidance.</li></ul>
+      <div className="dayone-note"><strong>Your turn</strong><p>{level==='beginner'?'Say one food you like and order it politely using これをください。':level==='intermediate'?'Describe a favourite dish: its ingredients, taste and how it is prepared.':'Compare two regional dishes and explain how their ingredients, flavour or preparation differ.'}</p></div>
+    </section>
+
+    <section className="dayone-section dayone-quiz">
+      <div className="eyebrow">06 · CHALLENGE</div><h2>Food culture quiz.</h2><p>Choose one answer for each question. You can change your answers before checking.</p>
+      {questions.map((q,i)=><fieldset key={q.q}><legend>{i+1}. {q.q}</legend>{q.choices.map((choice,j)=><label key={choice}><input type="radio" name={'q'+i} checked={answers[i]===j} onChange={()=>{setAnswers(a=>({...a,[i]:j}));setShowResults(false)}} />{choice}</label>)}{showResults&&<div className={answers[i]===q.answer?'correct':'incorrect'}>{answers[i]===q.answer?'Correct. ':'Not quite. '}{q.why}</div>}</fieldset>)}
+      <button className="dayone-check" type="button" disabled={Object.keys(answers).length!==questions.length} onClick={()=>setShowResults(true)}>Check my answers</button>
+      {showResults&&<p className="dayone-score" role="status">You scored {score} out of {questions.length}. {score===questions.length?'Excellent work!':'Review the explanations and give it another try.'}</p>}
+    </section>
+  </div>;
+}
