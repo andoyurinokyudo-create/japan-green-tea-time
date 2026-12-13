@@ -150,7 +150,6 @@ Source: https://sites.google.com/view/how-to-order-sake-in-japanese?usp=sharing
 - These are retrieved source observations, not yet evidence that all source content has been migrated into the lesson Markdown drafts.
 
 
-
 ### Day 3 source URL update (14 December 2026)
 
 The user has now supplied the main site URL for Day 3:
@@ -226,3 +225,36 @@ User-provided Day 9 source:
 https://sites.google.com/view/moomiju?usp=sharing
 
 Record this as the original Day 9 source page for the Kanji lesson. Keep it alongside the existing Day 9 Kanji podcast episode mapping. The URL is recorded; the Google Sites page text, embedded media and images have not yet been verified.
+
+
+### Day 9 — retrieved original page content (14 December 2026)
+
+Source: https://sites.google.com/view/moomiju?usp=sharing
+
+The visible Google Sites page text was successfully retrieved. Its heading is **“Love revolution 21 ~cho ii kanji~”** and it contains a wordplay bridge between 感じ (kanji, “feeling/vibe”) and 漢字 (kanji, written characters). The page includes:
+- A YouTube embed associated with “Love revolution 21”.
+- The phrase 超超超いい感じ (chou chou chou ii kanji), explained as “super/ultra good feeling/vibe”.
+- Lyrics/text fragments referencing “Kanpai BABY” and “KamiKOPPU de YEAH”; retain the original song reference and verify lyrics permissions before reproducing substantial text.
+- Heisei-era gyaru fashion and style: bleached/light-brown hair, pale or glossy lips, contouring and dramatic eye makeup, ganguro/manba tanning styles, leopard print, denim, rhinestones, designer-inspired accessories, loose socks, mini skirts and platform boots.
+- Related youth culture: Shibuya 109, purikura, magazines such as egg, Popteen and Ageha.
+- Akihabara as a centre of anime, electronics and otaku culture, with idol/AKB48 references.
+- The page includes image and music copyright notices.
+- The visible extraction does not expose the full embedded video or original image files.
+
+Editorial note: preserve this as the user's original Day 9 source material and reconcile it with the existing Kanji lesson draft rather than assuming the page is a conventional kanji-only vocabulary lesson. Its cultural/fashion and wordplay content is part of the source and should not be silently discarded. Consider a clear subheading or cultural feature within Day 9, retaining the core Day 9 theme and the user's original voice.
+
+
+### Day 10 source URL update and retrieval (14 December 2026)
+
+User-provided Day 10 source:
+https://sites.google.com/view/yuririyiuiui/musica-2/culture/polite?authuser=0
+
+The exact page was successfully retrieved. Its visible content includes:
+- “Gomenasai” and “Ayamaru” as key apology-related terms.
+- A distinction between すみません (sumimasen), used for “excuse me” and polite apologies (including formal or stranger-facing contexts), and ごめんなさい (gomen nasai), used for more personal apologies.
+- Additional apology expressions surfaced on the page include わりぃ (warii, casual “my bad”), ごめん (gomen, “sorry”), 申し訳ございません (moushiwake gozaimasen, very formal apology), and 大変申し訳ございません (taihen moushiwake gozaimasen, “I am terribly sorry”). The source also includes an intentionally humorous/seppuku-related social-media reference; handle carefully as a cultural joke, not as practical advice or an endorsed response.
+- A dogeza image/reference and historical/seppuku-related imagery; verify the image source and context before reuse.
+- A “History” link appears on the page; preserve it as a cross-link to the user's separate history material if that is its intended destination.
+- The page contains image and music copyright notices; retain rights notices and verify any embedded audio/video and image permissions before reuse.
+
+Editorial note: retain this as the original Day 10 Reigi/apology source. Ensure the lesson distinguishes the register and social contexts of each apology phrase; do not flatten them into interchangeable translations. The page text has been inspected, but the embedded media and full-resolution images have not been independently verified.
