@@ -1,6 +1,7 @@
 import { notFound } from 'next/navigation';
 import { createClient } from '../../../lib/supabase/server';
 import ReviewIndex from './ReviewIndex';
+import './draft-review.css';
 
 export const dynamic = 'force-dynamic';
 export const metadata = { title: 'Private JGT lesson review', robots: { index: false, follow: false } };
