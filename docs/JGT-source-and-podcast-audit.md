@@ -430,3 +430,11 @@ Keep this alongside the previously supplied Day 20 source:
 https://sites.google.com/view/yuririyiuiui/musica-2/entertainment/amusement/movies?authuser=0
 
 Do not replace either source. The exact additional URL was checked with the browser reader on 14 December 2026 but was inaccessible; its visible text, embedded media and images have not been verified.
+
+
+### Supplementary side episode — Anime & Comics (14 December 2026)
+
+User-provided side-episode source:
+https://sites.google.com/view/yuririyiuiui/musica-2/entertainment/amusement/anime?authuser=0
+
+Record this as a standalone supplementary Anime / Comics feature, outside the 28 core programme days. Keep it distinct from Day 26 Studio Ghibli & Japanese Animation, while allowing relevant cross-links between the features. The exact URL was checked with the browser reader on 14 December 2026 but returned an internal/access error; a searchable copy of this specific page was not found in this attempt. Its visible text, embedded media and images remain unverified.
