@@ -446,3 +446,11 @@ User-provided Day 21 source:
 https://sites.google.com/view/tgyhun-/gambling
 
 Record this as the original Day 21 Takarakuji / Gambling (宝くじ・ギャンブル) source. Preserve the existing Day 21 theme and the user's original page as a source for cultural/linguistic treatment; do not turn it into encouragement or instructions for gambling. The exact URL was checked with the browser reader on 14 December 2026 but was inaccessible; its visible text, embedded media and images have not been verified.
+
+
+### Day 23 source URL update (14 December 2026)
+
+User-provided Day 23 source/editor URL:
+https://sites.google.com/d/1lDcEllUbCafPQlP69P0pYsOhxnuAnT-Y/p/1UE2gxKM90OK0NcWnXj-yRaYRZElYB6Cp/edit
+
+Record this as the user-supplied Day 23 source reference for Natsuasobi / Summer Activities (夏遊び), matching the existing Day 23 lesson theme. Important: this is a Google Sites editor-style URL ending in /edit, not a public published-page URL. Preserve it as supplied, but do not assume it is publicly accessible or that its content has been inspected. A published/share URL or exported PDF may be needed to retrieve the original page content. The page text, embedded media and images remain unverified.
