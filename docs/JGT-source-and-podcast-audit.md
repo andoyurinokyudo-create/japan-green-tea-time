@@ -602,3 +602,12 @@ The media links and supplementary index are part of the private editorial review
 ### Release boundary
 
 The above changes are private editorial work on the integration branch. No production deployment, PR merge, design change, membership/payment change or member-facing release is included. The preview build and manual iPad/iPhone experience check remain outstanding.
+
+
+### Latest preview lookup — 14 December 2026
+
+- A read-only Vercel lookup now confirms the latest deployment currently listed for `integrate-original-google-sites` is still the failed preview for older commit `352107f16fa32dde494737b8ee07d1d42501f4fb` (created 13 December 2026 at 19:56 UTC). It is not a build of the current edited branch head.
+- The older preview failed during `npm run build`; the three relative-import paths identified in its log were corrected in the branch afterward. This does not establish that the current branch builds successfully.
+- The latest branch therefore still needs one fresh preview build after the previous 100-deployments/day quota window resets. Do not create a production deployment.
+- The read-only lookup is successful; a new build has not been started. After a successful preview, test the main navigation, private draft routes, all 28 lessons, supplementary index, media links and responsive layouts.
+- The owner must personally review the experience on their iPad before publication approval. A desktop/mobile-emulation check is useful but is not a substitute for that device review.
