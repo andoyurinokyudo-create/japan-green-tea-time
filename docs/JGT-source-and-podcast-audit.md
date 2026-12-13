@@ -258,3 +258,13 @@ The exact page was successfully retrieved. Its visible content includes:
 - The page contains image and music copyright notices; retain rights notices and verify any embedded audio/video and image permissions before reuse.
 
 Editorial note: retain this as the original Day 10 Reigi/apology source. Ensure the lesson distinguishes the register and social contexts of each apology phrase; do not flatten them into interchangeable translations. The page text has been inspected, but the embedded media and full-resolution images have not been independently verified.
+
+
+### Day 11 source URL update (14 December 2026)
+
+User-provided Day 11 source:
+https://sites.google.com/view/waraihu?usp=sharing
+
+Record this as the original Day 11 Owarai / Japanese comedy source page. The URL was checked with the browser reader on 14 December 2026, but the page was inaccessible to the reader; its visible text, embedded media and images have not been verified.
+
+Keep the owner-confirmed podcast mapping: use the Owarai/comedy portion of the combined “Day 8- Owarai/Kansai” episode for Day 11, while the Kansai portion belongs to Day 8. Preserve the separate Day 11 Google Sites source and do not assume it duplicates the podcast episode.
