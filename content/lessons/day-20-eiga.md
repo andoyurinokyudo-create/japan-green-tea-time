@@ -118,3 +118,12 @@ Film genres, distribution and viewing habits change over time. When discussing a
 - [ ] Confirm the matching podcast episode and individual media URLs.
 - [ ] Add Yurino's original audio and verified native-speaker audio where supplied.
 - [ ] User review before member-facing publication.
+
+## JGT audio & video references
+
+- Movie video 1: https://youtu.be/4n5bpeh5NNg?si=sBpqMX82Ej2EdsX3
+- Movie video 2: https://youtu.be/rdbGy3D3AB8?si=vo5eSc2sdB6QTHnO
+- Movie video 3: https://youtu.be/z993y5D-948?si=r2yhZOykOAQG6tNw
+- Additional movie video: https://youtu.be/ErzjKsRwU4s?si=FVa0FCs3MOtPi9Q2
+- Official JGT podcast feed (no individual Day 20 episode URL verified in the audit): [Japan Green Tea Time on Spreaker](https://www.spreaker.com/podcast/japan-green-tea-time--7078992)
+
