@@ -93,8 +93,21 @@ Use the matching JGT podcast episode and any original audio or video supplied fo
 **2.** Which phrase means “it has a rose-like scent”? A. バラのような香り B. バラを乗ります C. バラに降ります  
 **3.** Which expression communicates a subjective impression? A. ～に感じます B. ～てください C. ～なければなりません
 
-**Answers:** 1—A, citrus. 2—A, ～のような means “like” or “-like”. 3—A, ～に感じます means “it feels/seems to me”.
+**Answers and detailed feedback**
 
+**1. A — Citrus.** 柑橘（かんきつ）refers to citrus fruits or citrus notes. 木 means wood/tree; 香辛料（こうしんりょう）means spice.
+
+**2. A — バラのような香り.** ～のような means “like / -like”, so the phrase means “a rose-like scent”. The other options use verbs and particles that do not form a natural description of fragrance.
+
+**3. A — ～に感じます.** This expresses a speaker's impression (“it feels/seems to me”). ～てください is a request; ～なければなりません expresses obligation.
+
+### Advanced natural expression — describing a fragrance impression
+
+**最初は柑橘系の香りがしますが、時間がたつと印象が変わります。**  
+*Saisho wa kankitsu-kei no kaori ga shimasu ga, jikan ga tatsu to inshō ga kawarimasu.*  
+“At first it has a citrus-like scent, but its impression changes over time.”
+
+**～系** groups something by type or style, and **時間がたつと** introduces a change over time. Fragrance descriptions are subjective; present them as impressions rather than objective guarantees.
 ## Cultural note
 
 Fragrance preferences are personal and scent descriptions are subjective. Consider other people in shared indoor spaces, where strong fragrance may be uncomfortable. Product notes and marketing descriptions can be useful vocabulary, but they are not a substitute for your own sensory impression.
