@@ -76,7 +76,7 @@ export default async function LearnPage({ searchParams }: { searchParams: Promis
               <h3>{theme.title}</h3>
               <p>{theme.romanji} · {theme.japanese}</p>
               <p>{theme.action_jp} · {theme.action_romaji}</p>
-              <p><Link className="member-inline-link" href={`/episodes/${theme.day}`}>Open theme page</Link></p>
+              <p><Link className="member-inline-link" href={theme.day === 1 ? `/learn/1?level=${level}` : `/episodes/${theme.day}`}>{theme.day === 1 ? "Open Day 1 member lesson" : "Open theme page"}</Link></p>
               <form action={toggleLessonProgress}>
                 <input type="hidden" name="theme_day" value={theme.day} />
                 <input type="hidden" name="learning_level" value={level} />
