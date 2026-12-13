@@ -3,76 +3,111 @@
 **Reigi · 礼儀 · 謝る (ayamaru)**  
 **Category:** Culture
 
-> Editorial draft for the JGT member programme. The theme and vocabulary are a starting point for review; this is not yet a replacement for the user's original source-page material or a published lesson.
+> Editorial draft for the JGT member programme. This expanded lesson is a working draft, not a verified transfer of the original Google Sites material or an approved member-facing replacement.
 
 ## Discover
-Using polite expressions, apologies, gratitude and context-sensitive manners.
+
+Japanese manners are not simply a list of strict rules. The language you choose changes with the setting, the relationship and the degree of formality. In this lesson, practise greeting people, thanking them, apologising and choosing an appropriate level of politeness without assuming that every person or situation follows one identical pattern.
 
 ## Learning pathways
 
-### Beginner
-- Recognise the theme and use the core vocabulary in short, supported sentences.
-- Ask and answer one practical question using the model phrase.
-- **Speaking task:** Role-play arriving late, interrupting a conversation and thanking someone for help.
+### Beginner — Everyday courtesy
+- Recognise and say greetings, thank-yous and simple apologies.
+- Use です／ます forms and a small set of polite phrases in predictable situations.
+- **Speaking task:** Role-play arriving late, asking someone to repeat something and thanking a person for help.
+- **Can-do goal:** Give a short, polite response and understand when a phrase such as すみません is useful.
 
-### Intermediate
-- Explain preferences, plans or experiences with a reason and one follow-up detail.
-- Combine two or more ideas using the grammar focus below.
-- **Speaking task:** Give a short explanation about manners & etiquette and respond to a follow-up question.
+### Intermediate — Choosing the right register
+- Explain what happened and give a brief reason for an apology or request.
+- Contrast casual and polite speech, and practise softening a request with ちょっと and ～てもいいですか.
+- **Speaking task:** Explain a small mistake to a colleague or host, apologise and suggest how you will fix it.
+- **Can-do goal:** Adjust wording for a friend, a service interaction and a more formal conversation.
 
-### Advanced
-- Discuss the theme with nuance, compare perspectives and qualify opinions.
-- Distinguish personal experience from general statements and support an explanation with an example.
-- **Speaking task:** Present a considered viewpoint about manners & etiquette, then respond naturally to a different opinion.
+### Advanced — Nuance and social context
+- Discuss how hierarchy, familiarity, workplace culture and individual preference can influence language.
+- Distinguish a direct apology from an expression used to get attention or acknowledge inconvenience.
+- **Speaking task:** Compare two possible responses to a delicate situation and justify which is more appropriate for that context.
+- **Can-do goal:** Communicate tactfully while avoiding overgeneralised claims about Japanese culture.
 
 ## Vocabulary
 
 | Japanese | Reading | English |
 |---|---|---|
-| 礼儀 | れいぎ / reigi | manners |
+| 礼儀 | れいぎ / reigi | manners; etiquette |
 | 敬語 | けいご / keigo | honorific language |
-| 失礼 | しつれい / shitsurei | rudeness / excuse me |
+| 丁寧 | ていねい / teinei | polite; careful |
+| 失礼 | しつれい / shitsurei | rude; excuse me |
 | 謝る | あやまる / ayamaru | to apologise |
 | 感謝 | かんしゃ / kansha | gratitude |
-| 丁寧 | ていねい / teinei | polite / careful |
+| お辞儀 | おじぎ / ojigi | bow |
+| お礼 | おれい / orei | thanks; expression of gratitude |
+| 迷惑 | めいわく / meiwaku | trouble; inconvenience |
+| 頼む | たのむ / tanomu | to ask; request |
 
-## Useful expression
+## Useful expressions
 
-失礼しました。— Shitsurei shimashita. — I’m sorry / Please excuse my behaviour.
+- ありがとうございます。— Arigatō gozaimasu. — Thank you.
+- すみません。— Sumimasen. — Excuse me; I’m sorry; thank you (depending on context).
+- 失礼しました。— Shitsurei shimashita. — Please excuse my behaviour / I’m sorry.
+- 少々お待ちください。— Shōshō omachi kudasai. — Please wait a moment.
+- お手伝いしましょうか。— Otetsudai shimashō ka. — May I help you?
 
 ## Grammar and communication focus
 
-Compare casual and polite forms; use ～てしまいました to acknowledge an unintended result.
+**1. Polite verb forms:** ～ます／～ません are useful defaults in many service and first-meeting situations.  
+例：明日、電話します。— I will call tomorrow.
+
+**2. ～てもいいですか:** Ask permission politely.  
+例：ここに座ってもいいですか。— May I sit here?
+
+**3. ～てしまいました:** Acknowledge an unintended or regrettable result.  
+例：約束の時間に遅れてしまいました。— I ended up being late for the agreed time.
+
+**4. Register awareness:** 敬語 includes different forms and functions; do not treat every polite phrase as interchangeable. At this stage, focus on recognising respectful language and using reliable set phrases accurately.
 
 ## Listen and experience
 
-Use the matching JGT podcast episode and any original audio or video supplied for this day. **Do not display a player or claim that a recording exists until the individual episode URL and media rights have been checked.** Learners can listen for the key vocabulary, note one natural expression and repeat the model phrase.
+Use the matching JGT podcast episode and any original audio or video supplied for this day. Do not display a player or claim that a recording exists until the individual episode URL and media rights have been checked. Listen for greetings, apologies and changes in formality. Note who is speaking, the situation and whether the expression is a request, apology or acknowledgement.
 
 ## Practise
 
-Role-play arriving late, interrupting a conversation and thanking someone for help.
+**Scenario A — You arrive late:**  
+すみません、遅れてしまいました。— I’m sorry; I ended up being late.
 
-- **Beginner:** complete the model sentence and say it aloud.
-- **Intermediate:** add a reason, example or follow-up question.
-- **Advanced:** compare alternatives and explain a cultural or practical nuance.
+**Scenario B — You need to pass someone:**  
+すみません、通ってもいいですか。— Excuse me, may I get through?
+
+**Scenario C — Someone helps you:**  
+ありがとうございます。助かりました。— Thank you. That was a great help.
+
+- **Beginner:** Match each phrase to its situation; then say it aloud with natural pauses.
+- **Intermediate:** Add a reason using ～ので and a next step: 電車が遅れたので、少し遅れました。次から早めに出ます。
+- **Advanced:** Explain how your wording would change between a close friend, a customer and a workplace superior. State that context matters.
 
 ## Mini quiz
 
-Which word means gratitude? A. 感謝 B. 礼儀 C. 敬語
+**1.** Which word means “gratitude”?  
+A. 感謝　B. 礼儀　C. 敬語
 
-**Answer and explanation:** A — 感謝 (kansha).
+**2.** Which phrase is a polite way to ask permission?  
+A. ～てもいいですか　B. ～てしまいました　C. ～たいです
+
+**3.** What can すみません express, depending on context?  
+A. Only “goodbye”　B. An apology, an attention-getter or thanks　C. Only “congratulations”
+
+**Answers and explanations:** 1—A, 感謝 (kansha) means gratitude. 2—A asks whether doing something is permitted. 3—B; the intended meaning depends on the situation and tone.
 
 ## Cultural note
 
-Politeness depends on relationship and setting. Avoid presenting one behaviour as a universal rule for every Japanese person or situation.
+Bowing, forms of address and honorific language vary by context, region, organisation and personal preference. A bow may accompany thanks, greetings or apologies, but there is no single angle or script that is appropriate in every situation. Prioritise listening, respect and the specific setting rather than memorising rigid stereotypes.
 
 ## Six-step lesson journey
 
-1. Discover the theme and original JGT material.
-2. Learn the level-appropriate vocabulary and grammar.
+1. Discover the theme and review the original JGT material.
+2. Learn the level-appropriate vocabulary and register.
 3. Listen to the verified matching episode or supplied audio.
-4. Experience the real-life or cultural context.
-5. Practise through speaking, writing and scenario work.
+4. Notice how the relationship and situation shape the expression.
+5. Practise through role-play, speaking and short writing tasks.
 6. Complete the quiz and save progress.
 
 ## Content transfer checklist
