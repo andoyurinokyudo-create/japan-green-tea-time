@@ -348,3 +348,14 @@ Keep this alongside the previously recovered Day 15 source:
 https://sites.google.com/view/kom-yuky/onsen
 
 Do not replace either source. The newly supplied exact URL has been recorded; its page text, embedded media and images have not yet been verified.
+
+
+### Day 16 additional source URL update (14 December 2026)
+
+User-provided Day 16 Kouun / Fortune source:
+https://sites.google.com/view/yuririyiuiui/musica-2/culture/fortune?authuser=0
+
+Keep this alongside the previously recovered Day 16 source:
+https://sites.google.com/view/yujhmmmo/fortune
+
+Do not replace either source. The newly supplied exact URL has been recorded; its page text, embedded media and images have not yet been verified.
