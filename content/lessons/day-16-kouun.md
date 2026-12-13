@@ -93,9 +93,21 @@ Use the matching JGT podcast episode and any original audio or video supplied fo
 **2.** Which expression introduces a wish? A. ～ように B. ～ながら C. ～たことがある  
 **3.** What is 初詣? A. First shrine or temple visit of the year B. A summer festival C. A graduation ceremony
 
-**Answers:** 1—B, protective charm. 2—A, ～ように can express a wish. 3—A, hatsumōde is the first shrine or temple visit of the new year.
+**Answers and detailed feedback**
 
-## Cultural note
+**1. B — Protective charm.** お守り（おまもり）is a charm associated with a particular wish, blessing or form of protection. Souvenir food and a train pass are different objects.
+
+**2. A — ～ように.** In a wish such as **試験に合格できますように**, ～ように expresses a hope (“May I pass the exam”). ～ながら means “while doing”; ～たことがある means “have experienced doing”.
+
+**3. A — First shrine or temple visit of the year.** 初詣（はつもうで）refers to the first visit of the New Year to a shrine or temple. It is not the name of a summer festival or graduation ceremony.
+
+### Advanced natural expression — reporting a custom without universalising it
+
+**地域や参拝先によって、作法や習慣が異なることがあります。**  
+*Chiiki ya sanpaisaki ni yotte, sahō ya shūkan ga kotonaru koto ga arimasu.*  
+“Practices and customs may differ depending on the region and the shrine or temple visited.”
+
+**～ことがあります** signals that something can occur; **によって** marks variation. When explaining religious customs, distinguish what a particular site instructs visitors to do from broader or regional practice.
 
 Omamori, omikuji and auspicious customs vary by shrine, temple, region and individual practice. Omamori are commonly associated with particular wishes or forms of protection, while omikuji are fortune slips. Explain these as cultural and religious practices rather than guarantees of outcomes. Follow the guidance of the place where an item is obtained.
 
