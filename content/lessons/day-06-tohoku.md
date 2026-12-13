@@ -1,84 +1,208 @@
 # Day 6 — Tohoku
 
-**Tōhoku · 東北 · 向かう (mukau)**  
+**Tōhoku · 東北 · 旅行する (ryokō suru)**  
 **Category:** Tourism
 
-> Editorial draft for the JGT member programme. The theme and vocabulary are a starting point for review; this is not yet a replacement for the user's original source-page material or a published lesson.
+> Editorial working draft. The original Google Sites page remains the source of truth; its exact recommendations, photos, links and personal commentary must be checked and transferred before approval.
 
 ## Discover
-Planning a trip to Tohoku and describing regional scenery, seasons and travel plans.
+
+Tōhoku is the northeastern region of Japan's main island, Honshu. It includes six prefectures—Aomori, Iwate, Miyagi, Akita, Yamagata and Fukushima—and has varied coastlines, mountains, hot springs, food cultures and seasonal festivals. This lesson helps learners describe a destination, plan a visit and talk about regional differences without treating the whole region as one uniform place.
 
 ## Learning pathways
 
-### Beginner
-- Recognise the theme and use the core vocabulary in short, supported sentences.
-- Ask and answer one practical question using the model phrase.
-- **Speaking task:** Plan a two-day visit and explain which season, landscape or local speciality interests you.
+### Beginner — Talk about a trip to Tohoku
 
-### Intermediate
-- Explain preferences, plans or experiences with a reason and one follow-up detail.
-- Combine two or more ideas using the grammar focus below.
-- **Speaking task:** Give a short explanation about tohoku and respond to a follow-up question.
+**Can-do goal:** Say where you want to go, name a season and describe one thing you want to see.
 
-### Advanced
-- Discuss the theme with nuance, compare perspectives and qualify opinions.
-- Distinguish personal experience from general statements and support an explanation with an example.
-- **Speaking task:** Present a considered viewpoint about tohoku, then respond naturally to a different opinion.
-
-## Vocabulary
+**Core vocabulary**
 
 | Japanese | Reading | English |
 |---|---|---|
-| 東北 | とうほく / Tōhoku | Tohoku region |
-| 温泉 | おんせん / onsen | hot spring |
-| 雪 | ゆき / yuki | snow |
-| 祭り | まつり / matsuri | festival |
-| 景色 | けしき / keshiki | scenery |
-| 名物 | めいぶつ / meibutsu | local speciality |
+| 東北 | とうほく (Tōhoku) | Tohoku region |
+| 旅行 | りょこう (ryokō) | trip / travel |
+| 県 | けん (ken) | prefecture |
+| 山 | やま (yama) | mountain |
+| 海 | うみ (umi) | sea |
+| 雪 | ゆき (yuki) | snow |
+| 温泉 | おんせん (onsen) | hot spring |
+| 祭り | まつり (matsuri) | festival |
+| 景色 | けしき (keshiki) | scenery |
 
-## Useful expression
+**Useful language**
 
-東北へ旅行したいです。— Tōhoku e ryokō shitai desu. — I want to travel to Tohoku.
+- 東北へ旅行したいです。— Tōhoku e ryokō shitai desu. — I want to travel to Tohoku.
+- 夏に行きたいです。— Natsu ni ikitai desu. — I want to go in summer.
+- きれいな景色を見たいです。— Kirei na keshiki o mitai desu. — I want to see beautiful scenery.
+- おすすめの場所はどこですか。— Osusume no basho wa doko desu ka? — What place do you recommend?
 
-## Grammar and communication focus
+**Grammar focus: destinations and wants**
 
-Use へ / に for destinations; use ～たいです for travel intentions.
+Use **へ** or **に** to mark a destination with 行きます. Use **～たいです** to express what you want to do: 行きたいです (want to go), 見たいです (want to see).
+
+**Mini dialogue**
+
+A: 休みにどこへ行きたいですか。  
+B: 東北へ行きたいです。  
+A: 何をしたいですか。  
+B: 温泉に入って、山の景色を見たいです。
+
+A: Where would you like to go on holiday?  
+B: I'd like to go to Tohoku.  
+A: What would you like to do?  
+B: I'd like to visit a hot spring and see mountain scenery.
+
+**Practice**
+
+1. Choose a season and say when you want to visit.
+2. Name one landscape or activity you want to experience.
+3. Ask a partner for a destination recommendation.
+
+**Beginner check**
+
+Which word means “hot spring”?
+
+A. 温泉  
+B. 雪  
+C. 海
+
+**Answer:** A. 温泉.
+
+### Intermediate — Compare places and make a travel plan
+
+**Can-do goal:** Describe a destination, compare seasons and explain a travel choice with reasons.
+
+**Vocabulary**
+
+| Japanese | Reading | English |
+|---|---|---|
+| 名物 | めいぶつ (meibutsu) | local speciality |
+| 郷土料理 | きょうどりょうり (kyōdo ryōri) | regional cuisine |
+| 伝統 | でんとう (dentō) | tradition |
+| 交通 | こうつう (kōtsū) | transport |
+| 観光地 | かんこうち (kankōchi) | tourist destination |
+| 自然 | しぜん (shizen) | nature |
+| 紅葉 | こうよう (kōyō) | autumn leaves |
+| 積雪 | せきせつ (sekisetsu) | snow accumulation |
+
+**Useful language**
+
+- 冬は雪が多い地域もありますが、温泉を楽しむこともできます。  
+  — Fuyu wa yuki ga ōi chiiki mo arimasu ga, onsen o tanoshimu koto mo dekimasu.  
+  — Some areas get a lot of snow in winter, but you can also enjoy hot springs.
+- 食文化に興味があるので、地元の名物を食べてみたいです。  
+  — Shokubunka ni kyōmi ga aru node, jimoto no meibutsu o tabete mitai desu.  
+  — I'm interested in food culture, so I'd like to try local specialities.
+- 東京から新幹線で移動できる場所もあります。  
+  — Tōkyō kara shinkansen de idō dekiru basho mo arimasu.  
+  — There are places you can reach from Tokyo by Shinkansen.
+
+**Grammar focus**
+
+- **～ことができます** — can / be able to.
+- **～ので** — because / since.
+- **～もあります** — there are also …
+- **～てみたいです** — would like to try …
+
+**Practice**
+
+1. Compare two seasons using ほうが or より.
+2. Recommend a destination based on a traveler's interests.
+3. Build a simple two-day itinerary with transport, food and one cultural activity.
+
+**Intermediate check**
+
+Choose the most natural expression for “Because I'm interested in regional food, I want to try local specialities.”
+
+A. 郷土料理に興味があるので、名物を食べてみたいです。  
+B. 郷土料理を食べませんかでした。  
+C. 郷土料理がどこですかを。
+
+**Answer:** A.
+
+### Advanced — Discuss regional identity and responsible tourism
+
+**Can-do goal:** Explain how geography, climate and local history shape travel experiences, while avoiding sweeping claims about a diverse region.
+
+**Extended vocabulary**
+
+| Japanese | Reading | English |
+|---|---|---|
+| 地域性 | ちいきせい (chiikisei) | regional character |
+| 風土 | ふうど (fūdo) | local climate and natural conditions |
+| 文化遺産 | ぶんかいさん (bunka isan) | cultural heritage |
+| 観光資源 | かんこうしげん (kankō shigen) | tourism resources |
+| 復興 | ふっこう (fukkō) | recovery / reconstruction |
+| 持続可能 | じぞくかのう (jizoku kanō) | sustainable |
+| 地域経済 | ちいきけいざい (chiiki keizai) | local economy |
+| 交通網 | こうつうもう (kōtsūmō) | transport network |
+
+**Useful language**
+
+- 東北は六県それぞれに異なる歴史や食文化があり、一括りにはできません。  
+  — Tōhoku wa rokken sorezore ni kotなる rekishi ya shokubunka ga ari, hitokukuri ni wa dekimasen.  
+  — Each of Tohoku's six prefectures has its own history and food culture, so they cannot simply be treated as one.
+- 観光は地域経済を支える一方で、自然環境や住民生活への配慮も求められます。  
+  — Kankō wa chiiki keizai o sasaeru ippō de, shizen kankyō ya jūmin seikatsu e no hairyo mo motomeraremasu.  
+  — Tourism supports local economies, while also requiring consideration for the natural environment and residents' lives.
+- 訪問先の背景を事前に学ぶことで、より責任ある旅行につながると思います。  
+  — Hōmonsaki no haikei o jizen ni manabu koto de, yori sekinin aru ryokō ni tsunagaru to omoimasu.  
+  — I think learning about a destination beforehand can lead to more responsible travel.
+
+**Grammar and discussion focus**
+
+- **～一方で** — while / on the other hand.
+- **～それぞれ** — each / respectively.
+- **～につながる** — lead to / contribute to.
+- **～とは限りません** — it is not necessarily the case that …
+
+**Discussion task**
+
+Prepare a short travel proposal for a visitor interested in Tohoku. Select one prefecture or locality, explain why it suits the visitor, and discuss one way to support local communities respectfully. Distinguish verified facts from personal impressions and check current transport or access information before giving practical advice.
+
+**Advanced check**
+
+Which phrase means “each of the six prefectures”?
+
+A. 六県それぞれ  
+B. 六県しか  
+C. 六県まで
+
+**Answer:** A.
 
 ## Listen and experience
 
-Use the matching JGT podcast episode and any original audio or video supplied for this day. **Do not display a player or claim that a recording exists until the individual episode URL and media rights have been checked.** Learners can listen for the key vocabulary, note one natural expression and repeat the model phrase.
+Use the verified JGT episode for this theme and any original audio or video supplied for the day.
 
-## Practise
+1. Listen once for the main travel topic.
+2. Listen again and note place names, seasons or activities.
+3. Repeat one sentence about a destination.
+4. Record a 45-second travel recommendation.
 
-Plan a two-day visit and explain which season, landscape or local speciality interests you.
+**Media verification note:** The individual episode URL, original audio/video and usage rights still need to be checked. Do not embed an unverified player.
 
-- **Beginner:** complete the model sentence and say it aloud.
-- **Intermediate:** add a reason, example or follow-up question.
-- **Advanced:** compare alternatives and explain a cultural or practical nuance.
+## Real-life challenge
 
-## Mini quiz
-
-Which word means scenery? A. 雪 B. 景色 C. 祭り
-
-**Answer and explanation:** B — 景色 (keshiki).
+Plan a two-day Tohoku visit for someone who enjoys nature, food or hot springs. Choose a specific prefecture or town, explain the season you recommend and give one practical consideration. Verify current transport and opening information before using the plan as real travel advice.
 
 ## Cultural note
 
-Tohoku is a large region with varied landscapes, food traditions and festivals. Avoid treating its six prefectures as culturally identical.
+Tohoku is not a single uniform destination. Its six prefectures have distinct local histories, dialects, food traditions and landscapes. Climate and travel conditions vary across the region and by season. When discussing the area, name the specific prefecture or locality whenever possible rather than assuming one description applies everywhere.
 
-## Six-step lesson journey
+## Six-step JGT learning journey
 
-1. Discover the theme and original JGT material.
-2. Learn the level-appropriate vocabulary and grammar.
-3. Listen to the verified matching episode or supplied audio.
-4. Experience the real-life or cultural context.
-5. Practise through speaking, writing and scenario work.
-6. Complete the quiz and save progress.
+1. **Discover** the theme and original JGT material.
+2. **Learn** level-appropriate vocabulary and grammar.
+3. **Listen** to the verified matching episode or supplied audio.
+4. **Experience** the real-life and cultural context.
+5. **Practise** through speaking, writing and scenario work.
+6. **Review** with the quiz and save progress.
 
 ## Content transfer checklist
 
-- [ ] Review and preserve the user's original page text, images and links.
-- [ ] Confirm the matching podcast episode and any individual media URLs.
+- [ ] Review the original Google Sites page and preserve exact wording, recommendations, photographs and links.
+- [ ] Verify all named destinations, local specialities and travel recommendations.
+- [ ] Confirm the exact matching podcast episode and individual media URLs.
 - [ ] Add Yurino's original audio and verified native-speaker audio where supplied.
-- [ ] Expand the quiz with listening, matching and scenario questions.
-- [ ] User review before member-facing publication.
+- [ ] Check current official information before including practical travel advice.
+- [ ] Obtain user review before member-facing publication.
