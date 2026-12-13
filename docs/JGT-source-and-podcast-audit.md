@@ -29,8 +29,10 @@ The following exact URLs were recovered from the user's earlier messages and are
 
 | Programme day | Theme | Exact user-provided Google Sites URL | Retrieval status |
 |---|---|---|---|
-| 1 | Food / Tabemono / Ordering food at a Japanese restaurant | https://sites.google.com/view/order-food-japanese-restaurant/food | URL supplied in current conversation; page content inaccessible to reader |
-| 2 | Drinks / Nomimono | https://sites.google.com/view/nommmmiiii/drinks | URL recovered; page content inaccessible to reader |
+| 1 | Food / Tabemono / Ordering food at a Japanese restaurant | https://sites.google.com/view/order-food-japanese-restaurant?usp=sharing | Retrieved successfully on 14 December 2026; page text inspected |
+| 2A | Drinks / Nomimono | https://sites.google.com/view/food-order-retaurant-japanese/drinks | Retrieved successfully on 14 December 2026; page text inspected |
+
+| 2B | How to Order Sake in Japanese / Nihonshu | https://sites.google.com/view/how-to-order-sake-in-japanese?usp=sharing | Retrieved successfully on 14 December 2026; page text inspected; supplementary Day 2 lesson |
 | 3 | Breakfast & Bakeries | https://sites.google.com/view/ppppppppaasn/bakery | URL recovered; page content inaccessible to reader |
 | 12 | Trains / Densha | https://sites.google.com/view/kolplp/trains | URL recovered; page content inaccessible to reader |
 | 13 | Kaisha / Office | https://sites.google.com/view/jikmujp/office | URL recovered; page content inaccessible to reader |
@@ -93,3 +95,53 @@ For every day, compare the draft with the original page and mark each item as **
 The source pages did not load through the available reader and no complete Google Sites export was found in the accessible project files during this pass. To finish a true line-by-line transfer audit, provide an export of the original Google Site (HTML or PDF) or the original page text and image assets. A browser-accessible published link or a Google Drive export would also work if shared with access.
 
 Until that material is available, keep all 28 drafts labelled as review drafts and retain the source-transfer checklists. Do not mark source verification complete.
+
+
+## Newly retrieved Day 1 and Day 2 source content (14 December 2026)
+
+The following pages were successfully opened and their visible text was inspected using the updated share URLs.
+
+### Day 1 — Food / Tabemono
+
+Source: https://sites.google.com/view/order-food-japanese-restaurant?usp=sharing
+
+- Page heading: “How to Order Food & Restaurant Manners in Japanese”
+- Day label: “Day 1: Tabemono”; action word: “Taberu”.
+- Introductory positioning: listen-first audio textbook; “One theme. One song. 28 days.”
+- Featured song: “Joyful” by Ikimonogakari.
+- Commercial/cultural reference: Pocky commercial; Pocky availability at konbini, Don Quijote and local supermarkets.
+- Expression introduced: 食欲全開 (shokuyoku zenkai); the captured page text trails off after “which means…”, so verify the full explanation from the audio or owner source before reconstructing it.
+- Restaurant phrase topics explicitly listed: calling staff (“Excuse me”), asking to order, requesting water, pointing to a menu item (“This one, please”), pre-meal thanks, and asking for the bill/check.
+- Copyright and image-permission disclaimer is present on the source page. Preserve appropriate rights notices when transferring relevant assets and media.
+
+### Day 2A — Drinks / Nomimono
+
+Source: https://sites.google.com/view/food-order-retaurant-japanese/drinks
+
+- Page heading/theme: “Nomimono”; action word: “Nomu”.
+- Featured song: “Whisky ga, Osuki desho” (ウイスキーが、お好きでしょ) by The Gospellers (ゴスペラーズ).
+- Commercial spotlight: Pocari Sweat (ポカリスエット), “Kimi no Yume wa Boku no Yume” (キミの夢は僕の夢).
+- Cultural explanation contrasts energetic youth imagery in Pocari Sweat commercials with relaxing evening/bar imagery associated with Suntory Whisky and jazz.
+- The page includes a drinks vocabulary image/reference and a vintage Japanese beer-poster image/reference. Preserve/review original image sources and attribution before reuse.
+
+### Day 2B — How to Order Sake in Japanese
+
+Source: https://sites.google.com/view/how-to-order-sake-in-japanese?usp=sharing
+
+- Page heading: “How to Order Sake in Japanese: Essential Nihonshu Vocabulary & Izakaya Phrases”.
+- Action word: “Nomu”.
+- Topic: 日本酒 (Nihonshu).
+- Featured song: “Whisky ga Osukudesho” (ウイスキーがお好きでしょ), attributed on the page to Gospellars; spelling differs from the Gospellers credit on Day 2A and should be standardized only after owner review.
+- Cultural references: izakaya, wedding celebrations, regional nihonshu, depachika, and sake-tasting vending machines in Niigata.
+- Expression: 乾杯 (kanpai); the page gives a literal gloss “dry the cup” and introduces its role as a toast.
+- Explicit course components: essential sake words; ordering sake at an izakaya (listen-and-repeat); difference between “sake” and “nihonshu”; FAQs about ordering sake in Japan.
+- Original image described as a traditional Japanese ceramic ochoko sake cup.
+- Keep this as a distinct supplementary Day 2 lesson/page, not a replacement for the broader Drinks / Nomimono theme.
+
+### Day 1–2 transfer notes
+
+- Preserve both Day 2 source pages and map them under the same Day 2 theme: general drinks first, then the dedicated sake/izakaya extension.
+- Keep the song/CM pairing associated with each original page; do not collapse the sake page into the drinks page or discard its unique vocabulary and ordering guidance.
+- The browser extraction exposes visible page text but not the actual embedded YouTube video contents, full-size image files, or any content hidden inside embedded frames. Those assets still require separate verification before transfer.
+- These are retrieved source observations, not yet evidence that all source content has been migrated into the lesson Markdown drafts.
+
