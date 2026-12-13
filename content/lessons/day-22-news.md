@@ -1,22 +1,33 @@
-# Day 22 — News
+# Day 22 — News & Media Literacy
 
-**Nyūsu · ニュース · 読む (yomu)**
+**Nyūsu · ニュース · 読む (yomu)**  
+**Category:** Culture
 
-> Editorial draft for the JGT member programme. Preserve and incorporate the user's original source-page material before publication. This draft is not a replacement for that material.
+> Expanded editorial working draft. It does not yet replace the original JGT source page or constitute an approved member-facing lesson.
 
 ## Discover
-Reading headlines, checking sources and separating facts from opinion.
+
+Build the Japanese needed to read headlines, follow a news story and ask where information comes from. Practise distinguishing a reported fact, an attributed claim, a commentary and an unverified post. The goal is not simply to understand more words, but to read carefully and explain what a source does and does not establish.
 
 ## Learning pathways
 
-### Beginner
-Recognise the theme vocabulary and use the model phrase in a short, supported exchange. Practise asking and answering one practical question.
+### Beginner — Headlines and basic information
+- Recognise common news words and identify the topic of a short headline.
+- Ask who, what, where and when using simple questions.
+- **Speaking task:** Describe a headline in one or two sentences and identify its main topic.
+- **Can-do goal:** Find basic information in a short, accessible news item.
 
-### Intermediate
-Explain a preference, plan or experience with a reason and a follow-up detail. Combine two or more ideas using the grammar focus.
+### Intermediate — Summarising a report
+- Summarise the main point and identify the source and publication date.
+- Use ～によると, ～と発表しました and ～と報じられています.
+- **Speaking task:** Give a short, neutral summary and say which details are confirmed in the article.
+- **Can-do goal:** Report information while attributing it to the source.
 
-### Advanced
-Discuss the theme with nuance, compare perspectives and qualify opinions. Distinguish personal experience from general statements and support an explanation with an example.
+### Advanced — Evaluating claims
+- Compare multiple reports, distinguish evidence from interpretation and recognise uncertainty.
+- Use ～とされています, ～可能性があります and ～とは限りません to qualify claims.
+- **Speaking task:** Compare two reports on the same issue and explain where their framing or evidence differs.
+- **Can-do goal:** Discuss news critically without presenting an unverified claim as fact.
 
 ## Vocabulary
 
@@ -27,40 +38,80 @@ Discuss the theme with nuance, compare perspectives and qualify opinions. Distin
 | 報道 | ほうどう / hōdō | reporting |
 | 情報 | じょうほう / jōhō | information |
 | 事実 | じじつ / jijitsu | fact |
+| 出典 | しゅってん / shutten | source |
+| 記者 | きしゃ / kisha | journalist; reporter |
+| 発表 | はっぴょう / happyō | announcement |
+| 調査 | ちょうさ / chōsa | investigation; survey |
+| 意見 | いけん / iken | opinion |
+| 世論 | よろん / yoron | public opinion |
+| 更新 | こうしん / kōshin | update |
 
-## Useful expression
-この記事の出典はどこですか。— Kono kiji no shutsugen wa doko desu ka? — What is the source of this article?
+## Useful expressions
+
+- この記事の出典はどこですか。— Kono kiji no shutsugen wa doko desu ka. — What is the source of this article?
+- この記事はいつ公開されましたか。— Kono kiji wa itsu kōkai saremashita ka. — When was this article published?
+- 報道によると、会議が開かれたそうです。— Hōdō ni yoru to, kaigi ga hirakareta sō desu. — According to reports, a meeting was held.
+- これは事実ですか、それとも意見ですか。— Kore wa jijitsu desu ka, soretomo iken desu ka. — Is this a fact or an opinion?
+- ほかの情報源も確認したほうがいいです。— Hoka no jōhōgen mo kakunin shita hō ga ii desu. — It would be better to check other sources too.
 
 ## Grammar and communication focus
-Use ～によると for “according to”; use ～と報じられています for reported claims.
+
+**1. ～によると:** Attribute information to a source.  
+例：新聞によると、新しい制度が発表されたそうです。— According to the newspaper, a new system was announced.
+
+**2. ～と報じられています:** Describe what has been reported.  
+例：新しい計画が報じられています。— A new plan is being reported.
+
+**3. ～と発表しました:** Attribute an announcement to a person or organisation.  
+例：市は新しい方針を発表しました。— The city announced a new policy.
+
+**4. ～とは限りません:** Avoid treating a claim as universally true.  
+例：見出しだけで記事の内容が分かるとは限りません。— You cannot necessarily understand an article's content from its headline alone.
 
 ## Listen and experience
-Use the matching JGT podcast episode and any original audio or video supplied for this day. Do not claim that a recording exists or display an episode player until the individual episode URL and media rights have been checked. Listen for key vocabulary, note one natural expression and repeat the model phrase.
+
+Use the matching JGT podcast episode and any original audio or video supplied for this day. Do not display a player or claim that a recording exists until the individual episode URL and media rights have been checked. Listen for attribution phrases, dates and words that signal uncertainty. Note whether the speaker is reporting a fact, quoting someone or giving an opinion.
 
 ## Practise
-- **Beginner:** complete the model sentence and say it aloud.
-- **Intermediate:** add a reason, example or follow-up question.
-- **Advanced:** compare alternatives and explain a cultural or practical nuance.
+
+**Scenario A — Identify the source:**  
+この記事はどの新聞社が書いたものですか。— Which newspaper company wrote this article?
+
+**Scenario B — Give a neutral summary:**  
+この記事によると、＿＿＿が発表されました。— According to this article, ____ was announced.
+
+**Scenario C — Qualify a claim:**  
+まだ確認されていないので、事実だとは言えません。— It has not been confirmed yet, so we cannot say it is a fact.
+
+- **Beginner:** Read a short headline and identify the topic, person/place and date.
+- **Intermediate:** Summarise a short report in three sentences, naming the source.
+- **Advanced:** Compare two reports and separate verified details, attributed statements and your own interpretation.
 
 ## Mini quiz
-What does 出典 mean? A. Source B. Opinion C. Headline
 
-**Answer:** A — source.
+**1.** What does 出典 mean? A. Source B. Opinion C. Headline  
+**2.** Which phrase means “according to…”? A. ～によると B. ～ながら C. ～てもいい  
+**3.** What is a responsible next step when a claim is unverified? A. Share it as fact B. Check reliable independent sources C. Remove its publication date
+
+**Answers:** 1—A, source. 2—A, ～によると attributes information. 3—B, compare reliable sources and check dates and evidence.
 
 ## Cultural note
-Compare reliable sources, check publication dates and distinguish reporting from commentary and unverified posts.
 
-## Six-step JGT learning journey
-1. Discover the theme and original JGT material.
-2. Learn level-appropriate vocabulary and grammar.
+News outlets, commentary programmes and social-media posts have different purposes and editorial standards. Check publication dates, original sources, corrections and independent corroboration. A headline may simplify or frame a story; read beyond it. Do not use this lesson to label a report false without evidence.
+
+## Six-step lesson journey
+
+1. Discover the theme and review the original JGT material.
+2. Learn news vocabulary and attribution phrases.
 3. Listen to the verified matching episode or supplied audio.
-4. Experience the real-life or cultural context.
-5. Practise through speaking, writing and scenario work.
+4. Examine a current, appropriately sourced example.
+5. Practise neutral summaries and source evaluation.
 6. Complete the quiz and save progress.
 
 ## Content transfer checklist
-- [ ] Review and preserve the user's original page text, images and links.
+
+- [ ] Preserve the user's original page text, images, examples and links.
+- [ ] Verify any news examples, dates and claims against reliable sources.
 - [ ] Confirm the matching podcast episode and individual media URLs.
 - [ ] Add Yurino's original audio and verified native-speaker audio where supplied.
-- [ ] Expand the quiz with listening, matching and scenario questions.
 - [ ] User review before member-facing publication.
