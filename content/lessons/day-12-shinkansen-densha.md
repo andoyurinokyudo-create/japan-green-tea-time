@@ -122,3 +122,10 @@ Ticket types, reservation rules, IC-card coverage and service patterns vary by o
 - [ ] Add Yurino's original audio and verified native-speaker audio where supplied.
 - [ ] Expand the quiz with listening, matching and scenario questions.
 - [ ] User review before member-facing publication.
+
+## JGT audio & video references
+
+- Day 12 Densha video: https://youtu.be/uTqUiqszKAg?si=GjLoaa4BtxS_xRdh
+- Podcast: [Day 12 — Trains / Densha](https://music.amazon.co.jp/podcasts/61e3f442-f6ac-49d3-b613-3e9b29bf3823/episodes/8f0ccef2-23ee-4528-ba01-3d7cd60382e7/japan-green-tea-time-day-12--trains-densha)
+- Official JGT podcast feed: [Japan Green Tea Time on Spreaker](https://www.spreaker.com/podcast/japan-green-tea-time--7078992)
+
