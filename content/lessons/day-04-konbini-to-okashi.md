@@ -65,6 +65,13 @@ A. これはいくらですか。
 B. これは何時ですか。  
 C. これが好きです。
 
+**Answer:** A. これはいくらですか。
+
+**Feedback**
+- **A — これはいくらですか:** asks the price: “How much is this?”
+- **B — これは何時ですか:** asks what time it is; 何時（なんじ） concerns time, not price.
+- **C — これが好きです:** means “I like this”; it expresses preference, not a price question.
+
 **Answer:** A.
 
 ### Intermediate — Ask for service and explain your choices
@@ -118,6 +125,13 @@ A. これを温めてもらえますか。
 B. これを温めました。  
 C. これを温めたいです。
 
+**Answer:** A. これを温めてもらえますか。
+
+**Feedback**
+- **A — 温めてもらえますか:** politely asks whether the staff can heat the item for you. てもらえますか is a useful request pattern.
+- **B — 温めました:** means “I heated it”; it reports a completed action.
+- **C — 温めたいです:** means “I want to heat it”; it states your wish rather than asking the staff to do it.
+
 **Answer:** A.
 
 ### Advanced — Discuss convenience-store culture and consumer habits
@@ -168,6 +182,13 @@ A. 地域や店舗によって
 B. 地域や店舗が好き  
 C. 地域や店舗をください
 
+**Answer:** A. 地域や店舗によって.
+
+**Feedback**
+- **A — によって:** means “depending on”; 地域や店舗によって signals that products or practices may vary by region or shop.
+- **B — が好き:** means “like”; it does not express variation.
+- **C — をください:** asks someone to give you something; it does not fit this explanatory phrase.
+
 **Answer:** A.
 
 ## Listen and experience
@@ -189,6 +210,14 @@ Imagine entering a konbini before a train journey. Choose a drink, a snack and a
 
 Convenience stores in Japan commonly sell food, drinks and everyday essentials, but stock and services differ by chain, branch and region. Some products are seasonal or region-specific. Staff may ask whether a meal should be heated or whether a bag is needed; listen carefully and answer simply. Do not assume every branch offers identical services.
 
+
+### Advanced natural expression — asking staff politely
+
+**こちら、温めていただくことはできますか。**  
+*Kochira, atatamete itadaku koto wa dekimasu ka?*  
+“Would it be possible to have this heated?”
+
+This is more formal and indirect than **温めてもらえますか**. At an ordinary convenience-store counter, the shorter request is usually clear and natural; the longer version is useful for recognising a more deferential register. Avoid treating extra formality as automatically better in every situation.
 ## Six-step JGT learning journey
 
 1. **Discover** the theme and original JGT material.
