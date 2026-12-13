@@ -96,7 +96,21 @@ The materials are almost finished. I’m checking the figures one last time.
 **2.** Which phrase describes being responsible for a project? A. プロジェクトを担当しています B. プロジェクトに乗ります C. プロジェクトを降ります  
 **3.** Which expression makes a polite request? A. ～ていただけますか B. ～そうです C. ～たことがあります
 
-**Answers:** 1—B, deadline. 2—A, 担当する means to be in charge of a task. 3—A, ～ていただけますか is a polite request pattern.
+**Answers and detailed feedback**
+
+**1. B — Deadline.** 締め切り（しめきり）is the deadline or closing time for submitting something. Colleague is 同僚（どうりょう）; meeting is 会議（かいぎ）.
+
+**2. A — プロジェクトを担当しています.** 担当する means to be responsible for or in charge of an area/task. 乗ります means to board/ride, and 降ります means to get off; neither expresses project responsibility.
+
+**3. A — ～ていただけますか.** This is a polite request pattern (“Could you…?”). ～そうです can express hearsay or appearance depending on form; ～たことがあります expresses past experience.
+
+### Advanced natural expression — checking shared understanding
+
+**こちらの理解で相違ないでしょうか。**  
+*Kochira no rikai de sōi nai deshō ka?*  
+“Would you confirm whether my understanding is correct?”
+
+This is a careful business expression for checking alignment. A less formal alternative is **この理解で合っていますか**. Use the register that fits the relationship and situation; avoid making every workplace exchange excessively formal.
 
 ## Cultural note
 
