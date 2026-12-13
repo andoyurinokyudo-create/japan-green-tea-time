@@ -3,82 +3,201 @@
 **Nomimono · 飲み物 · 飲む (nomu)**  
 **Category:** Food & Drink
 
-> Editorial draft for the JGT member programme. The theme and vocabulary are a starting point for review; this is not yet a replacement for the user's original source-page material or a published lesson.
+> Editorial working draft for the JGT member programme. This expanded lesson develops the Drinks theme while the original Google Sites page, its images and links remain to be checked and transferred. Do not treat this draft as a complete reproduction of the source page or as approved member-facing content.
 
 ## Discover
-Ordering drinks and describing flavour, temperature and tea culture.
+
+From asking for water in a café to talking about Japanese tea, this lesson helps learners order drinks, describe flavour and temperature, and explain what they like. The same theme is revisited at three levels, with more natural detail and nuance at each stage.
 
 ## Learning pathways
 
-### Beginner
-- Recognise the theme and use the core vocabulary in short, supported sentences.
-- Ask and answer one practical question using the model phrase.
-- **Speaking task:** Order a drink, specify hot or cold, and explain whether you prefer it sweet or unsweetened.
+### Beginner — Order a drink with confidence
 
-### Intermediate
-- Explain preferences, plans or experiences with a reason and one follow-up detail.
-- Combine two or more ideas using the grammar focus below.
-- **Speaking task:** Give a short explanation about drinks and respond to a follow-up question.
+**Can-do goal:** Order one drink politely and say whether you want it hot or cold.
 
-### Advanced
-- Discuss the theme with nuance, compare perspectives and qualify opinions.
-- Distinguish personal experience from general statements and support an explanation with an example.
-- **Speaking task:** Present a considered viewpoint about drinks, then respond naturally to a different opinion.
-
-## Vocabulary
+**Core vocabulary**
 
 | Japanese | Reading | English |
 |---|---|---|
-| 水 | みず / mizu | water |
-| お茶 | おちゃ / ocha | tea |
-| 緑茶 | りょくちゃ / ryokucha | green tea |
+| 水 | みず (mizu) | water |
+| お茶 | おちゃ (ocha) | tea |
+| 緑茶 | りょくちゃ (ryokucha) | green tea |
+| 麦茶 | むぎちゃ (mugicha) | roasted barley tea |
 | コーヒー | kōhī | coffee |
-| 甘い | あまい / amai | sweet |
-| 冷たい | つめたい / tsumetai | cold (to touch/drink) |
+| ジュース | jūsu | juice |
+| 温かい | あたたかい (atatakai) | warm |
+| 冷たい | つめたい (tsumetai) | cold |
+| 甘い | あまい (amai) | sweet |
 
-## Useful expression
+**Useful language**
 
-冷たいお茶をください。— Tsumetai ocha o kudasai. — A cold tea, please.
+- お水をください。— Omizu o kudasai. — Water, please.
+- 冷たいお茶をください。— Tsumetai ocha o kudasai. — A cold tea, please.
+- 温かい飲み物はありますか。— Atatakai nomimono wa arimasu ka? — Do you have any hot drinks?
+- コーヒーが好きです。— Kōhī ga suki desu. — I like coffee.
 
-## Grammar and communication focus
+**Grammar focus: ～をください and ～が好きです**
 
-Use ～をください for a polite request; use ～が好きです to express preferences.
+Use **[drink] をください** to make a simple, polite request. Use **[drink] が好きです** to say what you like.
+
+**Mini dialogue**
+
+A: いらっしゃいませ。  
+B: 温かい緑茶をください。  
+A: かしこまりました。
+
+A: Welcome.  
+B: A hot green tea, please.  
+A: Certainly.
+
+**Practice**
+
+1. Replace 緑茶 with 水, コーヒー or 麦茶.
+2. Change 温かい to 冷たい.
+3. Say one sentence about a drink you like.
+
+**Beginner check**
+
+Which expression means “A cold tea, please”?
+
+A. 冷たいお茶をください。  
+B. お茶が好きです。  
+C. 温かい水です。
+
+**Answer:** A. 冷たいお茶をください。
+
+### Intermediate — Explain preferences and compare drinks
+
+**Can-do goal:** Explain why you choose a drink and compare two options.
+
+**Build your vocabulary**
+
+| Japanese | Reading | English |
+|---|---|---|
+| ほうじ茶 | hōjicha | roasted green tea |
+| 玄米茶 | げんまいちゃ (genmaicha) | green tea blended with roasted rice |
+| 抹茶 | まっちゃ (matcha) | matcha / powdered green tea |
+| 無糖 | むとう (mutō) | unsweetened |
+| 香り | かおり (kaori) | aroma |
+| 苦い | にがい (nigai) | bitter |
+| さっぱりした | sappari shita | refreshing / light-tasting |
+| おかわり | okawari | a refill / another serving |
+
+**Useful language**
+
+- 緑茶はコーヒーよりすっきりした味だと思います。  
+  — Ryokucha wa kōhī yori sukkiri shita aji da to omoimasu.  
+  — I think green tea tastes lighter / more refreshing than coffee.
+- 甘くない飲み物が好きです。  
+  — Amakunai nomimono ga suki desu.  
+  — I like drinks that are not sweet.
+- 香りがいいので、ほうじ茶をよく飲みます。  
+  — Kaori ga ii node, hōjicha o yoku nomimasu.  
+  — I often drink hōjicha because it has a nice aroma.
+
+**Grammar focus**
+
+- **A は B より…** — A is more … than B.
+- **～ので** — because / since; gives a reason.
+- **～と思います** — I think that …
+
+**Practice**
+
+1. Compare two drinks using より.
+2. Give a reason for a preference using ので.
+3. Ask a partner what they usually drink and when.
+
+**Intermediate check**
+
+Complete the sentence: 香りがいい（　）、ほうじ茶をよく飲みます。
+
+A. ので  B. より  C. ください
+
+**Answer:** A. ので — it introduces the reason.
+
+### Advanced — Discuss Japanese tea and drinking culture
+
+**Can-do goal:** Describe differences between tea styles, explain a personal preference with qualification, and ask informed follow-up questions.
+
+**Extended vocabulary**
+
+| Japanese | Reading | English |
+|---|---|---|
+| 茶葉 | ちゃば (chaba) | tea leaves |
+| 茶道 | さどう (sadō) | Japanese tea ceremony / way of tea |
+| 急須 | きゅうす (kyūsu) | Japanese teapot |
+| 湯温 | ゆおん (yuon) | water temperature |
+| 蒸らす | むらす (murasu) | to steep |
+| 渋み | しぶみ (shibumi) | astringency |
+| 旨味 | うまみ (umami) | savoury depth / umami |
+| 産地 | さんち (sanchi) | place of origin / production region |
+
+**Useful language**
+
+- お茶は種類によって、適した湯温や蒸らす時間が異なります。  
+  — Ocha wa shurui ni yotte, tekishita yuon ya murasu jikan ga kotonarimasu.  
+  — The suitable water temperature and steeping time vary depending on the type of tea.
+- 私は、渋みよりも旨味を感じられるお茶が好みです。  
+  — Watashi wa, shibumi yori mo umami o kanjirareru ocha ga konomi desu.  
+  — I prefer tea in which I can taste umami rather than astringency.
+- 産地や製法によって風味が変わる点も、お茶のおもしろさだと思います。  
+  — Sanchi ya seihō ni yotte fūmi ga kawaru ten mo, ocha no omoshirosa da to omoimasu.  
+  — I think part of what makes tea interesting is how its flavour changes with its origin and production method.
+
+**Grammar and discussion focus**
+
+- **～によって** — depending on / according to.
+- **～一方で** — while / on the other hand; useful for balanced comparison.
+- **～に加えて** — in addition to.
+- Qualify a claim with **一般的には** (generally), **場合によっては** (depending on the situation), and **必ずしも～とは限りません** (not necessarily).
+
+**Discussion task**
+
+Prepare a one-minute recommendation for a visitor choosing a Japanese tea. Explain the difference between two options, describe the flavour you would expect, and ask about the visitor's preference. Avoid presenting one brewing method or flavour profile as universal: tea type, product and preparation all matter.
+
+**Advanced check**
+
+Which phrase most clearly means “depending on the type”?
+
+A. 種類によって  
+B. 種類が好きです  
+C. 種類をください
+
+**Answer:** A. 種類によって.
 
 ## Listen and experience
 
-Use the matching JGT podcast episode and any original audio or video supplied for this day. **Do not display a player or claim that a recording exists until the individual episode URL and media rights have been checked.** Learners can listen for the key vocabulary, note one natural expression and repeat the model phrase.
+Use the matching JGT podcast episode and any original audio or video supplied for this day once the exact episode URL and media rights have been verified. The learner's listening mission:
 
-## Practise
+1. Listen once for the overall topic.
+2. Listen again and note drink names or descriptions.
+3. Repeat one complete expression, copying rhythm and intonation.
+4. Record a short spoken answer: “What do you usually drink, and why?”
 
-Order a drink, specify hot or cold, and explain whether you prefer it sweet or unsweetened.
+**Media verification note:** Do not display an episode player or claim that a particular recording exists until its individual URL and rights have been checked.
 
-- **Beginner:** complete the model sentence and say it aloud.
-- **Intermediate:** add a reason, example or follow-up question.
-- **Advanced:** compare alternatives and explain a cultural or practical nuance.
+## Real-life challenge
 
-## Mini quiz
-
-Which word means green tea? A. コーヒー B. 緑茶 C. 水
-
-**Answer and explanation:** B — 緑茶 (ryokucha).
+Imagine visiting a Japanese café or ordering from a drinks counter. Choose a drink, specify hot or cold, ask one question about it, and explain your choice. For an advanced extension, recommend a tea to someone who normally drinks coffee.
 
 ## Cultural note
 
-Tea names, serving styles and sweetness vary. Ask what is available rather than assuming every tea is served unsweetened.
+Japanese drinks include a wide range of teas, such as sencha-style green tea, hōjicha, genmaicha, mugicha and matcha. These names do not all describe the same preparation: for example, matcha is powdered tea whisked into suspension, while many leaf teas are infused and then poured. Mugicha is made from roasted barley rather than tea leaves. Sweetness, serving temperature and preparation vary by product and setting, so learners should ask what is available instead of assuming every tea is served the same way.
 
-## Six-step lesson journey
+## Six-step JGT learning journey
 
-1. Discover the theme and original JGT material.
-2. Learn the level-appropriate vocabulary and grammar.
-3. Listen to the verified matching episode or supplied audio.
-4. Experience the real-life or cultural context.
-5. Practise through speaking, writing and scenario work.
-6. Complete the quiz and save progress.
+1. **Discover** the theme and the original JGT material.
+2. **Learn** level-appropriate vocabulary and grammar.
+3. **Listen** to the verified matching episode or supplied audio.
+4. **Experience** the real-life and cultural context.
+5. **Practise** through speaking, writing and scenario work.
+6. **Review** with the quiz and save progress.
 
 ## Content transfer checklist
 
-- [ ] Review and preserve the user's original page text, images and links.
-- [ ] Confirm the matching podcast episode and any individual media URLs.
+- [ ] Review and preserve the original Google Sites page text, images, links and recommendations.
+- [ ] Confirm the exact matching podcast episode and individual media URLs.
 - [ ] Add Yurino's original audio and verified native-speaker audio where supplied.
+- [ ] Check all cultural explanations and vocabulary against the user's original material.
 - [ ] Expand the quiz with listening, matching and scenario questions.
-- [ ] User review before member-facing publication.
+- [ ] Obtain user review before member-facing publication.
