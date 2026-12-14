@@ -354,7 +354,7 @@ export const interactiveLessons: Record<number, ThemeLesson> = {
     speaking:'Describe a summer activity you enjoy and explain how you prepare for the weather.',
     listening:'Use the assigned summer activity media. Listen for weather, activity and safety vocabulary.',
     extension:'Cross-link Yukiasobi only as a separate winter activity collection; do not mix summer and winter source assignments.',
-    media:[{url:'https://youtu.be/o5Z-DWwSrMY',label:'User-supplied Yuki video — seasonal cross-reference; verify episode placement'}]
+    media:[]
   },
   24: {
     day:24,outcome:'Describe a playful idea or design, explain its purpose and give a creative suggestion.',
@@ -414,7 +414,7 @@ export const interactiveLessons: Record<number, ThemeLesson> = {
     speaking:'Describe a healthy routine you find helpful and explain that routines differ between people.',
     listening:'Use the assigned Kenkou media. Identify routine, body condition and help-seeking expressions.',
     extension:'The supplied Kenkou video is a source-media reference. The lesson does not infer medical claims from a title or URL; factual health content must be checked before publication.',
-    media:[{url:'https://youtu.be/vNd-xdN7hQE',label:'User-supplied Kenkou video'}]
+    media:[{url:'https://youtu.be/vNd-xdN7hQE',label:'User-supplied Kenkou video'},{url:'https://youtu.be/vBmU5v2EyxM',label:'User-supplied Hot Limit video — Health & Fitness supplementary cross-reference'}]
   },
   28: {
     day:28,outcome:'Describe a sporting event, explain a rule and discuss Koshien using verified context.',
