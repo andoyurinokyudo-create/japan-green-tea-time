@@ -2,7 +2,7 @@
 
 import { revalidatePath } from 'next/cache';
 import { redirect } from 'next/navigation';
-import { createClient } from '../../lib/supabase/server';
+import { getJgtLearningAccess } from '../../lib/jgt/access';
 
 const levels = ['beginner', 'intermediate', 'advanced'] as const;
 
@@ -15,30 +15,11 @@ export async function toggleLessonProgress(formData: FormData) {
     redirect('/learn?error=That%20learning%20update%20was%20not%20valid.');
   }
 
-  const supabase = await createClient();
-  const { data: { user } } = await supabase.auth.getUser();
-  if (!user) redirect('/login?message=Please%20sign%20in%20again.');
-
-  const { data: profile } = await supabase
-    .from('profiles')
-    .select('membership_plan, membership_status')
-    .eq('id', user.id)
-    .maybeSingle();
-
-  if (profile?.membership_status !== 'active') {
-    redirect('/membership');
-  }
-
-  const plan = profile.membership_plan;
-  const allowedLevels = plan === 'complete' || plan === 'lifetime'
-    ? levels
-    : plan && levels.includes(plan as typeof levels[number])
-      ? [plan]
-      : [];
-
-  if (!allowedLevels.includes(learningLevel as typeof levels[number])) {
-    redirect('/learn?error=This%20level%20is%20not%20included%20in%20your%20membership.');
-  }
+  const access=await getJgtLearningAccess(learningLevel as typeof levels[number]);
+  const supabase=access.supabase;
+  const user=access.user;
+  if(!user) redirect('/login?message=Please%20sign%20in%20again.');
+  if(!access.allowed) redirect('/membership?message=This%20learning%20level%20is%20not%20included%20in%20your%20access.');
 
   const { data: existing, error: lookupError } = await supabase
     .from('lesson_progress')
