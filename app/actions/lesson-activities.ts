@@ -32,7 +32,7 @@ export async function saveDayOneQuizAttempt(input:{level:string;answers:number[]
   return {ok:true,message:'Your quiz result has been saved to your JGT learning record.'};
 }
 
-export async function saveDayOneVocabulary(input:{japanese:string;romaji:string;meaning:string}) {
+export async function saveDayOneVocabulary(input:{level:string;japanese:string;romaji:string;meaning:string}) {
   const allowed=new Map([
     ['うなぎ',['unagi','freshwater eel']],['蒲焼き',['kabayaki','grilled eel or fish with a sweet soy-based glaze']],
     ['かき氷',['kakigōri','shaved ice']],['焼き',['yaki','grilled / cooked over heat']],
@@ -40,7 +40,8 @@ export async function saveDayOneVocabulary(input:{japanese:string;romaji:string;
   ]);
   const expected=allowed.get(input.japanese);
   if(!expected||input.romaji!==expected[0]||input.meaning!==expected[1]) return {ok:false,message:'This vocabulary item could not be verified.'};
-  const auth=await authorisedLearner('beginner');
+  if(!levels.includes(input.level as Level)) return {ok:false,message:'Select a valid learning level.'};
+  const auth=await authorisedLearner(input.level as Level);
   if(auth.error||!auth.supabase||!auth.userId) return {ok:false,message:auth.error||'Please sign in again.'};
   const {error}=await auth.supabase.from('jgt_vocabulary_items').upsert({
     user_id:auth.userId,theme_day:1,japanese:input.japanese,romaji:input.romaji,meaning:input.meaning
