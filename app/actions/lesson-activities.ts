@@ -1,20 +1,15 @@
 'use server';
 
 import { revalidatePath } from 'next/cache';
-import { createClient } from '../../lib/supabase/server';
+import { getJgtLearningAccess } from '../../lib/jgt/access';
 
 const levels=['beginner','intermediate','advanced'] as const;
 type Level=typeof levels[number];
 
 async function authorisedLearner(level:Level) {
-  const supabase=await createClient();
-  const {data:{user}}=await supabase.auth.getUser();
-  if(!user) return {error:'Please sign in to save your learning.',supabase:null,userId:null};
-  const {data:profile}=await supabase.from('profiles').select('membership_plan,membership_status').eq('id',user.id).maybeSingle();
-  const plan=profile?.membership_plan;
-  const allowed=profile?.membership_status==='active'&&(plan==='complete'||plan==='lifetime'||plan===level);
-  if(!allowed) return {error:'This learning level is not included in your active membership.',supabase:null,userId:null};
-  return {error:null,supabase,userId:user.id};
+  const access=await getJgtLearningAccess(level);
+  if(!access.user||!access.allowed) return {error:'Please sign in with an account that has access to this learning level.',supabase:null,userId:null};
+  return {error:null,supabase:access.supabase,userId:access.user.id};
 }
 
 export async function saveDayOneQuizAttempt(input:{level:string;answers:number[];score:number}) {
