@@ -1,5 +1,5 @@
 # JGT 28-Episode Learning Activity Blueprint
-Status: private supplementary implementation content on `jgt-learning-engine-pilot`. The canonical episode titles below follow `data/site.ts`; do not rename or replace original lesson stories. The blueprints are activity specifications, not claims that interactive UI or media transcripts are already implemented.
+Status: private supplementary implementation content on `jgt-learning-engine-pilot`. The canonical episode titles below follow `data/site.ts`; do not rename or replace original lesson stories. Day 1 uses its dedicated interactive lesson; Days 2–28 now have data-driven interactive lesson pages in `app/learn/[day]` backed by `data/interactive-lessons.ts`. These are draft lesson builds, not a claim that all original source pages have been fully transcribed or that all podcast/video transcripts and timestamps have been verified.
 
 ## Shared lesson pattern
 Every episode uses the same reusable sequence:
