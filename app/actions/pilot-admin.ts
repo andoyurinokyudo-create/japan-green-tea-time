@@ -20,6 +20,10 @@ export async function assignPilotPlace(formData:FormData) {
   if(appError||!application) redirect('/pilot/admin?error=Application%20not%20found.');
   const {data:profile,error:profileError}=await supabase.from('profiles').select('id').ilike('email',application.email).maybeSingle();
   if(profileError||!profile) redirect('/pilot/admin?error=The%20applicant%20must%20create%20and%20confirm%20a%20JGT%20account%20before%20access%20can%20be%20assigned.');
+  const waveCapacity=wave===1?20:wave===2?30:50;
+  const {data:wavePlaces,error:waveError}=await supabase.from('jgt_pilot_entitlements').select('id').eq('cohort_wave',wave).is('revoked_at',null).gt('ends_at',new Date().toISOString());
+  if(waveError) redirect('/pilot/admin?error=Wave%20capacity%20could%20not%20be%20checked.');
+  if((wavePlaces||[]).length>=waveCapacity) redirect('/pilot/admin?error=This%20invitation%20wave%20has%20reached%20its%20place%20limit.');
   const starts=new Date();
   const ends=new Date(starts.getTime()+30*24*60*60*1000);
   const {error:grantError}=await supabase.from('jgt_pilot_entitlements').upsert({
