@@ -1,10 +1,10 @@
 import { redirect } from 'next/navigation';
 import { Layout, PageHead } from '../../../components/Site';
 import { createClient } from '../../../lib/supabase/server';
-import { assignPilotPlace, revokePilotPlace } from '../../actions/pilot-admin';
+import { assignPilotPlace, revokePilotPlace, deletePilotApplication } from '../../actions/pilot-admin';
 import '../pilot.css';
 
-export default async function PilotAdminPage({searchParams}:{searchParams:Promise<{error?:string;assigned?:string;revoked?:string}>}) {
+export default async function PilotAdminPage({searchParams}:{searchParams:Promise<{error?:string;assigned?:string;revoked?:string;deleted?:string}>}) {
   const params=await searchParams;
   const supabase=await createClient();
   const {data:{user}}=await supabase.auth.getUser();
@@ -22,13 +22,13 @@ export default async function PilotAdminPage({searchParams}:{searchParams:Promis
     <PageHead eyebrow="JGT · Private administration" title="Founding Students." description="Review applications and allocate or revoke 30-day pilot access. This page is restricted to JGT administrators." />
     {params.error&&<p className="member-alert" role="alert">{params.error}</p>}
     {params.assigned&&<p className="member-success" role="status">Pilot access assigned.</p>}
-    {params.revoked&&<p className="member-success" role="status">Pilot access revoked.</p>}
+    {params.revoked&&<p className="member-success" role="status">Pilot access revoked.</p>}{params.deleted&&<p className="member-success" role="status">Application record deleted.</p>}
     <section className="pilot-admin-metrics"><article><strong>{applications?.length||0}</strong><span>Applications</span></article><article><strong>{lessonOpens||0}</strong><span>Lesson opens</span></article><article><strong>{quizSubmissions||0}</strong><span>Quiz submissions</span></article><article><strong>{completions||0}</strong><span>Lesson completions</span></article><article><strong>{feedbackCount||0}</strong><span>Feedback responses</span></article></section>
     <section className="member-panel"><h2>Wave capacity</h2><div className="pilot-admin-waves">{waveCounts.map((count,index)=><div key={index}><strong>{count}/{[20,30,50][index]}</strong><span>Wave {index+1}</span></div>)}</div></section>
     <section className="member-panel">
       <h2>Applications · {applications?.length||0}</h2>
       <p className="pilot-small">Assign access only after the applicant has created and confirmed a JGT account. Each allocation runs for 30 days from the time it is assigned.</p>
-      <div className="pilot-admin-list">{(applications||[]).map(app=><article key={app.id}><div><strong>{app.name}</strong><span>{app.email} · {app.level} · {app.status}</span><small>{new Date(app.created_at).toLocaleDateString('en-GB')}</small></div>{app.status==='applied'?<form action={assignPilotPlace}><input type="hidden" name="application_id" value={app.id}/><select name="wave" defaultValue="1" aria-label={'Wave for '+app.name}><option value="1">Wave 1 · 20</option><option value="2">Wave 2 · 30</option><option value="3">Wave 3 · 50</option></select><button className="member-submit" type="submit">Grant 30 days</button></form>:<span className="pilot-small">Processed</span>}</article>)}</div>
+      <div className="pilot-admin-list">{(applications||[]).map(app=><article key={app.id}><div><strong>{app.name}</strong><span>{app.email} · {app.level} · {app.status}</span><small>{new Date(app.created_at).toLocaleDateString('en-GB')}</small></div><div className="pilot-admin-actions">{app.status==='applied'?<form action={assignPilotPlace}><input type="hidden" name="application_id" value={app.id}/><select name="wave" defaultValue="1" aria-label={'Wave for '+app.name}><option value="1">Wave 1 · 20</option><option value="2">Wave 2 · 30</option><option value="3">Wave 3 · 50</option></select><button className="member-submit" type="submit">Grant 30 days</button></form>:<span className="pilot-small">Processed</span>}<form action={deletePilotApplication}><input type="hidden" name="application_id" value={app.id}/><button type="submit" className="member-text-button">Delete record</button></form></div></article>)}</div>
     </section>
     <section className="member-panel">
       <h2>Current pilot access · {entitlements?.filter(e=>!e.revoked_at&&new Date(e.ends_at)>new Date()).length||0} active</h2>
