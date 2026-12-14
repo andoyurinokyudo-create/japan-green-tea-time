@@ -22,6 +22,20 @@ export default async function LearnPage({ searchParams }: { searchParams: Promis
 
   const active = profile?.membership_status === 'active';
   const plan = profile?.membership_plan;
+  const {data:pilot}=!active?await supabase.from('jgt_pilot_entitlements').select('ends_at').eq('user_id',user.id).is('revoked_at',null).lte('starts_at',new Date().toISOString()).gt('ends_at',new Date().toISOString()).maybeSingle():{data:null};
+
+  if (!active && pilot) {
+    return <Layout><main className="member-page">
+      <PageHead eyebrow="Founding Students · Your pilot" title="Your JGT pilot lessons." description="Your complimentary access includes the selected interactive pilot lessons. More of the 28-day learning engine will be released as it is tested." />
+      <section className="member-panel">
+        <span className="member-kicker">30-DAY FOUNDING STUDENT ACCESS</span>
+        <h2>Day 1 · Tabemono — Food</h2>
+        <p>Explore the first interactive lesson at Beginner, Intermediate or Advanced level. Your access ends automatically on {new Date(pilot.ends_at).toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'})}. No payment is taken.</p>
+        <p><Link className="member-submit member-link-button" href="/learn/1">Open Day 1 lesson</Link></p>
+        <p><Link className="member-inline-link" href="/pilot/feedback">Share feedback with JGT →</Link></p>
+      </section>
+    </main></Layout>;
+  }
 
   if (!active) {
     return <Layout><main className="member-page">
