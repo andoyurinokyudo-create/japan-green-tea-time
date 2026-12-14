@@ -96,3 +96,27 @@ drop policy if exists "JGT administrators review pilot feedback" on public.jgt_p
 create policy "JGT administrators review pilot feedback"
   on public.jgt_pilot_feedback for select to authenticated
   using ((auth.jwt() -> 'app_metadata' ->> 'role') = 'jgt_admin');
+
+
+-- Return only the matching profile UUID to a trusted pilot administrator.
+-- Avoid granting broad administrator SELECT access to the profiles table.
+create or replace function public.jgt_find_profile_id_by_email(target_email text)
+returns uuid
+language plpgsql
+security definer
+set search_path = public, pg_temp
+as $$
+begin
+  if (auth.jwt() -> 'app_metadata' ->> 'role') is distinct from 'jgt_admin' then
+    raise exception 'JGT administrator access required';
+  end if;
+  return (
+    select p.id
+    from public.profiles p
+    where lower(p.email) = lower(target_email)
+    limit 1
+  );
+end;
+$$;
+revoke all on function public.jgt_find_profile_id_by_email(text) from public, anon;
+grant execute on function public.jgt_find_profile_id_by_email(text) to authenticated;
