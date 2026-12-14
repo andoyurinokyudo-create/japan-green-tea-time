@@ -16,3 +16,13 @@ export async function getJgtLearningAccess(level:JGTLevel) {
   const trialAllowed=Boolean(trial?.allowed_levels?.includes(level));
   return {supabase,user,allowed:trialAllowed,accessType:trialAllowed?'pilot' as const:'none' as const,endsAt:trialAllowed?trial!.ends_at:null};
 }
+
+
+export async function getAnyJgtLearningAccess() {
+  for(const level of JGT_LEVELS) {
+    const access=await getJgtLearningAccess(level);
+    if(access.user&&access.allowed) return access;
+    if(access.user&&access.accessType==='pilot') return access;
+  }
+  return getJgtLearningAccess('beginner');
+}
