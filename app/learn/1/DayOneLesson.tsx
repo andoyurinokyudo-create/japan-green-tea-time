@@ -1,6 +1,7 @@
 'use client';
 
 import { useMemo, useState } from 'react';
+import { saveDayOneQuizAttempt, saveDayOneVocabulary } from '../../actions/lesson-activities';
 
 type Level = 'beginner' | 'intermediate' | 'advanced';
 
@@ -48,6 +49,9 @@ export default function DayOneLesson({level}:{level:Level}) {
   const [answers,setAnswers]=useState<Record<number,number>>({});
   const [scenario,setScenario]=useState(0);
   const [showResults,setShowResults]=useState(false);
+  const [savingQuiz,setSavingQuiz]=useState(false);
+  const [saveMessage,setSaveMessage]=useState('');
+  const [savedWords,setSavedWords]=useState<string[]>([]);
   const questions=quizzes[level];
   const score=useMemo(()=>questions.filter((q,i)=>answers[i]===q.answer).length,[answers,questions]);
   const speak=(text:string)=> {
@@ -76,7 +80,7 @@ export default function DayOneLesson({level}:{level:Level}) {
     <section className="dayone-section">
       <div className="eyebrow">02 · LEARN</div><h2>Read the menu.</h2>
       <p>Tap the speaker to hear each Japanese word. Speech uses your device’s available Japanese voice, if installed.</p>
-      <div className="dayone-vocab">{menu.map(([jp,romaji,meaning])=><article key={jp}><div><strong>{jp}</strong><span>{romaji}</span><p>{meaning}</p></div><button type="button" onClick={()=>speak(jp)} aria-label={'Hear '+jp}>▶ Listen</button></article>)}</div>
+      <div className="dayone-vocab">{menu.map(([jp,romaji,meaning])=><article key={jp}><div><strong>{jp}</strong><span>{romaji}</span><p>{meaning}</p></div><div className="dayone-vocab-actions"><button type="button" onClick={()=>speak(jp)} aria-label={'Hear '+jp}>▶ Listen</button><button type="button" disabled={savedWords.includes(jp)} onClick={async()=>{const result=await saveDayOneVocabulary({level,japanese:jp,romaji,meaning});setSaveMessage(result.message);if(result.ok)setSavedWords(words=>[...words,jp]);}}>{savedWords.includes(jp)?'Saved ✓':'＋ Vocabulary'}</button></div></article>)}</div>
       {level!=='beginner'&&<div className="dayone-note"><strong>Language focus</strong><p>{level==='intermediate'?'Use ～のが好きです to talk about activities: 料理を作るのが好きです。 (I like cooking). Ask about ingredients with これは何が入っていますか。':'Add nuance with ～より, ～そうです and ～によって. Example: 地域によって味付けが違います。 Food culture and seasoning differ by region.'}</p></div>}
     </section>
 
@@ -104,7 +108,8 @@ export default function DayOneLesson({level}:{level:Level}) {
     <section className="dayone-section dayone-quiz">
       <div className="eyebrow">06 · CHALLENGE</div><h2>Food culture quiz.</h2><p>Choose one answer for each question. You can change your answers before checking.</p>
       {questions.map((q,i)=><fieldset key={q.q}><legend>{i+1}. {q.q}</legend>{q.choices.map((choice,j)=><label key={choice}><input type="radio" name={'q'+i} checked={answers[i]===j} onChange={()=>{setAnswers(a=>({...a,[i]:j}));setShowResults(false)}} />{choice}</label>)}{showResults&&<div className={answers[i]===q.answer?'correct':'incorrect'}>{answers[i]===q.answer?'Correct. ':'Not quite. '}{q.why}</div>}</fieldset>)}
-      <button className="dayone-check" type="button" disabled={Object.keys(answers).length!==questions.length} onClick={()=>setShowResults(true)}>Check my answers</button>
+      <button className="dayone-check" type="button" disabled={Object.keys(answers).length!==questions.length||savingQuiz} onClick={async()=>{setShowResults(true);setSavingQuiz(true);setSaveMessage('');const result=await saveDayOneQuizAttempt({level,answers:questions.map((_,i)=>answers[i]),score});setSaveMessage(result.message);setSavingQuiz(false);}}> {savingQuiz?'Saving…':'Check answers & save result'}</button>
+      {saveMessage&&<p className="dayone-save-message" role="status">{saveMessage}</p>}
       {showResults&&<p className="dayone-score" role="status">You scored {score} out of {questions.length}. {score===questions.length?'Excellent work!':'Review the explanations and give it another try.'}</p>}
     </section>
   </div>;
