@@ -30,3 +30,16 @@ create policy "Public may submit pilot applications"
   );
 -- No public SELECT, UPDATE, or DELETE policy: applications remain private.
 -- JGT administrators must review/manage applications through a trusted admin environment.
+
+
+-- Restricted administrator review. Assign role only through trusted Supabase Auth app_metadata.
+grant select, update on public.jgt_pilot_applications to authenticated;
+drop policy if exists "JGT administrators review applications" on public.jgt_pilot_applications;
+create policy "JGT administrators review applications"
+  on public.jgt_pilot_applications for select to authenticated
+  using ((auth.jwt() -> 'app_metadata' ->> 'role') = 'jgt_admin');
+drop policy if exists "JGT administrators update applications" on public.jgt_pilot_applications;
+create policy "JGT administrators update applications"
+  on public.jgt_pilot_applications for update to authenticated
+  using ((auth.jwt() -> 'app_metadata' ->> 'role') = 'jgt_admin')
+  with check ((auth.jwt() -> 'app_metadata' ->> 'role') = 'jgt_admin');
