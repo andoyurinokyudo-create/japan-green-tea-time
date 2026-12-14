@@ -16,6 +16,7 @@ export default async function DayOnePage({searchParams}:{searchParams:Promise<{l
   const access=await getJgtLearningAccess(requested);
   if(!access.user) redirect('/login?message=Sign%20in%20to%20access%20your%20member%20lesson.');
   if(!access.allowed) redirect('/membership?message=This%20learning%20level%20is%20not%20included%20in%20your%20access.');
+  if(access.accessType==='pilot') await access.supabase.from('jgt_learning_events').insert({user_id:access.user.id,theme_day:1,event_type:'lesson_opened',event_data:{learning_level:requested}});
   const {data:progress}=await access.supabase.from('lesson_progress').select('completed').eq('user_id',access.user.id).eq('theme_day',1).eq('learning_level',requested).maybeSingle();
   return <Layout><main className="member-page dayone-page">
     <PageHead eyebrow={access.accessType === "pilot" ? "Founding Students · Day 1 of 28" : "Your JGT member lesson · Day 1 of 28"} title="Tabemono — Food." description="Discover Japanese food through language, listening, culture and real-life restaurant situations." />
