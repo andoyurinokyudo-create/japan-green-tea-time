@@ -41,7 +41,7 @@ export async function saveDayOneVocabulary(input:{level:string;japanese:string;r
   const auth=await authorisedLearner(input.level as Level);
   if(auth.error||!auth.supabase||!auth.userId) return {ok:false,message:auth.error||'Please sign in again.'};
   const {error}=await auth.supabase.from('jgt_vocabulary_items').upsert({
-    user_id:auth.userId,theme_day:1,japanese:input.japanese,romaji:input.romaji,meaning:input.meaning
+    user_id:auth.userId,theme_day:1,japanese:input.japanese,romaji:input.romaji,meaning:input.meaning,updated_at:new Date().toISOString()
   },{onConflict:'user_id,japanese,meaning'});
   if(error) return {ok:false,message:'Vocabulary could not be saved yet.'};
   revalidatePath('/dashboard');
