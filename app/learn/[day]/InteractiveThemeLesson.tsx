@@ -17,6 +17,11 @@ export default function InteractiveThemeLesson({ lesson, level }: { lesson: Them
     utterance.rate = 0.88;
     window.speechSynthesis.speak(utterance);
   };
+  const levelChallenge = level === 'beginner'
+    ? 'Use at least three vocabulary items with the readings visible. Build three short sentences, then say the roleplay aloud once.'
+    : level === 'intermediate'
+      ? 'Complete the roleplay without reading every line. Add a reason, comparison or follow-up question and connect two ideas with a natural conjunction.'
+      : 'Rework the roleplay for a different relationship or setting. Explain one register choice, one cultural qualification and one alternative way to express the same idea.';
   const guidance = level === 'beginner'
     ? 'Use the readings and romaji as support. Try saying each phrase aloud before checking the translation.'
     : level === 'intermediate'
@@ -61,6 +66,7 @@ export default function InteractiveThemeLesson({ lesson, level }: { lesson: Them
         <small>{line.speaker}</small><div><strong lang="ja">{line.jp}</strong><p>{line.en}</p></div><button type="button" onClick={() => speak(line.jp)} aria-label={'Listen to '+line.jp}>▶</button>
       </article>)}</div>
       <div className="dayone-note"><strong>Speaking challenge</strong><p>{lesson.speaking}</p></div>
+      <div className="dayone-note"><strong>{level.charAt(0).toUpperCase()+level.slice(1)} performance task</strong><p>{levelChallenge}</p></div>
     </section>
 
     <section className="dayone-section">
