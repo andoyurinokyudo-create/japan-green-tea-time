@@ -20,7 +20,7 @@ begin
   if (auth.jwt() -> 'app_metadata' ->> 'role') is distinct from 'jgt_admin' then
     raise exception 'JGT administrator access required';
   end if;
-  if p_wave not in (1,2,3) then
+  if p_wave is null or p_wave not in (1,2,3) then
     raise exception 'Invalid invitation wave';
   end if;
 
