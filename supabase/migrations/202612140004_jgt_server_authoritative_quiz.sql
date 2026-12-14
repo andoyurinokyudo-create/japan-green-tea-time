@@ -21,6 +21,8 @@ declare
   v_score integer := 0;
   v_index integer;
   v_attempt_id uuid;
+  v_has_paid_access boolean := false;
+  v_has_pilot_access boolean := false;
 begin
   if v_user_id is null then
     raise exception 'Authentication required';
@@ -32,6 +34,26 @@ begin
      or cardinality(p_answers) <> 3
      or exists (select 1 from unnest(p_answers) a where a < 0 or a > 2) then
     raise exception 'Invalid quiz submission';
+  end if;
+
+  select exists (
+    select 1 from public.profiles p
+    where p.id = v_user_id
+      and p.membership_status = 'active'
+      and (p.membership_plan in ('complete','lifetime') or p.membership_plan = p_level)
+  ) into v_has_paid_access;
+
+  select exists (
+    select 1 from public.jgt_pilot_entitlements e
+    where e.user_id = v_user_id
+      and e.revoked_at is null
+      and e.starts_at <= now()
+      and e.ends_at > now()
+      and p_level = any(e.allowed_levels)
+  ) into v_has_pilot_access;
+
+  if not v_has_paid_access and not v_has_pilot_access then
+    raise exception 'Active JGT learning access required';
   end if;
 
   v_key := case p_level
