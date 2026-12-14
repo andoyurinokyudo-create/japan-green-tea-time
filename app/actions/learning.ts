@@ -39,6 +39,7 @@ export async function toggleLessonProgress(formData: FormData) {
     redirect('/learn?error=Your%20progress%20could%20not%20be%20saved.%20Please%20try%20again.');
   }
 
+  if(access.accessType==='pilot') await supabase.from('jgt_learning_events').insert({user_id:user.id,theme_day:themeDay,event_type:completed?'lesson_completed':'activity_completed',event_data:{learning_level:learningLevel}});
   revalidatePath('/learn');
   revalidatePath('/dashboard');
   revalidatePath(`/learn/${themeDay}`);
