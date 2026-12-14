@@ -54,7 +54,7 @@ export const interactiveLessons: Record<number, ThemeLesson> = {
     speaking:'Explain what you usually eat for breakfast and whether you prefer bread, rice or something else.',
     listening:'Listen to the original Day 3 Asagohan to Pan podcast assignment. Catch food words, preparation words and one statement about breakfast habits.',
     extension:'Compare the sound and meaning of 朝ごはん, 朝食 and モーニング. The last can refer to a café breakfast set in some contexts.',
-    media:[{url:'https://youtu.be/6nmSwws8n1Y?si=jFyRs2F6Nz56Ulsl',label:'Day 3 — Breakfast & Bread video 1'},{url:'https://youtu.be/s1fev59gjgY?si=BB4DWtNtOPIig1wR',label:'Day 3 — Breakfast & Bread video 2'},{url:'https://youtu.be/mY_6pzGXUJE?si=ApL0Nrx-mHdHc_dl',label:'Day 3 — Breakfast & Bread video 3'}]
+    media:[{url:'https://youtu.be/6nmSwws8n1Y?si=jFyRs2F6Nz56Ulsl',label:'Day 3 — Breakfast & Bread video 1'},{url:'https://youtu.be/s1fev59gjgY?si=BB4DWtNtOPIig1wR',label:'Day 3 — Breakfast & Bread video 2'},{url:'https://youtu.be/mY_6pzGXUJE?si=ApL0Nrx-mHdHc_dl',label:'Day 3 — Breakfast & Bread video 3'},{url:'https://www.spreaker.com/show/japan-green-tea-time--7078992',label:'JGT Spreaker show — select the Asagohan to Pan episode'}]
   },
   4: {
     day:4,outcome:'Find a product, ask about ingredients and complete a convenience-store purchase.',
@@ -99,7 +99,7 @@ export const interactiveLessons: Record<number, ThemeLesson> = {
     speaking:'Introduce one place in Tohoku and explain what interests you about it.',
     listening:'Listen to the assigned Tohoku video/audio. Record place names, transport words and one detail about the landscape.',
     extension:'Add a source check: identify which facts come from the original JGT page and which are your own impressions.',
-    media:[]
+    media:[{url:'https://www.spreaker.com/show/japan-green-tea-time--7078992',label:'JGT Spreaker show — select the Tohoku episode'},{url:'https://www.spreaker.com/show/japan-green-tea-time--7078992',label:'JGT Spreaker show — select the Tourism / Ryokousuru episode'}]
   },
   7: {
     day:7,outcome:'Explain a Mount Fuji visit plan and understand practical safety language.',
