@@ -4,3 +4,5 @@
 .pilot-admin-metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:10px;margin:18px 0}.pilot-admin-metrics article,.pilot-admin-waves>div{padding:16px;border:1px solid var(--line);background:#faf8f2;display:flex;flex-direction:column;gap:5px}.pilot-admin-metrics strong,.pilot-admin-waves strong{font:500 28px 'Playfair Display',serif}.pilot-admin-metrics span,.pilot-admin-waves span{font-size:11px;color:var(--muted)}.pilot-admin-waves{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:12px}
 
 .pilot-admin-actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.pilot-admin-actions form{display:flex;align-items:center;gap:8px}
+
+.pilot-feedback-list{display:grid;gap:12px;margin-top:16px}.pilot-feedback-list article{padding:16px;border:1px solid var(--line);border-radius:12px;background:#faf8f2}.pilot-feedback-list article p{font-size:13px;line-height:1.65}.pilot-feedback-meta{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}.pilot-feedback-meta span{font-size:11px;color:var(--muted)}
