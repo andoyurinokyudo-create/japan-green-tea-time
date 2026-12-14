@@ -144,7 +144,7 @@ export const interactiveLessons: Record<number, ThemeLesson> = {
     speaking:'Explain one kanji word you recently learned, including its reading, meaning and an example.',
     listening:'Listen to the assigned Kanji media. Note spoken words and then confirm their written form from the lesson source.',
     extension:'Create a word family rather than a single-character list: target kanji, two compounds, readings and one original sentence.',
-    media:[]
+    media:[{url:'https://sites.google.com/view/moomiju?usp=sharing',label:'Original JGT Kanji source page'}]
   },
   10: {
     day:10,outcome:'Choose polite expressions appropriate to the relationship, setting and purpose.',
@@ -159,7 +159,7 @@ export const interactiveLessons: Record<number, ThemeLesson> = {
     speaking:'Explain how you would speak differently to a close friend, a shop assistant and a senior colleague.',
     listening:'Use the assigned Reigi media. Listen for apologies, requests, thanks and changes in formality.',
     extension:'Connect to Day 13 Kaisha: practise polite workplace messages without assuming every company uses identical language.',
-    media:[]
+    media:[{url:'https://sites.google.com/view/yuririyiuiui/musica-2/culture/polite?authuser=0',label:'Original JGT Reigi / Manners source page'}]
   },
   11: {
     day:11,outcome:'Identify the setup, misdirection and punchline in a comedy exchange and explain why context matters.',
@@ -174,7 +174,7 @@ export const interactiveLessons: Record<number, ThemeLesson> = {
     speaking:'Describe the difference between setup and punchline using an example from the assigned media.',
     listening:'Watch the assigned Owarai material more than once. First identify who speaks; next note the pause, surprise or repeated phrase. Do not invent a transcript.',
     extension:'Cross-link the theatre material as a separate performance context. Comedy and theatre overlap in places but are not interchangeable categories.',
-    media:[{url:'https://youtu.be/H0yHKc3LdAE?si=vWayXucVYJAgDUtr',label:'Owarai segment shared with Day 8 — Kansai'},{url:'https://sites.google.com/view/kolpoooo/east-west-japan',label:'Original JGT Kansai / Owarai cultural source page shared with Day 8'}]
+    media:[{url:'https://youtu.be/H0yHKc3LdAE?si=vWayXucVYJAgDUtr',label:'Owarai segment shared with Day 8 — Kansai'},{url:'https://sites.google.com/view/kolpoooo/east-west-japan',label:'Original JGT Kansai / Owarai cultural source page shared with Day 8'},{url:'https://sites.google.com/view/waraihu?usp=sharing',label:'Original JGT Owarai / Japanese Comedy source page'}]
   },
   12: {
     day:12,outcome:'Read basic rail information, plan a journey and ask for assistance at a station.',
