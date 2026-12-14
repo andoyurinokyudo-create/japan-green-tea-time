@@ -1,0 +1,86 @@
+'use client';
+
+import { useMemo, useState } from 'react';
+import type { LessonLevel, ThemeLesson } from '../../../data/interactive-lessons';
+
+export default function InteractiveThemeLesson({ lesson, level }: { lesson: ThemeLesson; level: LessonLevel }) {
+  const [answers, setAnswers] = useState<Record<number, number>>({});
+  const [checked, setChecked] = useState(false);
+  const [writing, setWriting] = useState('');
+  const questions = lesson.questions[level];
+  const score = useMemo(() => questions.filter((item, index) => answers[index] === item.answer).length, [answers, questions]);
+  const speak = (value: string) => {
+    if (typeof window === 'undefined' || !('speechSynthesis' in window)) return;
+    window.speechSynthesis.cancel();
+    const utterance = new SpeechSynthesisUtterance(value);
+    utterance.lang = 'ja-JP';
+    utterance.rate = 0.88;
+    window.speechSynthesis.speak(utterance);
+  };
+  const guidance = level === 'beginner'
+    ? 'Use the readings and romaji as support. Try saying each phrase aloud before checking the translation.'
+    : level === 'intermediate'
+      ? 'Try to answer in full sentences. Add a reason, comparison or follow-up question where appropriate.'
+      : 'Work independently, explain nuance and qualify interpretations. A longer answer is not automatically a better answer.';
+  return <div className="dayone">
+    <section className="dayone-hero">
+      <div className="eyebrow">DAY {String(lesson.day).padStart(2,'0')} · JGT INTERACTIVE LESSON</div>
+      <p className="dayone-kanji">{lesson.day === 8 ? '関西' : lesson.day === 15 ? '温泉' : lesson.day === 27 ? '健康' : lesson.day === 28 ? 'スポーツ' : ''}</p>
+      <h2>{lesson.outcome}</h2>
+      <p>{guidance}</p>
+      <div className="dayone-meta">{level.charAt(0).toUpperCase()+level.slice(1)} pathway · 28-day programme</div>
+    </section>
+
+    <section className="dayone-section">
+      <div className="eyebrow">01 · DISCOVER THE THEME</div><h2>The story behind the subject.</h2>
+      <p>{lesson.story}</p>
+      <div className="dayone-note"><strong>Cultural context</strong><p>{lesson.culture}</p></div>
+      <div className="dayone-note"><strong>A detail to notice</strong><p>{lesson.niche}</p></div>
+    </section>
+
+    <section className="dayone-section">
+      <div className="eyebrow">02 · LEARN THE LANGUAGE</div><h2>Vocabulary notebook.</h2>
+      <p>Listen to the Japanese pronunciation using your device’s available Japanese speech voice. This is text-to-speech, not a recording of Yurino or a native speaker.</p>
+      <div className="dayone-vocab">{lesson.vocabulary.map((word) => <article key={word.jp}>
+        <div><strong lang="ja">{word.jp}</strong><span>{word.reading} · {word.romaji}</span><p>{word.meaning}</p></div>
+        <div className="dayone-vocab-actions"><button type="button" onClick={() => speak(word.jp)}>▶ Listen</button></div>
+      </article>)}</div>
+      <div className="dayone-note"><strong>Grammar focus · {lesson.grammar.pattern}</strong><p>{lesson.grammar.explanation}</p><p lang="ja"><strong>{lesson.grammar.example}</strong></p><p>{lesson.grammar.translation}</p><button type="button" onClick={() => speak(lesson.grammar.example)}>▶ Hear the example</button></div>
+    </section>
+
+    <section className="dayone-section">
+      <div className="eyebrow">03 · LISTEN AND NOTICE</div><h2>Listen for meaning.</h2>
+      <p>{lesson.listening}</p>
+      <ul className="dayone-etiquette"><li>Write down three words you recognise.</li><li>Note one phrase that communicates a request, opinion or action.</li><li>Explain what you understood without inventing words that were not in the recording.</li></ul>
+      {lesson.media.length > 0 && <div className="dayone-media"><h3>Original JGT media references</h3>{lesson.media.map((item) => <p key={item.url}><a href={item.url} target="_blank" rel="noreferrer">{item.label} ↗</a></p>)}</div>}
+    </section>
+
+    <section className="dayone-section">
+      <div className="eyebrow">04 · PRACTISE IN CONTEXT</div><h2>{lesson.roleplay.situation}</h2>
+      <div className="dayone-dialogue">{lesson.roleplay.lines.map((line,index) => <article key={index}>
+        <small>{line.speaker}</small><div><strong lang="ja">{line.jp}</strong><p>{line.en}</p></div><button type="button" onClick={() => speak(line.jp)} aria-label={'Listen to '+line.jp}>▶</button>
+      </article>)}</div>
+      <div className="dayone-note"><strong>Speaking challenge</strong><p>{lesson.speaking}</p></div>
+    </section>
+
+    <section className="dayone-section">
+      <div className="eyebrow">05 · CREATE YOUR OWN RESPONSE</div><h2>Writing studio.</h2>
+      <p>{lesson.writing}</p>
+      <textarea value={writing} onChange={(event) => setWriting(event.target.value)} rows={5} maxLength={2000} placeholder="Write your Japanese response here…" style={{width:'100%',padding:'1rem',border:'1px solid var(--line,#d8ddd3)',borderRadius:12,font:'inherit',lineHeight:1.6}} />
+      <p className="dayone-save-message">{writing.trim().length} characters · Your draft stays in this page and is not submitted or saved to your account.</p>
+      <div className="dayone-note"><strong>Extension · go deeper</strong><p>{lesson.extension}</p></div>
+    </section>
+
+    <section className="dayone-section dayone-quiz">
+      <div className="eyebrow">06 · CHECK YOUR UNDERSTANDING</div><h2>Knowledge check.</h2>
+      <p>Choose one answer for each question. You can change your choices before checking. Each answer includes an explanation.</p>
+      {questions.map((item,index) => <fieldset key={item.prompt}>
+        <legend>{index+1}. {item.prompt}</legend>
+        {item.choices.map((choice,choiceIndex) => <label key={choice}><input type="radio" name={'lesson-q-'+index} checked={answers[index]===choiceIndex} onChange={() => {setAnswers(current=>({...current,[index]:choiceIndex}));setChecked(false);}} />{choice}</label>)}
+        {checked && <div className={answers[index]===item.answer?'correct':'incorrect'}>{answers[index]===item.answer?'Correct. ':'Not quite. '}{item.explanation}</div>}
+      </fieldset>)}
+      <button className="dayone-check" type="button" disabled={Object.keys(answers).length!==questions.length} onClick={() => setChecked(true)}>Check answers</button>
+      {checked && <p className="dayone-score" role="status">You scored {score} out of {questions.length}. {score===questions.length?'Excellent work!':'Read the explanations, review the vocabulary and try again.'} This is an on-page practice score, not a saved or certified assessment.</p>}
+    </section>
+  </div>;
+}
