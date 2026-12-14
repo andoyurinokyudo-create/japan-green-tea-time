@@ -84,7 +84,7 @@ export const interactiveLessons: Record<number, ThemeLesson> = {
     speaking:'Describe a song you like without quoting its lyrics. Explain its mood and when you listen to it.',
     listening:'Use the assigned Day 5 song/video. Identify repeated vocabulary, emotional words and the general mood. Do not copy or reproduce long copyrighted lyrics.',
     extension:'Distinguish a song’s literal words from the listener’s interpretation. A lyric can be poetic and should not automatically be treated as everyday speech.',
-    media:[{url:'https://youtu.be/0lR1VoxSttY',label:'Day 5 — Karaoke & Songs video'}]
+    media:[{url:'https://youtu.be/0lR1VoxSttY',label:'Day 5 — Karaoke & Songs video'},{url:'https://sites.google.com/view/yuririyiuiui/musica-2/entertainment/sing?authuser=0',label:'Original JGT Sing / Karaoke source page'}]
   },
   6: {
     day:6,outcome:'Describe a Tohoku destination, express travel interests and ask for directions.',
@@ -114,7 +114,7 @@ export const interactiveLessons: Record<number, ThemeLesson> = {
     speaking:'Explain a realistic Mount Fuji visit plan and identify what information you would verify before travelling.',
     listening:'Use the assigned Fuji-san media. Listen for route names, weather terms and recommendations; verify current climbing facts separately.',
     extension:'Compare 富士山に登る (climb Mount Fuji) with 富士山を見る (see Mount Fuji). The verb changes the activity and planning needs.',
-    media:[]
+    media:[{url:'https://sites.google.com/view/uoilgh/mt-fuji',label:'Original JGT Mount Fuji source page'},{url:'https://sites.google.com/view/rtooooo?usp=sharing',label:'Original JGT Shizuoka walking map'}]
   },
   8: {
     day:8,outcome:'Describe a Kansai itinerary and recognise selected regional expressions without caricature.',
@@ -129,7 +129,7 @@ export const interactiveLessons: Record<number, ThemeLesson> = {
     speaking:'Compare two Kansai destinations using atmosphere, food, transport or architecture.',
     listening:'Listen to the assigned Day 8 video. Identify place names and any regional expression. Note the context and speaker before interpreting it.',
     extension:'Cross-reference the Owarai lesson only where the same media is deliberately assigned. Explain dialect in context rather than treating it as a punchline.',
-    media:[{url:'https://youtu.be/H0yHKc3LdAE?si=vWayXucVYJAgDUtr',label:'Day 8 — Kansai and Owarai shared video'}]
+    media:[{url:'https://youtu.be/H0yHKc3LdAE?si=vWayXucVYJAgDUtr',label:'Day 8 — Kansai and Owarai shared video'},{url:'https://sites.google.com/view/kolpoooo/east-west-japan',label:'Original JGT Kansai / East-West Japan source page'}]
   },
   9: {
     day:9,outcome:'Read target kanji in vocabulary, distinguish common readings and use compounds in sentences.',
@@ -189,7 +189,7 @@ export const interactiveLessons: Record<number, ThemeLesson> = {
     speaking:'Explain how you would ask station staff for help if your train were delayed.',
     listening:'Use verified train announcements or the assigned JGT video. Identify platform, destination and delay information only when clearly audible.',
     extension:'Compare 新幹線 and 在来線. Do not assume every train ticket or reservation works the same way.',
-    media:[]
+    media:[{url:'https://sites.google.com/view/yuririyiuiui/musica-2/culture/trains?authuser=0',label:'Original JGT Trains source page'},{url:'https://sites.google.com/view/kolplp/trains',label:'Additional JGT Trains source page'}]
   },
   13: {
     day:13,outcome:'Introduce your role, give a work update and write a concise polite workplace message.',
@@ -204,7 +204,7 @@ export const interactiveLessons: Record<number, ThemeLesson> = {
     speaking:'Introduce your role and describe one task you are responsible for.',
     listening:'Listen to the assigned Kaisha media and note expressions for tasks, deadlines, requests and progress.',
     extension:'Cross-link Day 10 Reigi: explain why the same sentence may need a different register in a chat, email or meeting.',
-    media:[]
+    media:[{url:'https://sites.google.com/view/yuririyiuiui/musica-2/culture/office?authuser=0',label:'Original JGT Office / Kaisha source page'}]
   },
   14: {
     day:14,outcome:'Describe a historical event in sequence and distinguish evidence, interpretation and legend.',
@@ -219,7 +219,7 @@ export const interactiveLessons: Record<number, ThemeLesson> = {
     speaking:'Describe a historical place and explain which details are documented and which are uncertain.',
     listening:'Use the assigned history media. Record dates, names and attributed claims; verify spellings against the original source.',
     extension:'Use 史料, 記録 and 伝説 accurately. These words are not interchangeable.',
-    media:[]
+    media:[{url:'https://sites.google.com/view/yuririyiuiui/musica-2/culture/history?authuser=0',label:'Original JGT History source page'}]
   },
   15: {
     day:15,outcome:'Understand basic onsen etiquette, ask about facilities and distinguish an onsen from a home bath.',
@@ -264,7 +264,7 @@ export const interactiveLessons: Record<number, ThemeLesson> = {
     speaking:'Explain the difference between everyday clothing, vintage shopping and a formal kimono occasion.',
     listening:'Use the assigned clothing/kimono media. Note garment names, materials and occasion words.',
     extension:'Cross-link the separate Cosme feature only as an additional collection, not as a replacement for the clothing theme.',
-    media:[]
+    media:[{url:'https://sites.google.com/view/yj-bnmm/fashion',label:'Original JGT Fashion / Vintage source page'},{url:'https://sites.google.com/view/hygjii/kimono',label:'Original JGT Kimono source page'},{url:'https://sites.google.com/view/fasioo?usp=sharing',label:'Standalone Japan Vintage Fashion Guide'}]
   },
   18: {
     day:18,outcome:'Describe a fragrance, compare scent notes and ask for a recommendation.',
@@ -279,7 +279,7 @@ export const interactiveLessons: Record<number, ThemeLesson> = {
     speaking:'Describe a fragrance you like without naming a brand. Explain its mood and intensity.',
     listening:'Use the assigned perfume media. Identify scent descriptors and distinguish objective product information from personal reactions.',
     extension:'Build a scent vocabulary scale: subtle/strong, fresh/heavy, sweet/dry, floral/woody. These are descriptive tools, not universal judgements.',
-    media:[]
+    media:[{url:'https://sites.google.com/view/iterfum/perfume',label:'Original JGT Perfume source page'}]
   },
   19: {
     day:19,outcome:'Invite someone to a festival, describe activities and understand basic event information.',
@@ -309,7 +309,7 @@ export const interactiveLessons: Record<number, ThemeLesson> = {
     speaking:'Recommend a film without revealing a major plot twist.',
     listening:'Use the assigned Eiga media. Identify genre, character, setting and one opinion statement.',
     extension:'Cross-link Studio Ghibli on Day 26 while keeping the broader Movies theme distinct.',
-    media:[{url:'https://youtu.be/ErzjKsRwU4s?si=FVa0FCs3MOtPi9Q2',label:'Day 20 — Movies video'}]
+    media:[{url:'https://youtu.be/ErzjKsRwU4s?si=FVa0FCs3MOtPi9Q2',label:'Day 20 — Movies video'},{url:'https://sites.google.com/view/yuririyiuiui/musica-2/entertainment/amusement/movies?authuser=0',label:'Original JGT Movies source page'}]
   },
   21: {
     day:21,outcome:'Discuss lottery vocabulary and probability while distinguishing chance from certainty.',
@@ -324,7 +324,7 @@ export const interactiveLessons: Record<number, ThemeLesson> = {
     speaking:'Explain how probability language can prevent a possibility from being mistaken for a promise.',
     listening:'Use the assigned Takarakuji media if present in the original source. Identify numbers, results and probability words; do not add promotional claims.',
     extension:'Keep lottery as the core title. Any broader gambling vocabulary is optional and framed neutrally around probability and risk.',
-    media:[]
+    media:[{url:'https://sites.google.com/view/tgyhun-/gambling',label:'Original JGT Takarakuji / Lottery source page'}]
   },
   22: {
     day:22,outcome:'Understand a news headline, identify attribution and write a neutral summary.',
@@ -339,7 +339,7 @@ export const interactiveLessons: Record<number, ThemeLesson> = {
     speaking:'Explain the difference between a fact, an attributed claim and an opinion.',
     listening:'Use the assigned News material. Record who said what, the date and what information remains unconfirmed.',
     extension:'Do not fabricate current news examples. Use the original JGT source material or a dated, verifiable article when the lesson is updated.',
-    media:[]
+    media:[{url:'https://sites.google.com/view/yuririyiuiui/musica-2/entertainment/news?authuser=0',label:'Original JGT News source page'}]
   },
   23: {
     day:23,outcome:'Plan a summer activity, invite a friend and discuss weather and practical precautions.',
@@ -354,7 +354,7 @@ export const interactiveLessons: Record<number, ThemeLesson> = {
     speaking:'Describe a summer activity you enjoy and explain how you prepare for the weather.',
     listening:'Use the assigned summer activity media. Listen for weather, activity and safety vocabulary.',
     extension:'Cross-link Yukiasobi only as a separate winter activity collection; do not mix summer and winter source assignments.',
-    media:[{url:'https://youtu.be/o5Z-DWwSrMY?si=hvzIILOS0j5oc9R8',label:'Separate Winter Activities / Yuki source — not core Day 23 material'}]
+    media:[{url:'https://youtu.be/o5Z-DWwSrMY?si=hvzIILOS0j5oc9R8',label:'Separate Winter Activities / Yuki source — not core Day 23 material'},{url:'https://sites.google.com/view/yuririyiuiui/musica-2/entertainment/summer-activities?authuser=0',label:'Original JGT Summer Activities source page'}]
   },
   24: {
     day:24,outcome:'Describe a playful idea or design, explain its purpose and give a creative suggestion.',
@@ -369,7 +369,7 @@ export const interactiveLessons: Record<number, ThemeLesson> = {
     speaking:'Pitch a small playful improvement to an everyday object.',
     listening:'Use the assigned Asobigokoro media. Identify what the object or idea does, how it works and which details are your interpretation.',
     extension:'Connect Hatsumei (invention/inspiration) as a separate +α collection. Distinguish playful design from technical invention.',
-    media:[{url:'https://youtu.be/YZ6wH-MqZvM?si=y1bLpnXo0_gyucmI',label:'Day 24 — Asobigokoro video'}]
+    media:[{url:'https://youtu.be/YZ6wH-MqZvM?si=y1bLpnXo0_gyucmI',label:'Day 24 — Asobigokoro video'},{url:'https://sites.google.com/view/dwawwe?usp=sharing',label:'Original JGT Asobigokoro source page'}]
   },
   25: {
     day:25,outcome:'Explain the basics of Hyakunin Isshu karuta and discuss imagery in a poem.',
@@ -384,7 +384,7 @@ export const interactiveLessons: Record<number, ThemeLesson> = {
     speaking:'Explain the basic rules of karuta and why listening carefully matters.',
     listening:'Use the assigned Games/Hyakunin Isshu media. Listen for the poem’s sound pattern and identify the matching card only with the source text available.',
     extension:'Books & Novels remains a standalone feature, not a numbered day. Cross-link Murakami, Higashino, haiku and classical poetry where the original material supports it.',
-    media:[]
+    media:[{url:'https://sites.google.com/view/yuririyiuiui/musica-2/entertainment/gaming?authuser=0',label:'Original JGT Games source page'}]
   },
   26: {
     day:26,outcome:'Describe a Studio Ghibli scene, discuss atmosphere and distinguish dialogue style from everyday Japanese.',
@@ -414,7 +414,7 @@ export const interactiveLessons: Record<number, ThemeLesson> = {
     speaking:'Describe a healthy routine you find helpful and explain that routines differ between people.',
     listening:'Use the assigned Kenkou media. Identify routine, body condition and help-seeking expressions.',
     extension:'The supplied Kenkou video is a source-media reference. The lesson does not infer medical claims from a title or URL; factual health content must be checked before publication.',
-    media:[{url:'https://youtu.be/vNd-xdN7hQE?si=Ipw7Suvg-uus0Jcf',label:'Day 27 — Kenkou / Health video'},{url:'https://youtu.be/vBmU5v2EyxM',label:'Hot Limit — supplementary Health & Fitness cross-reference'}]
+    media:[{url:'https://youtu.be/vNd-xdN7hQE?si=Ipw7Suvg-uus0Jcf',label:'Day 27 — Kenkou / Health video'},{url:'https://youtu.be/vBmU5v2EyxM',label:'Hot Limit — supplementary Health & Fitness cross-reference'},{url:'https://sites.google.com/view/yuririyiuiui/musica-2/healthfitness/health?authuser=0',label:'Original JGT Kenkou / Health source page'}]
   },
   28: {
     day:28,outcome:'Describe a sporting event, explain a rule and discuss Koshien using verified context.',
@@ -429,7 +429,7 @@ export const interactiveLessons: Record<number, ThemeLesson> = {
     speaking:'Explain one sport you enjoy and discuss what makes Koshien distinctive in the source material.',
     listening:'Use the assigned Sports videos, including the Koshien material where assigned. Identify the sport, teams, key moment and commentary vocabulary.',
     extension:'Use the exact user-assigned Sports links once verified against the original source page. Do not attach a sports video to this lesson merely because it is in the general channel.',
-    media:[{url:'https://youtu.be/zSe-bcW7kwE?si=KGtfpXf1kvdtFTls',label:'Day 28 — Sports video 1'},{url:'https://youtu.be/IvDTkTKi5pA?si=a84DiGP_c7z34lJA',label:'Day 28 — Sports video 2'}]
+    media:[{url:'https://youtu.be/zSe-bcW7kwE?si=KGtfpXf1kvdtFTls',label:'Day 28 — Sports video 1'},{url:'https://youtu.be/IvDTkTKi5pA?si=a84DiGP_c7z34lJA',label:'Day 28 — Sports video 2'},{url:'https://sites.google.com/view/yuririyiuiui/musica-2/healthfitness/sports?authuser=0',label:'Original JGT Sports source page'}]
   }
 };
 
