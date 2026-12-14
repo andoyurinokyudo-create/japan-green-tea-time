@@ -6,6 +6,7 @@ import { createClient } from '../../lib/supabase/server';
 const emailPattern=/^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
 export async function submitPilotApplication(formData:FormData) {
+  if(process.env.JGT_PILOT_APPLICATIONS_OPEN!=='true') redirect('/pilot/apply?error=Applications%20are%20not%20open%20yet.');
   const name=String(formData.get('name')||'').trim();
   const email=String(formData.get('email')||'').trim().toLowerCase();
   const level=String(formData.get('level')||'');
