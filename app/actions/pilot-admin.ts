@@ -18,6 +18,7 @@ export async function assignPilotPlace(formData:FormData) {
   const supabase=await adminClient();
   const {data:application,error:appError}=await supabase.from('jgt_pilot_applications').select('id,email,status').eq('id',applicationId).maybeSingle();
   if(appError||!application) redirect('/pilot/admin?error=Application%20not%20found.');
+  if(application.status!=='applied') redirect('/pilot/admin?error=This%20application%20has%20already%20been%20processed.');
   const {data:profile,error:profileError}=await supabase.from('profiles').select('id').ilike('email',application.email).maybeSingle();
   if(profileError||!profile) redirect('/pilot/admin?error=The%20applicant%20must%20create%20and%20confirm%20a%20JGT%20account%20before%20access%20can%20be%20assigned.');
   const waveCapacity=wave===1?20:wave===2?30:50;
