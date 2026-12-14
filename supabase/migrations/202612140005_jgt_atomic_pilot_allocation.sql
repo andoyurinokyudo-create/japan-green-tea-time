@@ -48,6 +48,15 @@ begin
     raise exception 'Applicant must create and confirm a JGT account first';
   end if;
 
+  if exists (
+    select 1 from public.jgt_pilot_entitlements
+    where user_id = v_profile_id
+      and revoked_at is null
+      and ends_at > v_starts_at
+  ) then
+    raise exception 'Learner already has an active pilot entitlement';
+  end if;
+
   v_capacity := case p_wave when 1 then 20 when 2 then 30 else 50 end;
 
   select count(*)::integer into v_current_count
