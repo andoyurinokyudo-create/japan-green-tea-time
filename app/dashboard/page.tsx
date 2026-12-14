@@ -49,6 +49,8 @@ export default async function DashboardPage({ searchParams }: { searchParams: Pr
     : pilotActive ? (pilot!.allowed_levels as string[]).filter((level):level is typeof levels[number]=>levels.includes(level as typeof levels[number])) : [];
 
   let completed = 0;
+  let recentQuiz: {score:number|null;attempted_at:string;activity_key:string}|null=null;
+  let vocabularyCount=0;
   const total = allowedLevels.length * (pilotActive ? 1 : siteData.themes.length);
 
   if ((active || pilotActive) && allowedLevels.length > 0) {
@@ -62,6 +64,12 @@ export default async function DashboardPage({ searchParams }: { searchParams: Pr
         .filter((item) => item.completed && allowedLevels.includes(item.learning_level as typeof levels[number]))
         .map((item) => `${item.learning_level}:${item.theme_day}`)
     ).size;
+    const [{data:quizRows},{count:vocabTotal}]=await Promise.all([
+      supabase.from('jgt_activity_attempts').select('score,attempted_at,activity_key').eq('user_id',user.id).order('attempted_at',{ascending:false}).limit(1),
+      supabase.from('jgt_vocabulary_items').select('id',{count:'exact',head:true}).eq('user_id',user.id)
+    ]);
+    recentQuiz=quizRows?.[0]||null;
+    vocabularyCount=vocabTotal||0;
   }
 
   const membershipLabel = active
@@ -119,6 +127,8 @@ export default async function DashboardPage({ searchParams }: { searchParams: Pr
             </Link>
           </article>
         </section>
+
+        {(active||pilotActive)&&<section className="dashboard-grid"><article className="member-panel dashboard-card"><span className="member-kicker">YOUR VOCABULARY</span><h2>{vocabularyCount} saved words</h2><p>Your personal vocabulary list grows as you save expressions from lessons.</p></article><article className="member-panel dashboard-card"><span className="member-kicker">LATEST QUIZ</span><h2>{recentQuiz?`${Math.round(recentQuiz.score||0)}%`:'Not attempted yet'}</h2><p>{recentQuiz?`Latest activity: ${recentQuiz.activity_key.replaceAll('-',' ')} · ${new Date(recentQuiz.attempted_at).toLocaleDateString('en-GB')}`:'Complete the Day 1 quiz to begin building your learning record.'}</p></article></section>}
 
         <section className="member-panel dashboard-learning">
           <span className="member-kicker">THE 28-THEME JOURNEY</span>
