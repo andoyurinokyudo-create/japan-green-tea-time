@@ -17,6 +17,7 @@ export default function InteractiveThemeLesson({ lesson, level }: { lesson: Them
     utterance.rate = 0.88;
     window.speechSynthesis.speak(utterance);
   };
+  const jlptBand = level === 'beginner' ? 'N5–N4 foundation' : level === 'intermediate' ? 'N3–N2 development' : 'N2–N1 nuance and independent use';
   const levelChallenge = level === 'beginner'
     ? 'Use at least three vocabulary items with the readings visible. Build three short sentences, then say the roleplay aloud once.'
     : level === 'intermediate'
@@ -33,6 +34,7 @@ export default function InteractiveThemeLesson({ lesson, level }: { lesson: Them
       <p className="dayone-kanji">{lesson.day === 8 ? '関西' : lesson.day === 15 ? '温泉' : lesson.day === 27 ? '健康' : lesson.day === 28 ? 'スポーツ' : ''}</p>
       <h2>{lesson.outcome}</h2>
       <p>{guidance}</p>
+      <p className="dayone-meta">Approximate JLPT study band: {jlptBand}. This is a learning guide, not an official JLPT syllabus mapping.</p>
       <div className="dayone-meta">{level.charAt(0).toUpperCase()+level.slice(1)} pathway · 28-day programme</div>
     </section>
 
@@ -56,6 +58,7 @@ export default function InteractiveThemeLesson({ lesson, level }: { lesson: Them
     <section className="dayone-section">
       <div className="eyebrow">03 · LISTEN AND NOTICE</div><h2>Listen for meaning.</h2>
       <p>{lesson.listening}</p>
+      <p className="dayone-save-message">Audio in this draft: device Japanese text-to-speech plus the original linked JGT media where supplied. Yurino and native-speaker studio recordings are not embedded yet; TTS is not presented as either speaker’s voice.</p>
       <ul className="dayone-etiquette"><li>Write down three words you recognise.</li><li>Note one phrase that communicates a request, opinion or action.</li><li>Explain what you understood without inventing words that were not in the recording.</li></ul>
       {lesson.media.length > 0 && <div className="dayone-media"><h3>Original JGT media references</h3>{lesson.media.map((item) => <p key={item.url}><a href={item.url} target="_blank" rel="noreferrer">{item.label} ↗</a></p>)}</div>}
     </section>
