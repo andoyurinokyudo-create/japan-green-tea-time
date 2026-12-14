@@ -83,3 +83,16 @@ create policy "JGT administrators manage pilot entitlements"
   on public.jgt_pilot_entitlements for all to authenticated
   using ((auth.jwt() -> 'app_metadata' ->> 'role') = 'jgt_admin')
   with check ((auth.jwt() -> 'app_metadata' ->> 'role') = 'jgt_admin');
+
+
+grant select on public.jgt_learning_events to authenticated;
+drop policy if exists "JGT administrators review learning events" on public.jgt_learning_events;
+create policy "JGT administrators review learning events"
+  on public.jgt_learning_events for select to authenticated
+  using ((auth.jwt() -> 'app_metadata' ->> 'role') = 'jgt_admin');
+
+grant select on public.jgt_pilot_feedback to authenticated;
+drop policy if exists "JGT administrators review pilot feedback" on public.jgt_pilot_feedback;
+create policy "JGT administrators review pilot feedback"
+  on public.jgt_pilot_feedback for select to authenticated
+  using ((auth.jwt() -> 'app_metadata' ->> 'role') = 'jgt_admin');
