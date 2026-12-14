@@ -49,9 +49,9 @@ export default async function DashboardPage({ searchParams }: { searchParams: Pr
     : pilotActive ? (pilot!.allowed_levels as string[]).filter((level):level is typeof levels[number]=>levels.includes(level as typeof levels[number])) : [];
 
   let completed = 0;
-  const total = allowedLevels.length * siteData.themes.length;
+  const total = allowedLevels.length * (pilotActive ? 1 : siteData.themes.length);
 
-  if (active && allowedLevels.length > 0) {
+  if ((active || pilotActive) && allowedLevels.length > 0) {
     const { data: progressData } = await supabase
       .from('lesson_progress')
       .select('theme_day, learning_level, completed')
