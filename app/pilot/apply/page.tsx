@@ -5,12 +5,14 @@ import '../pilot.css';
 
 export default async function PilotApplyPage({searchParams}:{searchParams:Promise<{error?:string;sent?:string}>}) {
   const params=await searchParams;
+  const applicationsOpen=process.env.JGT_PILOT_APPLICATIONS_OPEN==='true';
   return <Layout><main className="member-page pilot-page">
     <PageHead eyebrow="Founding Students · Application" title="Tell us a little about your Japanese journey." description="Applying is free and does not create a paid subscription. Selected applicants will receive the pilot details and an invitation to create an account." />
     <section className="member-panel pilot-form-panel">
       {params.error&&<p className="member-alert" role="alert">{params.error}</p>}
       {params.sent&&<div className="member-success" role="status"><strong>Thank you for your interest.</strong><p>Your application has been received. If selected for an invitation wave, JGT will contact you with the pilot details.</p></div>}
-      {!params.sent&&<form action={submitPilotApplication} className="member-form">
+      {!params.sent&&!applicationsOpen&&<div className="notice"><strong>Applications are not open yet.</strong> This is a preview of the Founding Students application. JGT is completing privacy and account-access checks before accepting real applications.</div>}
+      {!params.sent&&applicationsOpen&&<form action={submitPilotApplication} className="member-form">
         <label>Your name<input name="name" autoComplete="name" maxLength={100} required /></label>
         <label>Email address<input name="email" type="email" autoComplete="email" maxLength={254} required /></label>
         <label>Current Japanese level<select name="level" required defaultValue=""><option value="" disabled>Select your level</option><option value="beginner">Beginner</option><option value="intermediate">Intermediate</option><option value="advanced">Advanced</option><option value="unsure">Not sure yet</option></select></label>
