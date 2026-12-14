@@ -174,7 +174,7 @@ export const interactiveLessons: Record<number, ThemeLesson> = {
     speaking:'Describe the difference between setup and punchline using an example from the assigned media.',
     listening:'Watch the assigned Owarai material more than once. First identify who speaks; next note the pause, surprise or repeated phrase. Do not invent a transcript.',
     extension:'Cross-link the theatre material as a separate performance context. Comedy and theatre overlap in places but are not interchangeable categories.',
-    media:[{url:'https://youtu.be/H0yHKc3LdAE?si=vWayXucVYJAgDUtr',label:'Owarai segment shared with Day 8 — Kansai'}]
+    media:[{url:'https://youtu.be/H0yHKc3LdAE?si=vWayXucVYJAgDUtr',label:'Owarai segment shared with Day 8 — Kansai'},{url:'https://sites.google.com/view/kolpoooo/east-west-japan',label:'Original JGT Kansai / Owarai cultural source page shared with Day 8'}]
   },
   12: {
     day:12,outcome:'Read basic rail information, plan a journey and ask for assistance at a station.',
@@ -234,7 +234,7 @@ export const interactiveLessons: Record<number, ThemeLesson> = {
     speaking:'Explain the difference between a home bath and an onsen experience.',
     listening:'Use the user-assigned Ofuro/Onsen media. Listen for bathing vocabulary and distinguish general bath culture from specific hot-spring facilities.',
     extension:'The supplied Ofuro video is a cross-reference for bathing culture, not proof that every home bath rule applies to every onsen.',
-    media:[{url:'https://youtu.be/SB_5V27mWKk?si=WGjf7VgsUQcMbDVg',label:'User-supplied Ofuro video cross-reference'}]
+    media:[{url:'https://youtu.be/SB_5V27mWKk?si=WGjf7VgsUQcMbDVg',label:'User-supplied Ofuro video cross-reference'},{url:'https://sites.google.com/view/yuririyiuiui/musica-2/culture/onsen?authuser=0',label:'Original JGT Onsen source page'}]
   },
   16: {
     day:16,outcome:'Describe a good-luck custom, explain an omikuji result and express a hope.',
@@ -249,7 +249,7 @@ export const interactiveLessons: Record<number, ThemeLesson> = {
     speaking:'Describe one good-luck custom you have encountered and what it means to you.',
     listening:'Use the assigned Day 16 fortune media. Identify words for luck, wishes and customs, and distinguish belief from factual prediction.',
     extension:'Compare おみくじ, お守り and 縁起物. They are related to fortune but serve different roles.',
-    media:[]
+    media:[{url:'https://sites.google.com/view/yuririyiuiui/musica-2/culture/fortune?authuser=0',label:'Original JGT Fortune / Kouun source page'}]
   },
   17: {
     day:17,outcome:'Describe clothing, ask about fit and condition, and discuss kimono and vintage shopping respectfully.',
