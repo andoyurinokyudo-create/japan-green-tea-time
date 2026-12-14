@@ -19,8 +19,8 @@ export async function assignPilotPlace(formData:FormData) {
   const {data:application,error:appError}=await supabase.from('jgt_pilot_applications').select('id,email,status').eq('id',applicationId).maybeSingle();
   if(appError||!application) redirect('/pilot/admin?error=Application%20not%20found.');
   if(application.status!=='applied') redirect('/pilot/admin?error=This%20application%20has%20already%20been%20processed.');
-  const {data:profile,error:profileError}=await supabase.from('profiles').select('id').ilike('email',application.email).maybeSingle();
-  if(profileError||!profile) redirect('/pilot/admin?error=The%20applicant%20must%20create%20and%20confirm%20a%20JGT%20account%20before%20access%20can%20be%20assigned.');
+  const {data:profileId,error:profileError}=await supabase.rpc('jgt_find_profile_id_by_email',{target_email:application.email});
+  if(profileError||!profileId) redirect('/pilot/admin?error=The%20applicant%20must%20create%20and%20confirm%20a%20JGT%20account%20before%20access%20can%20be%20assigned.');
   const waveCapacity=wave===1?20:wave===2?30:50;
   const {data:wavePlaces,error:waveError}=await supabase.from('jgt_pilot_entitlements').select('id').eq('cohort_wave',wave).is('revoked_at',null).gt('ends_at',new Date().toISOString());
   if(waveError) redirect('/pilot/admin?error=Wave%20capacity%20could%20not%20be%20checked.');
@@ -28,7 +28,7 @@ export async function assignPilotPlace(formData:FormData) {
   const starts=new Date();
   const ends=new Date(starts.getTime()+30*24*60*60*1000);
   const {error:grantError}=await supabase.from('jgt_pilot_entitlements').upsert({
-    user_id:profile.id,application_id:application.id,cohort_wave:wave,
+    user_id:profileId,application_id:application.id,cohort_wave:wave,
     allowed_levels:['beginner','intermediate','advanced'],
     starts_at:starts.toISOString(),ends_at:ends.toISOString(),revoked_at:null
   },{onConflict:'user_id'});
