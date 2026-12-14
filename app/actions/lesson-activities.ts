@@ -24,6 +24,7 @@ export async function saveDayOneQuizAttempt(input:{level:string;answers:number[]
     feedback:{correct_count:score,total:3}
   });
   if(error) return {ok:false,message:'Your quiz result could not be saved yet. Please try again later.'};
+  await auth.supabase.from('jgt_learning_events').insert({user_id:auth.userId,theme_day:1,event_type:'quiz_submitted',event_data:{learning_level:input.level,score_percent:(score/3)*100}});
   revalidatePath('/dashboard');
   revalidatePath('/learn/1');
   return {ok:true,message:'Your quiz result has been saved to your JGT learning record.'};
