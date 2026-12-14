@@ -25,8 +25,10 @@ begin
   if v_user_id is null then
     raise exception 'Authentication required';
   end if;
-  if p_level not in ('beginner','intermediate','advanced')
+  if p_level is null
+     or p_level not in ('beginner','intermediate','advanced')
      or p_answers is null
+     or array_ndims(p_answers) <> 1
      or cardinality(p_answers) <> 3
      or exists (select 1 from unnest(p_answers) a where a < 0 or a > 2) then
     raise exception 'Invalid quiz submission';
