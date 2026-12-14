@@ -5,11 +5,14 @@ create table if not exists public.jgt_pilot_entitlements (
   user_id uuid not null references auth.users(id) on delete cascade,
   application_id uuid references public.jgt_pilot_applications(id) on delete set null,
   cohort_wave smallint not null check (cohort_wave between 1 and 3),
+  allowed_levels text[] not null default array['beginner','intermediate','advanced']::text[],
   starts_at timestamptz not null,
   ends_at timestamptz not null,
   revoked_at timestamptz,
   created_at timestamptz not null default now(),
   check (ends_at > starts_at),
+  check (cardinality(allowed_levels) between 1 and 3),
+  check (allowed_levels <@ array['beginner','intermediate','advanced']::text[]),
   unique(user_id)
 );
 create index if not exists jgt_pilot_entitlements_active_idx
