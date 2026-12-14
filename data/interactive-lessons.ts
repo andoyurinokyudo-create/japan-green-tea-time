@@ -39,7 +39,7 @@ export const interactiveLessons: Record<number, ThemeLesson> = {
     speaking:'Describe a drink you enjoy. Is it sweet, bitter, strong, light, hot or cold? Explain when you usually drink it.',
     listening:'Listen to the assigned Day 2 JGT media. Note every drink name you recognise, one ordering expression and one word describing taste. Add timestamps only after checking the recording.',
     extension:'Sake vocabulary is optional enrichment: 日本酒 (nihonshu), 甘口 (amakuchi, sweet style), 辛口 (karakuchi, dry style). Discuss taste and production neutrally; this is not an invitation to drink.',
-    media:[]
+    media:[{url:'https://youtu.be/o1sUaVJUeB0?si=bSUQ3HoRGBs9CZ0f',label:'Day 2 — Nomimono: complete JGT theme'},{url:'https://youtu.be/sgCUsApR6ew?si=Duj1EA9oiSd2yvMq',label:'Day 2 — Nomimono supporting video'},{url:'https://youtu.be/ZKr_b4glJlQ?si=iC1bSpqbcvM8ZOqC',label:'Day 2 — Sake extension'}]
   },
   3: {
     day:3,outcome:'Describe breakfast habits, ingredients and preferences; recommend a breakfast.',
@@ -54,7 +54,7 @@ export const interactiveLessons: Record<number, ThemeLesson> = {
     speaking:'Explain what you usually eat for breakfast and whether you prefer bread, rice or something else.',
     listening:'Listen to the original Day 3 Asagohan to Pan podcast assignment. Catch food words, preparation words and one statement about breakfast habits.',
     extension:'Compare the sound and meaning of 朝ごはん, 朝食 and モーニング. The last can refer to a café breakfast set in some contexts.',
-    media:[]
+    media:[{url:'https://youtu.be/6nmSwws8n1Y?si=jFyRs2F6Nz56Ulsl',label:'Day 3 — Breakfast & Bread video 1'},{url:'https://youtu.be/s1fev59gjgY?si=BB4DWtNtOPIig1wR',label:'Day 3 — Breakfast & Bread video 2'},{url:'https://youtu.be/mY_6pzGXUJE?si=ApL0Nrx-mHdHc_dl',label:'Day 3 — Breakfast & Bread video 3'}]
   },
   4: {
     day:4,outcome:'Find a product, ask about ingredients and complete a convenience-store purchase.',
@@ -69,7 +69,7 @@ export const interactiveLessons: Record<number, ThemeLesson> = {
     speaking:'Explain what you would buy at a convenience store for a quick lunch and why.',
     listening:'Listen to the supplied Day 4 media and identify product names, staff questions and one service expression.',
     extension:'Learn the difference between 賞味期限 (best-before) and 消費期限 (use-by). Do not use date labels as a substitute for checking food safety.',
-    media:[]
+    media:[{url:'https://youtu.be/KFt6tZLXIs4?si=s2Ba8vLAEtQC0kWa',label:'Day 4 — Convenience Store video'}]
   },
   5: {
     day:5,outcome:'Talk about music preferences and handle a simple karaoke visit.',
@@ -84,7 +84,7 @@ export const interactiveLessons: Record<number, ThemeLesson> = {
     speaking:'Describe a song you like without quoting its lyrics. Explain its mood and when you listen to it.',
     listening:'Use the assigned Day 5 song/video. Identify repeated vocabulary, emotional words and the general mood. Do not copy or reproduce long copyrighted lyrics.',
     extension:'Distinguish a song’s literal words from the listener’s interpretation. A lyric can be poetic and should not automatically be treated as everyday speech.',
-    media:[]
+    media:[{url:'https://youtu.be/0lR1VoxSttY',label:'Day 5 — Karaoke & Songs video'}]
   },
   6: {
     day:6,outcome:'Describe a Tohoku destination, express travel interests and ask for directions.',
@@ -129,7 +129,7 @@ export const interactiveLessons: Record<number, ThemeLesson> = {
     speaking:'Compare two Kansai destinations using atmosphere, food, transport or architecture.',
     listening:'Listen to the assigned Day 8 video. Identify place names and any regional expression. Note the context and speaker before interpreting it.',
     extension:'Cross-reference the Owarai lesson only where the same media is deliberately assigned. Explain dialect in context rather than treating it as a punchline.',
-    media:[{url:'https://youtu.be/H0yHKc3LdAE?si=vWayXucVYJAgDUtr',label:'User-supplied Day 8 video'}]
+    media:[{url:'https://youtu.be/H0yHKc3LdAE?si=vWayXucVYJAgDUtr',label:'Day 8 — Kansai and Owarai shared video'}]
   },
   9: {
     day:9,outcome:'Read target kanji in vocabulary, distinguish common readings and use compounds in sentences.',
@@ -309,7 +309,7 @@ export const interactiveLessons: Record<number, ThemeLesson> = {
     speaking:'Recommend a film without revealing a major plot twist.',
     listening:'Use the assigned Eiga media. Identify genre, character, setting and one opinion statement.',
     extension:'Cross-link Studio Ghibli on Day 26 while keeping the broader Movies theme distinct.',
-    media:[]
+    media:[{url:'https://youtu.be/ErzjKsRwU4s?si=FVa0FCs3MOtPi9Q2',label:'Day 20 — Movies video'}]
   },
   21: {
     day:21,outcome:'Discuss lottery vocabulary and probability while distinguishing chance from certainty.',
@@ -369,7 +369,7 @@ export const interactiveLessons: Record<number, ThemeLesson> = {
     speaking:'Pitch a small playful improvement to an everyday object.',
     listening:'Use the assigned Asobigokoro media. Identify what the object or idea does, how it works and which details are your interpretation.',
     extension:'Connect Hatsumei (invention/inspiration) as a separate +α collection. Distinguish playful design from technical invention.',
-    media:[]
+    media:[{url:'https://youtu.be/YZ6wH-MqZvM?si=y1bLpnXo0_gyucmI',label:'Day 24 — Asobigokoro video'}]
   },
   25: {
     day:25,outcome:'Explain the basics of Hyakunin Isshu karuta and discuss imagery in a poem.',
@@ -429,7 +429,7 @@ export const interactiveLessons: Record<number, ThemeLesson> = {
     speaking:'Explain one sport you enjoy and discuss what makes Koshien distinctive in the source material.',
     listening:'Use the assigned Sports videos, including the Koshien material where assigned. Identify the sport, teams, key moment and commentary vocabulary.',
     extension:'Use the exact user-assigned Sports links once verified against the original source page. Do not attach a sports video to this lesson merely because it is in the general channel.',
-    media:[{url:'https://youtu.be/zSe-bcW7kwE',label:'User-supplied Sports video 1'}]
+    media:[{url:'https://youtu.be/zSe-bcW7kwE?si=KGtfpXf1kvdtFTls',label:'Day 28 — Sports video 1'},{url:'https://youtu.be/IvDTkTKi5pA?si=a84DiGP_c7z34lJA',label:'Day 28 — Sports video 2'}]
   }
 };
 
