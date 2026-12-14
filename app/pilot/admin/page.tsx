@@ -1,0 +1,31 @@
+import { redirect } from 'next/navigation';
+import { Layout, PageHead } from '../../../../components/Site';
+import { createClient } from '../../../../lib/supabase/server';
+import { assignPilotPlace, revokePilotPlace } from '../../../actions/pilot-admin';
+import '../../pilot.css';
+
+export default async function PilotAdminPage({searchParams}:{searchParams:Promise<{error?:string;assigned?:string;revoked?:string}>}) {
+  const params=await searchParams;
+  const supabase=await createClient();
+  const {data:{user}}=await supabase.auth.getUser();
+  if(!user||user.app_metadata?.role!=='jgt_admin') redirect('/login?message=Administrator%20access%20is%20required.');
+  const [{data:applications}, {data:entitlements}] = await Promise.all([
+    supabase.from('jgt_pilot_applications').select('id,name,email,level,status,created_at').order('created_at',{ascending:true}),
+    supabase.from('jgt_pilot_entitlements').select('id,user_id,cohort_wave,starts_at,ends_at,revoked_at').order('created_at',{ascending:false})
+  ]);
+  return <Layout><main className="member-page pilot-page">
+    <PageHead eyebrow="JGT · Private administration" title="Founding Students." description="Review applications and allocate or revoke 30-day pilot access. This page is restricted to JGT administrators." />
+    {params.error&&<p className="member-alert" role="alert">{params.error}</p>}
+    {params.assigned&&<p className="member-success" role="status">Pilot access assigned.</p>}
+    {params.revoked&&<p className="member-success" role="status">Pilot access revoked.</p>}
+    <section className="member-panel">
+      <h2>Applications · {applications?.length||0}</h2>
+      <p className="pilot-small">Assign access only after the applicant has created and confirmed a JGT account. Each allocation runs for 30 days from the time it is assigned.</p>
+      <div className="pilot-admin-list">{(applications||[]).map(app=><article key={app.id}><div><strong>{app.name}</strong><span>{app.email} · {app.level} · {app.status}</span><small>{new Date(app.created_at).toLocaleDateString('en-GB')}</small></div><form action={assignPilotPlace}><input type="hidden" name="application_id" value={app.id}/><select name="wave" defaultValue="1" aria-label={'Wave for '+app.name}><option value="1">Wave 1 · 20</option><option value="2">Wave 2 · 30</option><option value="3">Wave 3 · 50</option></select><button className="member-submit" type="submit">Grant 30 days</button></form></article>)}</div>
+    </section>
+    <section className="member-panel">
+      <h2>Current pilot access · {entitlements?.filter(e=>!e.revoked_at&&new Date(e.ends_at)>new Date()).length||0} active</h2>
+      <div className="pilot-admin-list">{(entitlements||[]).map(e=><article key={e.id}><div><strong>Wave {e.cohort_wave}</strong><span>Starts {new Date(e.starts_at).toLocaleDateString('en-GB')} · Ends {new Date(e.ends_at).toLocaleDateString('en-GB')}</span><small>{e.revoked_at?'Revoked':new Date(e.ends_at)<new Date()?'Expired':'Active or scheduled'}</small></div>{!e.revoked_at&&new Date(e.ends_at)>new Date()&&<form action={revokePilotPlace}><input type="hidden" name="entitlement_id" value={e.id}/><button type="submit" className="member-text-button">Revoke access</button></form>}</article>)}</div>
+    </section>
+  </main></Layout>;
+}
