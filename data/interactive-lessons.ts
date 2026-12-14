@@ -114,7 +114,7 @@ export const interactiveLessons: Record<number, ThemeLesson> = {
     speaking:'Introduce one place in Tohoku and explain what interests you about it.',
     listening:'Listen to the assigned Tohoku video/audio. Record place names, transport words and one detail about the landscape.',
     extension:'Add a source check: identify which facts come from the original JGT page and which are your own impressions.',
-    media:[{url:'https://www.spreaker.com/show/japan-green-tea-time--7078992',label:'JGT Spreaker show — select the Tohoku episode'},{url:'https://www.spreaker.com/show/japan-green-tea-time--7078992',label:'JGT Spreaker show — select the Tourism / Ryokousuru episode'}]
+    media:[{url:'https://youtu.be/UzRVEQDxiOo?si=dvm4PFL7y9pibJVq',label:'Day 6 — Tohoku / Northern Japan video 1'},{url:'https://youtu.be/pdbSLpBgQ2I?si=nD-IZddI91j8t_Nu',label:'Day 6 — Tohoku / Northern Japan video 2'},{url:'https://www.spreaker.com/show/japan-green-tea-time--7078992',label:'JGT Spreaker show — select the Tohoku / Ryokousuru episode'}]
   },
   7: {
     day:7,outcome:'Explain a Mount Fuji visit plan and understand practical safety language.',
@@ -309,7 +309,7 @@ export const interactiveLessons: Record<number, ThemeLesson> = {
     speaking:'Describe a festival you have attended or would like to experience.',
     listening:'Use the assigned Matsuri media. Listen for activity names, time, location and event instructions.',
     extension:'Compare the specific festival featured in the source with one other event using reliable details; do not generalise from one example.',
-    media:[]
+    media:[{url:'https://youtu.be/AZRR01YOKcM?si=VtrzU8dgkZcr8Gx0',label:'Day 19 — Matsuri video 1'},{url:'https://youtu.be/9qhJ1vhTH7A?si=MUHft7hgpSiuZnuu',label:'Day 19 — Matsuri video 2'},{url:'https://youtu.be/-tKVN2mAKRI?feature=shared',label:'Day 19 — Matsuri video 3'}]
   },
   20: {
     day:20,outcome:'Summarise a film, describe a character and give a reasoned recommendation.',
