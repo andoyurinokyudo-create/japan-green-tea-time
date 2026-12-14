@@ -39,9 +39,11 @@ begin
     raise exception 'Application has already been processed';
   end if;
 
-  select id into v_profile_id
-  from public.profiles
-  where lower(email) = lower(v_email)
+  select p.id into v_profile_id
+  from public.profiles p
+  join auth.users u on u.id = p.id
+  where lower(p.email) = lower(v_email)
+    and u.email_confirmed_at is not null
   limit 1;
 
   if v_profile_id is null then
