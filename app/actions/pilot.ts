@@ -1,0 +1,31 @@
+'use server';
+
+import { redirect } from 'next/navigation';
+import { createClient } from '../../lib/supabase/server';
+
+const emailPattern=/^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+export async function submitPilotApplication(formData:FormData) {
+  const name=String(formData.get('name')||'').trim();
+  const email=String(formData.get('email')||'').trim().toLowerCase();
+  const level=String(formData.get('level')||'');
+  const interest=String(formData.get('interest')||'').trim();
+  const privacyAck=formData.get('privacy_ack')==='yes';
+  const updatesOptIn=formData.get('updates_opt_in')==='yes';
+  const honeypot=String(formData.get('website')||'').trim();
+
+  if(honeypot) redirect('/pilot/apply?sent=1');
+  if(name.length<2||name.length>100||!emailPattern.test(email)||email.length>254||!['beginner','intermediate','advanced','unsure'].includes(level)||interest.length<10||interest.length>1200||!privacyAck) {
+    redirect('/pilot/apply?error=Please%20check%20your%20details%20and%20privacy%20confirmation.');
+  }
+
+  const supabase=await createClient();
+  const {error}=await supabase.from('jgt_pilot_applications').insert({
+    name,email,level,interest,privacy_acknowledged_at:new Date().toISOString(),updates_opt_in:updatesOptIn
+  });
+  if(error) {
+    if(error.code==='23505') redirect('/pilot/apply?error=An%20application%20has%20already%20been%20submitted%20for%20this%20email.%20Please%20contact%20JGT%20if%20you%20need%20to%20update%20it.');
+    redirect('/pilot/apply?error=Applications%20are%20not%20open%20yet.%20Please%20try%20again%20later.');
+  }
+  redirect('/pilot/apply?sent=1');
+}
