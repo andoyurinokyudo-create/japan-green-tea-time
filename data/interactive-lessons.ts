@@ -309,7 +309,7 @@ export const interactiveLessons: Record<number, ThemeLesson> = {
     speaking:'Recommend a film without revealing a major plot twist.',
     listening:'Use the assigned Eiga media. Identify genre, character, setting and one opinion statement.',
     extension:'Cross-link Studio Ghibli on Day 26 while keeping the broader Movies theme distinct.',
-    media:[{url:'https://youtu.be/ErzjKsRwU4s?si=FVa0FCs3MOtPi9Q2',label:'Day 20 — Movies video'},{url:'https://sites.google.com/view/yuririyiuiui/musica-2/entertainment/amusement/movies?authuser=0',label:'Original JGT Movies source page'}]
+    media:[{url:'https://youtu.be/ErzjKsRwU4s?si=FVa0FCs3MOtPi9Q2',label:'Day 20 — Movies video'},{url:'https://sites.google.com/view/yuririyiuiui/musica-2/entertainment/amusement/movies?authuser=0',label:'Original JGT Movies source page'},{url:'https://sites.google.com/view/yuijoijm?usp=sharing',label:'Additional original JGT Movies source reference'}]
   },
   21: {
     day:21,outcome:'Discuss lottery vocabulary and probability while distinguishing chance from certainty.',
