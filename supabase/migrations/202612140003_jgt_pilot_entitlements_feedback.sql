@@ -74,3 +74,12 @@ grant select, insert on public.jgt_pilot_feedback to authenticated;
 
 -- No anonymous access to entitlements, event data, or learner feedback.
 -- Cohort assignment and entitlement creation are administrator-only operations.
+
+
+-- Only trusted Auth app_metadata administrators can allocate/revoke pilot access.
+grant insert, update, delete on public.jgt_pilot_entitlements to authenticated;
+drop policy if exists "JGT administrators manage pilot entitlements" on public.jgt_pilot_entitlements;
+create policy "JGT administrators manage pilot entitlements"
+  on public.jgt_pilot_entitlements for all to authenticated
+  using ((auth.jwt() -> 'app_metadata' ->> 'role') = 'jgt_admin')
+  with check ((auth.jwt() -> 'app_metadata' ->> 'role') = 'jgt_admin');
