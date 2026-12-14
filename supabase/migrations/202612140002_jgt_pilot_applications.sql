@@ -43,3 +43,10 @@ create policy "JGT administrators update applications"
   on public.jgt_pilot_applications for update to authenticated
   using ((auth.jwt() -> 'app_metadata' ->> 'role') = 'jgt_admin')
   with check ((auth.jwt() -> 'app_metadata' ->> 'role') = 'jgt_admin');
+
+
+grant delete on public.jgt_pilot_applications to authenticated;
+drop policy if exists "JGT administrators delete applications" on public.jgt_pilot_applications;
+create policy "JGT administrators delete applications"
+  on public.jgt_pilot_applications for delete to authenticated
+  using ((auth.jwt() -> 'app_metadata' ->> 'role') = 'jgt_admin');
