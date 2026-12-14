@@ -32,7 +32,7 @@ begin
      or p_answers is null
      or array_ndims(p_answers) <> 1
      or cardinality(p_answers) <> 3
-     or exists (select 1 from unnest(p_answers) a where a < 0 or a > 2) then
+     or exists (select 1 from unnest(p_answers) as answer(value) where answer.value < 0 or answer.value > 2) then
     raise exception 'Invalid quiz submission';
   end if;
 
