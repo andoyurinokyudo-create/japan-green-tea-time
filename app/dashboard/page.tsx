@@ -38,13 +38,15 @@ export default async function DashboardPage({ searchParams }: { searchParams: Pr
   const active = profile?.membership_status === 'active';
   const plan = profile?.membership_plan;
   const selectedPlan = profile?.selected_plan;
+  const {data:pilot}=!active?await supabase.from('jgt_pilot_entitlements').select('ends_at,allowed_levels').eq('user_id',user.id).is('revoked_at',null).lte('starts_at',new Date().toISOString()).gt('ends_at',new Date().toISOString()).maybeSingle():{data:null};
+  const pilotActive=Boolean(pilot);
   const allowedLevels = active
     ? plan === 'complete' || plan === 'lifetime'
       ? [...levels]
       : plan && levels.includes(plan as typeof levels[number])
         ? [plan as typeof levels[number]]
         : []
-    : [];
+    : pilotActive ? (pilot!.allowed_levels as string[]).filter((level):level is typeof levels[number]=>levels.includes(level as typeof levels[number])) : [];
 
   let completed = 0;
   const total = allowedLevels.length * siteData.themes.length;
@@ -63,10 +65,8 @@ export default async function DashboardPage({ searchParams }: { searchParams: Pr
   }
 
   const membershipLabel = active
-    ? plan === 'lifetime'
-      ? 'Lifetime membership'
-      : `${titleCase(plan || 'JGT')} membership`
-    : 'No active membership yet';
+    ? plan === 'lifetime' ? 'Lifetime membership' : `${titleCase(plan || 'JGT')} membership`
+    : pilotActive ? 'Founding Student · 30-day pilot' : 'No active membership yet';
 
   return (
     <Layout>
@@ -95,19 +95,13 @@ export default async function DashboardPage({ searchParams }: { searchParams: Pr
           <article className="member-panel dashboard-card">
             <span className="member-kicker">YOUR MEMBERSHIP</span>
             <h2>{membershipLabel}</h2>
-            {active ? (
+            {active || pilotActive ? (
               <>
                 <p>
-                  {plan === 'lifetime'
-                    ? 'Your one-time Lifetime membership is active, with permanent access to all three learning levels.'
-                    : 'Your membership is active. Your included learning pathway is ready.'}
+                  {pilotActive ? `Your complimentary Founding Student access is active until ${new Date(pilot!.ends_at).toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'})}. It ends automatically; no payment is taken.` : plan === 'lifetime' ? 'Your one-time Lifetime membership is active, with permanent access to all three learning levels.' : 'Your membership is active. Your included learning pathway is ready.'}
                 </p>
                 <p className="member-plan-detail">
-                  {allowedLevels.length === 3
-                    ? 'Beginner, Intermediate and Advanced · all 28 themes'
-                    : allowedLevels.length === 1
-                      ? `${titleCase(allowedLevels[0])} · all 28 themes`
-                      : 'Please contact JGT support to review your membership access.'}
+                  {allowedLevels.length === 3 ? (pilotActive?'Beginner, Intermediate and Advanced · selected pilot lessons':'Beginner, Intermediate and Advanced · all 28 themes') : allowedLevels.length === 1 ? `${titleCase(allowedLevels[0])} · all 28 themes` : 'Please contact JGT support to review your membership access.'}
                 </p>
               </>
             ) : (
@@ -121,20 +115,18 @@ export default async function DashboardPage({ searchParams }: { searchParams: Pr
               </>
             )}
             <Link className="member-inline-link" href="/membership">
-              {active ? 'View membership details' : 'Explore membership plans'}
+              {active ? 'View membership details' : pilotActive ? 'Explore future membership options' : 'Explore membership plans'}
             </Link>
           </article>
         </section>
 
         <section className="member-panel dashboard-learning">
           <span className="member-kicker">THE 28-THEME JOURNEY</span>
-          {active && total > 0 ? (
+          {(active || pilotActive) && total > 0 ? (
             <>
               <h2>{completed} of {total} themes completed.</h2>
               <p>
-                {allowedLevels.length === 3
-                  ? 'Your Complete or Lifetime membership includes all three learning levels across the original 28 themes.'
-                  : `Your ${titleCase(allowedLevels[0])} membership includes all 28 themes at this learning level.`}
+                                  {pilotActive ? 'Your Founding Student pilot includes the selected pilot lessons at Beginner, Intermediate and Advanced levels. The full 28-lesson interactive programme is still being developed.' : allowedLevels.length === 3 ? 'Your Complete or Lifetime membership includes all three learning levels across the original 28 themes.' : `Your ${titleCase(allowedLevels[0])} membership includes all 28 themes at this learning level.`}
               </p>
               <progress
                 aria-label="Learning progress"
@@ -142,9 +134,9 @@ export default async function DashboardPage({ searchParams }: { searchParams: Pr
                 max={total}
                 style={{ width: '100%', height: '8px', accentColor: 'var(--green)' }}
               />
-              <p><Link className="member-submit member-link-button" href="/learn">Continue learning</Link></p>
+              <p><Link className="member-submit member-link-button" href="/learn/1">Continue learning</Link> {pilotActive&&<Link className="member-inline-link" href="/pilot/feedback">Share pilot feedback</Link>}</p>
             </>
-          ) : active ? (
+          ) : active || pilotActive ? (
             <>
               <h2>Your membership needs a quick review.</h2>
               <p>Your account is active, but its learning level could not be matched to a current JGT plan. Please contact JGT support before continuing.</p>
