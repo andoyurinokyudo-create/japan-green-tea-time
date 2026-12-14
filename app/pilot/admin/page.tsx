@@ -1,7 +1,7 @@
 import { redirect } from 'next/navigation';
 import { Layout, PageHead } from '../../../components/Site';
-import { createClient } from '../../../../lib/supabase/server';
-import { assignPilotPlace, revokePilotPlace } from '../../../actions/pilot-admin';
+import { createClient } from '../../../lib/supabase/server';
+import { assignPilotPlace, revokePilotPlace } from '../../actions/pilot-admin';
 import '../pilot.css';
 
 export default async function PilotAdminPage({searchParams}:{searchParams:Promise<{error?:string;assigned?:string;revoked?:string}>}) {
