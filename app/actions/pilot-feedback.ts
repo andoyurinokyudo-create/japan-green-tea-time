@@ -23,7 +23,6 @@ export async function submitPilotFeedback(formData:FormData) {
     difficult,improvement,willingness_level:willingnessLevel,willingness_complete:willingnessComplete
   });
   if(error) redirect('/pilot/feedback?error=Your%20feedback%20could%20not%20be%20saved.%20Please%20try%20again.');
-  await access.supabase.from('jgt_learning_events').insert({user_id:access.user.id,theme_day:day,event_type:'feedback_submitted',event_data:{feedback_type:type}});
   revalidatePath('/dashboard');
   redirect('/pilot/feedback?sent=1');
 }
