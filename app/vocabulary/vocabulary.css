@@ -1,0 +1,16 @@
+.vocabulary-page{display:grid;gap:1.5rem}
+.vocabulary-summary{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
+.vocabulary-summary>div{display:flex;flex-direction:column;gap:.35rem;padding:1.25rem;border:1px solid var(--line,rgba(30,50,40,.16));border-radius:var(--radius,12px);background:var(--surface,#fff)}
+.vocabulary-summary strong{font-size:1.8rem;line-height:1.1}
+.vocabulary-summary span,.vocabulary-top,.vocabulary-reading{color:var(--muted,#66736b);font-size:.9rem}
+.vocabulary-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+.vocabulary-item{display:flex;flex-direction:column;gap:.65rem}
+.vocabulary-top{display:flex;justify-content:space-between;gap:.75rem;flex-wrap:wrap;text-transform:uppercase;letter-spacing:.06em;font-size:.72rem}
+.vocabulary-item h2{margin:.2rem 0 0;font-size:2rem}
+.vocabulary-item p{margin:0}
+.vocabulary-item blockquote{margin:.25rem 0;padding:.75rem 1rem;border-left:2px solid var(--green,#55745b);background:var(--surface-soft,#f5f6f2)}
+.vocabulary-item blockquote small{display:block;margin-top:.35rem;color:var(--muted,#66736b)}
+.vocabulary-item form{display:grid;gap:.75rem;margin-top:.5rem}
+.vocabulary-item form label{display:grid;gap:.4rem}
+.vocabulary-item select{max-width:100%;padding:.7rem;border:1px solid var(--line,rgba(30,50,40,.2));border-radius:8px;background:transparent}
+@media(max-width:700px){.vocabulary-summary{grid-template-columns:1fr 1fr}.vocabulary-list{grid-template-columns:1fr}}
