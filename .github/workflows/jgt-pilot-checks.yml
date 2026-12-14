@@ -27,3 +27,8 @@ jobs:
         run: npm install --no-package-lock
       - name: Type-check the application
         run: npm run lint
+      - name: Production build with non-secret placeholders
+        run: npm run build
+        env:
+          NEXT_PUBLIC_SUPABASE_URL: https://build-check.supabase.co
+          NEXT_PUBLIC_SUPABASE_ANON_KEY: build-check-placeholder
