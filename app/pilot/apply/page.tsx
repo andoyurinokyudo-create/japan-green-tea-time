@@ -1,7 +1,7 @@
 import Link from 'next/link';
 import { Layout, PageHead } from '../../../components/Site';
 import { submitPilotApplication } from '../../actions/pilot';
-import './pilot.css';
+import '../pilot.css';
 
 export default async function PilotApplyPage({searchParams}:{searchParams:Promise<{error?:string;sent?:string}>}) {
   const params=await searchParams;
