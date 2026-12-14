@@ -9,13 +9,14 @@ export default async function PilotAdminPage({searchParams}:{searchParams:Promis
   const supabase=await createClient();
   const {data:{user}}=await supabase.auth.getUser();
   if(!user||user.app_metadata?.role!=='jgt_admin') redirect('/login?message=Administrator%20access%20is%20required.');
-  const [{data:applications}, {data:entitlements}, {count:lessonOpens}, {count:quizSubmissions}, {count:feedbackCount}, {count:completions}] = await Promise.all([
+  const [{data:applications}, {data:entitlements}, {count:lessonOpens}, {count:quizSubmissions}, {count:feedbackCount}, {count:completions}, {data:feedback}] = await Promise.all([
     supabase.from('jgt_pilot_applications').select('id,name,email,level,status,created_at').order('created_at',{ascending:true}),
     supabase.from('jgt_pilot_entitlements').select('id,user_id,cohort_wave,starts_at,ends_at,revoked_at').order('created_at',{ascending:false}),
     supabase.from('jgt_learning_events').select('id',{count:'exact',head:true}).eq('event_type','lesson_opened'),
     supabase.from('jgt_learning_events').select('id',{count:'exact',head:true}).eq('event_type','quiz_submitted'),
     supabase.from('jgt_pilot_feedback').select('id',{count:'exact',head:true}),
-    supabase.from('jgt_learning_events').select('id',{count:'exact',head:true}).eq('event_type','lesson_completed')
+    supabase.from('jgt_learning_events').select('id',{count:'exact',head:true}).eq('event_type','lesson_completed'),
+    supabase.from('jgt_pilot_feedback').select('id,theme_day,feedback_type,rating,most_valuable,difficult,improvement,willingness_level,willingness_complete,created_at').order('created_at',{ascending:false}).limit(30)
   ]);
   const waveCounts=[1,2,3].map(wave=>(entitlements||[]).filter(e=>e.cohort_wave===wave&&!e.revoked_at&&new Date(e.ends_at)>new Date()).length);
   return <Layout><main className="member-page pilot-page">
@@ -30,6 +31,7 @@ export default async function PilotAdminPage({searchParams}:{searchParams:Promis
       <p className="pilot-small">Assign access only after the applicant has created and confirmed a JGT account. Each allocation runs for 30 days from the time it is assigned.</p>
       <div className="pilot-admin-list">{(applications||[]).map(app=><article key={app.id}><div><strong>{app.name}</strong><span>{app.email} · {app.level} · {app.status}</span><small>{new Date(app.created_at).toLocaleDateString('en-GB')}</small></div><div className="pilot-admin-actions">{app.status==='applied'?<form action={assignPilotPlace}><input type="hidden" name="application_id" value={app.id}/><select name="wave" defaultValue="1" aria-label={'Wave for '+app.name}><option value="1">Wave 1 · 20</option><option value="2">Wave 2 · 30</option><option value="3">Wave 3 · 50</option></select><button className="member-submit" type="submit">Grant 30 days</button></form>:<span className="pilot-small">Processed</span>}<form action={deletePilotApplication}><input type="hidden" name="application_id" value={app.id}/><button type="submit" className="member-text-button">Delete record</button></form></div></article>)}</div>
     </section>
+<section className="member-panel"><h2>Recent student feedback</h2>{!feedback?.length?<p>No feedback has been submitted yet.</p>:<div className="pilot-feedback-list">{feedback.map(item=><article key={item.id}><div className="pilot-feedback-meta"><strong>{item.rating}/5 · {item.feedback_type.replaceAll("_"," ")}</strong><span>{item.theme_day?"Day "+item.theme_day+" · ":""}{new Date(item.created_at).toLocaleDateString("en-GB")}</span></div><p><strong>Valuable:</strong> {item.most_valuable}</p>{item.difficult&&<p><strong>Difficult:</strong> {item.difficult}</p>}{item.improvement&&<p><strong>Improve:</strong> {item.improvement}</p>}<p className="pilot-small">£20 level: {item.willingness_level?"Interested":"Not selected"} · £50 Complete: {item.willingness_complete?"Interested":"Not selected"}</p></article>)}</div>}</section>
     <section className="member-panel">
       <h2>Current pilot access · {entitlements?.filter(e=>!e.revoked_at&&new Date(e.ends_at)>new Date()).length||0} active</h2>
       <div className="pilot-admin-list">{(entitlements||[]).map(e=><article key={e.id}><div><strong>Wave {e.cohort_wave}</strong><span>Starts {new Date(e.starts_at).toLocaleDateString('en-GB')} · Ends {new Date(e.ends_at).toLocaleDateString('en-GB')}</span><small>{e.revoked_at?'Revoked':new Date(e.ends_at)<new Date()?'Expired':'Active or scheduled'}</small></div>{!e.revoked_at&&new Date(e.ends_at)>new Date()&&<form action={revokePilotPlace}><input type="hidden" name="entitlement_id" value={e.id}/><button type="submit" className="member-text-button">Revoke access</button></form>}</article>)}</div>
