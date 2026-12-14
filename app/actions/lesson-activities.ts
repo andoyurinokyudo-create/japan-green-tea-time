@@ -13,13 +13,15 @@ async function authorisedLearner(level:Level) {
 }
 
 export async function saveDayOneQuizAttempt(input:{level:string;answers:number[];score:number}) {
-  if(!levels.includes(input.level as Level)||!Array.isArray(input.answers)||input.answers.length!==3||input.answers.some(n=>!Number.isInteger(n)||n<0||n>2)||!Number.isInteger(input.score)||input.score<0||input.score>3) return {ok:false,message:'Your answers could not be saved. Please try again.'};
+  if(!levels.includes(input.level as Level)||!Array.isArray(input.answers)||input.answers.length!==3||input.answers.some(n=>!Number.isInteger(n)||n<0||n>2)) return {ok:false,message:'Your answers could not be saved. Please try again.'};
+  const answerKey:Record<Level,number[]>={beginner:[1,0,1],intermediate:[0,1,0],advanced:[1,0,2]};
+  const score=input.answers.filter((answer,index)=>answer===answerKey[input.level as Level][index]).length;
   const auth=await authorisedLearner(input.level as Level);
   if(auth.error||!auth.supabase||!auth.userId) return {ok:false,message:auth.error||'Please sign in again.'};
   const {error}=await auth.supabase.from('jgt_activity_attempts').insert({
     user_id:auth.userId,theme_day:1,activity_key:'food-culture-quiz',learning_level:input.level,
-    answer:{selected:input.answers},is_correct:input.score===3,score:(input.score/3)*100,
-    feedback:{correct_count:input.score,total:3}
+    answer:{selected:input.answers},is_correct:score===3,score:(score/3)*100,
+    feedback:{correct_count:score,total:3}
   });
   if(error) return {ok:false,message:'Your quiz result could not be saved yet. Please try again later.'};
   revalidatePath('/dashboard');
