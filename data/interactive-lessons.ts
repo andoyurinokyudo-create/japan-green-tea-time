@@ -369,7 +369,7 @@ export const interactiveLessons: Record<number, ThemeLesson> = {
     speaking:'Pitch a small playful improvement to an everyday object.',
     listening:'Use the assigned Asobigokoro media. Identify what the object or idea does, how it works and which details are your interpretation.',
     extension:'Connect Hatsumei (invention/inspiration) as a separate +α collection. Distinguish playful design from technical invention.',
-    media:[{url:'https://youtu.be/YZ6wH-MqZvM?si=y1bLpnXo0_gyucmI',label:'Day 24 — Asobigokoro video'},{url:'https://sites.google.com/view/dwawwe?usp=sharing',label:'Original JGT Asobigokoro source page'}]
+    media:[{url:'https://youtu.be/YZ6wH-MqZvM?si=y1bLpnXo0_gyucmI',label:'Day 24 — Asobigokoro video'},{url:'https://sites.google.com/view/dwawwe?usp=sharing',label:'Original JGT Asobigokoro source page'},{url:'https://sites.google.com/view/jgbjij?usp=sharing',label:'Additional JGT Asobigokoro source reference'}]
   },
   25: {
     day:25,outcome:'Explain the basics of Hyakunin Isshu karuta and discuss imagery in a poem.',
