@@ -54,6 +54,8 @@ export async function deletePilotApplication(formData:FormData) {
   const applicationId=String(formData.get('application_id')||'');
   if(!/^[0-9a-f-]{36}$/i.test(applicationId)) redirect('/pilot/admin?error=Invalid%20application%20record.');
   const supabase=await adminClient();
+  const {data:entitlements}=await supabase.from('jgt_pilot_entitlements').select('id').eq('application_id',applicationId).is('revoked_at',null);
+  if(entitlements?.length) await supabase.from('jgt_pilot_entitlements').update({revoked_at:new Date().toISOString()}).eq('application_id',applicationId).is('revoked_at',null);
   const {error}=await supabase.from('jgt_pilot_applications').delete().eq('id',applicationId);
   if(error) redirect('/pilot/admin?error=Application%20record%20could%20not%20be%20deleted.');
   revalidatePath('/pilot/admin');
