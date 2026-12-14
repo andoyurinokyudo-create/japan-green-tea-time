@@ -61,7 +61,7 @@ export default async function DashboardPage({ searchParams }: { searchParams: Pr
     const progress = (progressData || []) as ProgressItem[];
     completed = new Set(
       progress
-        .filter((item) => item.completed && allowedLevels.includes(item.learning_level as typeof levels[number]))
+        .filter((item) => item.completed && (!pilotActive || item.theme_day===1) && allowedLevels.includes(item.learning_level as typeof levels[number]))
         .map((item) => `${item.learning_level}:${item.theme_day}`)
     ).size;
     const [{data:quizRows},{count:vocabTotal}]=await Promise.all([
