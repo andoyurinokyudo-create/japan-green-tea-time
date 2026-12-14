@@ -14,20 +14,19 @@ async function authorisedLearner(level:Level) {
 
 export async function saveDayOneQuizAttempt(input:{level:string;answers:number[];score:number}) {
   if(!levels.includes(input.level as Level)||!Array.isArray(input.answers)||input.answers.length!==3||input.answers.some(n=>!Number.isInteger(n)||n<0||n>2)) return {ok:false,message:'Your answers could not be saved. Please try again.'};
-  const answerKey:Record<Level,number[]>={beginner:[1,0,1],intermediate:[0,1,0],advanced:[1,0,2]};
-  const score=input.answers.filter((answer,index)=>answer===answerKey[input.level as Level][index]).length;
   const auth=await authorisedLearner(input.level as Level);
   if(auth.error||!auth.supabase||!auth.userId) return {ok:false,message:auth.error||'Please sign in again.'};
-  const {error}=await auth.supabase.from('jgt_activity_attempts').insert({
-    user_id:auth.userId,theme_day:1,activity_key:'food-culture-quiz',learning_level:input.level,
-    answer:{selected:input.answers},is_correct:score===3,score:(score/3)*100,
-    feedback:{correct_count:score,total:3}
+
+  // The database function owns the answer key and calculates the score.
+  // The client-provided score is intentionally ignored.
+  const {data,error}=await auth.supabase.rpc('jgt_submit_day_one_quiz',{
+    p_level:input.level,
+    p_answers:input.answers
   });
-  if(error) return {ok:false,message:'Your quiz result could not be saved yet. Please try again later.'};
-  await auth.supabase.from('jgt_learning_events').insert({user_id:auth.userId,theme_day:1,event_type:'quiz_submitted',event_data:{learning_level:input.level,score_percent:(score/3)*100}});
+  if(error||!data) return {ok:false,message:'Your quiz result could not be saved yet. Please try again later.'};
   revalidatePath('/dashboard');
   revalidatePath('/learn/1');
-  return {ok:true,message:'Your quiz result has been saved to your JGT learning record.'};
+  return {ok:true,message:`Your quiz result has been saved: ${data.correct_count} of ${data.total} correct.`};
 }
 
 export async function saveDayOneVocabulary(input:{level:string;japanese:string;romaji:string;meaning:string}) {
