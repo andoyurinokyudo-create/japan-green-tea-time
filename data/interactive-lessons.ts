@@ -174,7 +174,7 @@ export const interactiveLessons: Record<number, ThemeLesson> = {
     speaking:'Describe the difference between setup and punchline using an example from the assigned media.',
     listening:'Watch the assigned Owarai material more than once. First identify who speaks; next note the pause, surprise or repeated phrase. Do not invent a transcript.',
     extension:'Cross-link the theatre material as a separate performance context. Comedy and theatre overlap in places but are not interchangeable categories.',
-    media:[]
+    media:[{url:'https://youtu.be/H0yHKc3LdAE?si=vWayXucVYJAgDUtr',label:'Owarai segment shared with Day 8 — Kansai'}]
   },
   12: {
     day:12,outcome:'Read basic rail information, plan a journey and ask for assistance at a station.',
@@ -234,7 +234,7 @@ export const interactiveLessons: Record<number, ThemeLesson> = {
     speaking:'Explain the difference between a home bath and an onsen experience.',
     listening:'Use the user-assigned Ofuro/Onsen media. Listen for bathing vocabulary and distinguish general bath culture from specific hot-spring facilities.',
     extension:'The supplied Ofuro video is a cross-reference for bathing culture, not proof that every home bath rule applies to every onsen.',
-    media:[{url:'https://youtu.be/SB_5V27mWKk',label:'User-supplied Ofuro video cross-reference'}]
+    media:[{url:'https://youtu.be/SB_5V27mWKk?si=WGjf7VgsUQcMbDVg',label:'User-supplied Ofuro video cross-reference'}]
   },
   16: {
     day:16,outcome:'Describe a good-luck custom, explain an omikuji result and express a hope.',
@@ -354,7 +354,7 @@ export const interactiveLessons: Record<number, ThemeLesson> = {
     speaking:'Describe a summer activity you enjoy and explain how you prepare for the weather.',
     listening:'Use the assigned summer activity media. Listen for weather, activity and safety vocabulary.',
     extension:'Cross-link Yukiasobi only as a separate winter activity collection; do not mix summer and winter source assignments.',
-    media:[]
+    media:[{url:'https://youtu.be/o5Z-DWwSrMY?si=hvzIILOS0j5oc9R8',label:'Separate Winter Activities / Yuki source — not core Day 23 material'}]
   },
   24: {
     day:24,outcome:'Describe a playful idea or design, explain its purpose and give a creative suggestion.',
@@ -414,7 +414,7 @@ export const interactiveLessons: Record<number, ThemeLesson> = {
     speaking:'Describe a healthy routine you find helpful and explain that routines differ between people.',
     listening:'Use the assigned Kenkou media. Identify routine, body condition and help-seeking expressions.',
     extension:'The supplied Kenkou video is a source-media reference. The lesson does not infer medical claims from a title or URL; factual health content must be checked before publication.',
-    media:[{url:'https://youtu.be/vNd-xdN7hQE',label:'User-supplied Kenkou video'},{url:'https://youtu.be/vBmU5v2EyxM',label:'User-supplied Hot Limit video — Health & Fitness supplementary cross-reference'}]
+    media:[{url:'https://youtu.be/vNd-xdN7hQE?si=Ipw7Suvg-uus0Jcf',label:'Day 27 — Kenkou / Health video'},{url:'https://youtu.be/vBmU5v2EyxM',label:'Hot Limit — supplementary Health & Fitness cross-reference'}]
   },
   28: {
     day:28,outcome:'Describe a sporting event, explain a rule and discuss Koshien using verified context.',
