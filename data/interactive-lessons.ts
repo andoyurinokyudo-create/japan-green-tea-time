@@ -129,7 +129,7 @@ export const interactiveLessons: Record<number, ThemeLesson> = {
     speaking:'Explain a realistic Mount Fuji visit plan and identify what information you would verify before travelling.',
     listening:'Use the assigned Fuji-san media. Listen for route names, weather terms and recommendations; verify current climbing facts separately.',
     extension:'Compare 富士山に登る (climb Mount Fuji) with 富士山を見る (see Mount Fuji). The verb changes the activity and planning needs.',
-    media:[{url:'https://sites.google.com/view/uoilgh/mt-fuji',label:'Original JGT Mount Fuji source page'},{url:'https://sites.google.com/view/rtooooo?usp=sharing',label:'Original JGT Shizuoka walking map'}]
+    media:[{url:'https://youtu.be/dawrQnvwMTY?si=7_cqJpfpBM2uM79d',label:'Day 7 — Mount Fuji / Shizuoka video 1'},{url:'https://youtu.be/iBDnRK9ACTY?si=-SDewVvazXOBMVY6',label:'Day 7 — Mount Fuji / Shizuoka video 2'},{url:'https://sites.google.com/view/uoilgh/mt-fuji',label:'Original JGT Mount Fuji source page'},{url:'https://sites.google.com/view/rtooooo?usp=sharing',label:'Original JGT Shizuoka walking map'}]
   },
   8: {
     day:8,outcome:'Describe a Kansai itinerary and recognise selected regional expressions without caricature.',
