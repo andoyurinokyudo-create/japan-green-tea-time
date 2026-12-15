@@ -15,7 +15,7 @@ export default async function PilotFeedbackPage({searchParams}:{searchParams:Pro
       {params.error&&<p className="member-alert" role="alert">{params.error}</p>}
       {params.sent&&<p className="member-success" role="status">Thank you. Your feedback has been saved and will help shape the next version of JGT.</p>}
       {!params.sent&&<form action={submitPilotFeedback} className="member-form">
-        <label>Feedback stage<select name="feedback_type" defaultValue="lesson"><option value="lesson">After a lesson</option><option value="midpoint">Midpoint check-in</option><option value="end_of_pilot">End of pilot</option></select></label>
+        <label>Feedback stage<select name="feedback_type" defaultValue="lesson"><option value="first_impressions">First impressions · Day 0</option><option value="day_7">First-week check-in · Day 7</option><option value="day_21">Progress check-in · Day 21</option><option value="day_30">Final review · Day 30</option><option value="lesson">After a lesson</option></select></label>
         <label>Lesson day (optional)<input type="number" name="theme_day" min="1" max="28" placeholder="e.g. 1" /></label>
         <label>How valuable was your experience? (1–5)<select name="rating" required defaultValue=""><option value="" disabled>Choose a rating</option><option value="1">1 · Not valuable yet</option><option value="2">2 · A little valuable</option><option value="3">3 · Moderately valuable</option><option value="4">4 · Very valuable</option><option value="5">5 · Extremely valuable</option></select></label>
         <label>What was most valuable? (required)<textarea name="most_valuable" rows={3} maxLength={1200} required /></label>
