@@ -50,7 +50,7 @@ create table if not exists public.jgt_pilot_feedback (
   id uuid primary key default gen_random_uuid(),
   user_id uuid not null references auth.users(id) on delete cascade,
   theme_day integer check (theme_day between 1 and 28),
-  feedback_type text not null check (feedback_type in ('lesson','midpoint','end_of_pilot')),
+  feedback_type text not null check (feedback_type in ('lesson','first_impressions','day_7','day_21','day_30')),
   rating smallint check (rating between 1 and 5),
   most_valuable text,
   difficult text,
