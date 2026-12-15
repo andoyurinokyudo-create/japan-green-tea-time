@@ -4,6 +4,7 @@ import { Layout, PageHead } from '../../components/Site';
 import { createClient } from '../../lib/supabase/server';
 import { siteData } from '../../data/site';
 import { interactiveLessons } from '../../data/interactive-lessons';
+import './creator-studio.css';
 
 export const metadata = { title: 'Creator Studio' };
 
