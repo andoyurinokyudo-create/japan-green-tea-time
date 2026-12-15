@@ -10,6 +10,7 @@ export const siteData = {
       "action_romaji": "Taberu",
       "youtubeUrl": "https://youtu.be/viQPExRmxdk?is=hvtULi8kANVcbFzJ",
       "youtubeLabel": "Day 1 — Tabemono: featured Japanese video",
+      "sourceUrl": "https://sites.google.com/view/order-food-japanese-restaurant/food",
       "youtubeVideos": [
         { "url": "https://youtu.be/viQPExRmxdk?is=hvtULi8kANVcbFzJ", "label": "Tabemono — Featured video 1" },
         { "url": "https://youtu.be/DX_vfm7_M_o?is=72AqCt4BfUaCKTrD", "label": "Tabemono — Featured video 2" }
@@ -309,6 +310,7 @@ export const siteData = {
       "category": "Health & Fitness",
       "action_jp": "運動する",
       "action_romaji": "Undousuru",
+      "sourceUrl": "https://sites.google.com/view/kim-moou?usp=sharing",
       "youtubeUrl": "",
       "youtubeLabel": ""
     }
