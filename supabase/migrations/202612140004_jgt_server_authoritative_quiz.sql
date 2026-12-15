@@ -104,3 +104,73 @@ grant select on public.jgt_learning_events to authenticated;
 
 -- Feedback is learner-authored and remains insertable by its owner.
 -- Admin review continues to use the app_metadata-protected RLS policy.
+
+
+-- Record real lesson visits without allowing clients to forge engagement events.
+-- Repeated refreshes of the same lesson/level are de-duplicated for ten minutes.
+create or replace function public.jgt_record_lesson_open(
+  p_theme_day integer,
+  p_level text
+)
+returns boolean
+language plpgsql
+security definer
+set search_path = pg_catalog, public
+as $$
+declare
+  v_user_id uuid := auth.uid();
+  v_has_paid_access boolean := false;
+  v_has_pilot_access boolean := false;
+begin
+  if v_user_id is null then
+    raise exception 'Authentication required';
+  end if;
+  if p_theme_day is null or p_theme_day < 1 or p_theme_day > 28
+     or p_level is null or p_level not in ('beginner','intermediate','advanced') then
+    raise exception 'Invalid lesson visit';
+  end if;
+
+  select exists (
+    select 1 from public.profiles p
+    where p.id = v_user_id
+      and p.membership_status = 'active'
+      and (p.membership_plan in ('complete','lifetime') or p.membership_plan = p_level)
+  ) into v_has_paid_access;
+
+  select exists (
+    select 1 from public.jgt_pilot_entitlements e
+    where e.user_id = v_user_id
+      and e.revoked_at is null
+      and e.starts_at <= now()
+      and e.ends_at > now()
+      and p_level = any(e.allowed_levels)
+  ) into v_has_pilot_access;
+
+  if not v_has_paid_access and not v_has_pilot_access then
+    raise exception 'Active JGT learning access required';
+  end if;
+
+  if exists (
+    select 1 from public.jgt_learning_events e
+    where e.user_id = v_user_id
+      and e.theme_day = p_theme_day
+      and e.event_type = 'lesson_opened'
+      and e.event_data ->> 'learning_level' = p_level
+      and e.created_at > now() - interval '10 minutes'
+  ) then
+    return false;
+  end if;
+
+  insert into public.jgt_learning_events(user_id, theme_day, event_type, event_data)
+  values (
+    v_user_id,
+    p_theme_day,
+    'lesson_opened',
+    jsonb_build_object('learning_level', p_level)
+  );
+  return true;
+end;
+$$;
+
+revoke all on function public.jgt_record_lesson_open(integer, text) from public, anon;
+grant execute on function public.jgt_record_lesson_open(integer, text) to authenticated;
