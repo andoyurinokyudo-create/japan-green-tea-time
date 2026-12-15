@@ -279,7 +279,7 @@ export const interactiveLessons: Record<number, ThemeLesson> = {
     speaking:'Explain the difference between everyday clothing, vintage shopping and a formal kimono occasion.',
     listening:'Use the assigned clothing/kimono media. Note garment names, materials and occasion words.',
     extension:'Cross-link the separate Cosme feature only as an additional collection, not as a replacement for the clothing theme.',
-    media:[{url:'https://sites.google.com/view/yj-bnmm/fashion',label:'Original JGT Fashion / Vintage source page'},{url:'https://sites.google.com/view/hygjii/kimono',label:'Original JGT Kimono source page'},{url:'https://sites.google.com/view/fasioo?usp=sharing',label:'Standalone Japan Vintage Fashion Guide'}]
+    media:[{url:'https://sites.google.com/view/yj-bnmm/fashion',label:'Original JGT Fashion / Vintage source page'},{url:'https://sites.google.com/view/bjlmk?usp=sharing',label:'Additional original JGT Fashion source page'},{url:'https://sites.google.com/view/hygjii/kimono',label:'Original JGT Kimono source page'},{url:'https://sites.google.com/view/fasioo?usp=sharing',label:'Standalone Japan Vintage Fashion Guide'}]
   },
   18: {
     day:18,outcome:'Describe a fragrance, compare scent notes and ask for a recommendation.',
@@ -414,7 +414,7 @@ export const interactiveLessons: Record<number, ThemeLesson> = {
     speaking:'Describe a scene from a Studio Ghibli film without retelling the whole plot.',
     listening:'Use the assigned Ghibli video. Listen to dialogue for meaning and compare it with narration or everyday speech; do not reproduce long copyrighted scripts.',
     extension:'Anime/Comicon is a separate collection. Keep Ghibli’s film-specific material and broader anime culture cross-linked but distinct.',
-    media:[]
+    media:[{url:'https://sites.google.com/view/yuririyiuiui?usp=sharing',label:'Original JGT Ghibli source page — Day 26'}]
   },
   27: {
     day:27,outcome:'Describe a health routine, communicate a simple concern and ask for appropriate help.',
@@ -429,7 +429,7 @@ export const interactiveLessons: Record<number, ThemeLesson> = {
     speaking:'Describe a healthy routine you find helpful and explain that routines differ between people.',
     listening:'Use the assigned Kenkou media. Identify routine, body condition and help-seeking expressions.',
     extension:'The supplied Kenkou video is a source-media reference. The lesson does not infer medical claims from a title or URL; factual health content must be checked before publication.',
-    media:[{url:'https://youtu.be/vNd-xdN7hQE?si=Ipw7Suvg-uus0Jcf',label:'Day 27 — Kenkou / Health video'},{url:'https://youtu.be/vBmU5v2EyxM',label:'Hot Limit — supplementary Health & Fitness cross-reference'},{url:'https://sites.google.com/view/yuririyiuiui/musica-2/healthfitness/health?authuser=0',label:'Original JGT Kenkou / Health source page'}]
+    media:[{url:'https://youtu.be/vNd-xdN7hQE?si=Ipw7Suvg-uus0Jcf',label:'Day 27 — Kenkou / Health video'},{url:'https://youtu.be/vBmU5v2EyxM',label:'Hot Limit — supplementary Health & Fitness cross-reference'},{url:'https://sites.google.com/view/yuririyiuiui/musica-2/healthfitness/health?authuser=0',label:'Original JGT Kenkou / Health source page'},{url:'https://sites.google.com/view/hgbgb--bbb/hot-limit-tm-revolution',label:'Original JGT Hot Limit — T.M.Revolution supplementary page'}]
   },
   28: {
     day:28,outcome:'Describe a sporting event, explain a rule and discuss Koshien using verified context.',
