@@ -68,8 +68,12 @@ export const siteData = {
       "category": "Tourism",
       "action_jp": "向かう",
       "action_romaji": "Mukau",
-      "youtubeUrl": "",
-      "youtubeLabel": ""
+      "youtubeUrl": "https://youtu.be/UzRVEQDxiOo?si=dvm4PFL7y9pibJVq",
+      "youtubeLabel": "Day 6 — Tohoku: featured video",
+      "youtubeVideos": [
+        { "url": "https://youtu.be/UzRVEQDxiOo?si=dvm4PFL7y9pibJVq", "label": "Tohoku — Main video" },
+        { "url": "https://youtu.be/pdbSLpBgQ2I?si=nD-IZddI91j8t_Nu", "label": "Tohoku — Companion video" }
+      ]
     },
     {
       "day": 7,
