@@ -156,9 +156,11 @@ export default async function DashboardPage({ searchParams }: { searchParams: Pr
               <h2>Your Japanese journey starts here.</h2>
               <p>Explore the original 28 themes while you decide which learning pathway is right for you. Paid lessons unlock only after membership payment is verified.</p>
               <Link className="member-submit member-link-button" href="/themes">Explore the 28 themes</Link>
+              <p><Link className="member-inline-link" href="/sample/food">Try the free lesson sample →</Link></p>
             </>
           )}
         </section>
+        {user.app_metadata?.role === "jgt_admin" && <section className="member-panel dashboard-learning"><span className="member-kicker">JGT ADMINISTRATION</span><h2>Creator Studio.</h2><p>Review the original 28-theme lesson catalogue and its linked media resources.</p><Link className="member-inline-link" href="/creator-studio">Open Creator Studio →</Link></section>}
       </main>
     </Layout>
   );
