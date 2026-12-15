@@ -16,7 +16,7 @@ export default async function CreatorStudioPage() {
   const supabase = await createClient();
   const { data: { user } } = await supabase.auth.getUser();
   if (!user) redirect('/login?message=Sign%20in%20to%20continue.');
-  // Admin access is based only on trusted the existing trusted Supabase administrator metadata, never user-editable user_metadata.
+  // Use the same trusted app_metadata role as the existing JGT pilot admin area; never trust user-editable user_metadata.
   if (user.app_metadata?.role !== 'jgt_admin') notFound();
 
   const themes = siteData.themes;
