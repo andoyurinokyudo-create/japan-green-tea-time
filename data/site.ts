@@ -57,7 +57,8 @@ export const siteData = {
       "youtubeLabel": "",
       "sourceUrls": [
         { "url": "https://sites.google.com/view/uuuuuuuujij/snacks", "label": "Day 4 — Convenience Stores & Sweets" },
-        { "url": "https://sites.google.com/u/0/d/1gDKbFN9YCDoaYjjmLy0fqc6Mf-rOoYCG/preview", "label": "Day 4 — Companion source preview" }
+        { "url": "https://sites.google.com/u/0/d/1gDKbFN9YCDoaYjjmLy0fqc6Mf-rOoYCG/preview", "label": "Day 4 — Companion source preview" },
+        { "url": "https://sites.google.com/view/fasioo?usp=sharing", "label": "Day 4 — Japan Furugiya Map / vintage shopping companion" }
       ]
     },
     {
@@ -243,7 +244,12 @@ export const siteData = {
       "action_jp": "着る",
       "action_romaji": "Kiru",
       "youtubeUrl": "",
-      "youtubeLabel": ""
+      "youtubeLabel": "",
+      "sourceUrls": [
+        { "url": "https://sites.google.com/view/yj-bnmm?usp=sharing", "label": "Day 17 — Fuku to Furugi / vintage fashion" },
+        { "url": "https://sites.google.com/view/fasioo?usp=sharing", "label": "Day 17 — Japan Furugiya Map / second-hand fashion" },
+        { "url": "https://sites.google.com/view/hygjii?usp=sharing", "label": "Day 17 — Kimono & Yukata companion" }
+      ]
     },
     {
       "day": 18,
@@ -254,7 +260,10 @@ export const siteData = {
       "action_jp": "嗅ぐ",
       "action_romaji": "Kagu",
       "youtubeUrl": "",
-      "youtubeLabel": ""
+      "youtubeLabel": "",
+      "sourceUrls": [
+        { "url": "https://sites.google.com/view/fasioo?usp=sharing", "label": "Day 18 — Perfume & vintage culture companion" }
+      ]
     },
     {
       "day": 19,
@@ -265,7 +274,10 @@ export const siteData = {
       "action_jp": "まくる",
       "action_romaji": "Makuru",
       "youtubeUrl": "",
-      "youtubeLabel": ""
+      "youtubeLabel": "",
+      "sourceUrls": [
+        { "url": "https://sites.google.com/view/hygjii?usp=sharing", "label": "Day 19 — Matsuri / kimono & yukata companion" }
+      ]
     },
     {
       "day": 20,
@@ -309,7 +321,10 @@ export const siteData = {
       "action_jp": "てる（あつい）",
       "action_romaji": "Teru (Atsui)",
       "youtubeUrl": "",
-      "youtubeLabel": ""
+      "youtubeLabel": "",
+      "sourceUrls": [
+        { "url": "https://sites.google.com/view/hygjii?usp=sharing", "label": "Day 23 — Summer activities, yukata & hanabi companion" }
+      ]
     },
     {
       "day": 24,
@@ -331,7 +346,10 @@ export const siteData = {
       "action_jp": "集める",
       "action_romaji": "Atsumeru",
       "youtubeUrl": "",
-      "youtubeLabel": ""
+      "youtubeLabel": "",
+      "sourceUrls": [
+        { "url": "https://sites.google.com/view/chihiuy?usp=sharing", "label": "Day 25 — Games & Traditional Poetry" }
+      ]
     },
     {
       "day": 26,
@@ -342,7 +360,10 @@ export const siteData = {
       "action_jp": "歩く",
       "action_romaji": "Aruku",
       "youtubeUrl": "",
-      "youtubeLabel": ""
+      "youtubeLabel": "",
+      "sourceUrls": [
+        { "url": "https://sites.google.com/view/huimbgh?usp=sharing", "label": "Day 26 — Studio Ghibli" }
+      ]
     },
     {
       "day": 27,
