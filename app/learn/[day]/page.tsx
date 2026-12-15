@@ -3,7 +3,7 @@ import { notFound, redirect } from 'next/navigation';
 import { Layout, PageHead } from '../../../components/Site';
 import { getJgtLearningAccess } from '../../../lib/jgt/access';
 import { toggleLessonProgress } from '../../actions/learning';
-import { getTheme, getThemeLesson } from '../../../data/interactive-lessons';
+import { getTheme, getThemeLesson, type PublicThemeLesson } from '../../../data/interactive-lessons';
 import InteractiveThemeLesson from './InteractiveThemeLesson';
 import '../1/dayone.css';
 
@@ -17,6 +17,11 @@ export default async function InteractiveThemePage({params,searchParams}:{params
   const theme=getTheme(day);
   const lesson=getThemeLesson(day);
   if(!theme||!lesson) notFound();
+  // Keep answer keys on the server. The client receives questions, choices and explanations only.
+  const publicLesson:PublicThemeLesson={
+    ...lesson,
+    questions:Object.fromEntries(levels.map(level=>[level,lesson.questions[level].map(({answer,...question})=>question)])) as PublicThemeLesson['questions']
+  };
   const query=await searchParams;
   const requested=(query.level||'beginner').toLowerCase() as Level;
   if(!levels.includes(requested)) redirect('/learn/'+day+'?level=beginner');
@@ -28,7 +33,7 @@ export default async function InteractiveThemePage({params,searchParams}:{params
   return <Layout><main className="member-page dayone-page">
     <PageHead eyebrow={access.accessType==='pilot'?'Founding Students · Day '+day+' of 28':'Your JGT member lesson · Day '+day+' of 28'} title={theme.romanji+' — '+theme.title+'.'} description="Explore the original JGT theme through Japanese language, listening, culture and practical activities." />
     <nav className="dayone-levels" aria-label="Learning level">{allowed.map(level=><Link key={level} className={level===requested?'selected':''} href={'/learn/'+day+'?level='+level}>{level}</Link>)}</nav>
-    <InteractiveThemeLesson lesson={lesson} level={requested}/>
+    <InteractiveThemeLesson lesson={publicLesson} level={requested}/>
     <section className="dayone-complete"><div><span className="eyebrow">YOUR PROGRESS</span><h2>{progress?.completed?'Day '+day+' completed':'Ready to complete Day '+day+'?'}</h2><p>Mark the lesson complete when you have finished the activities. Your written draft and practice quiz score are not submitted.</p></div>
       <form action={toggleLessonProgress}><input type="hidden" name="theme_day" value={String(day)}/><input type="hidden" name="learning_level" value={requested}/><input type="hidden" name="completed" value={progress?.completed?'false':'true'}/><button type="submit">{progress?.completed?'Undo completion':'Mark Day '+day+' complete'}</button></form>
     </section>
