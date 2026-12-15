@@ -3,36 +3,45 @@
 import { useEffect, useMemo, useState } from 'react';
 import Link from 'next/link';
 import { getSupabaseBrowserClient } from '../../../lib/supabase/client';
-import type { LessonEditorial } from '../../../data/lesson-content';
+import type { LessonEditorial, LessonLevel } from '../../../data/lesson-content';
+type LessonPreview = Omit<LessonEditorial, 'levels' | 'reflection'> & { levels: Partial<LessonEditorial['levels']>; reflection?: string };
 
 type Question = { id: string; prompt: string; options: unknown; points: number; question_type: string; level: string };
-export default function LessonRoom({day,title,japanese,romanji,action,actionRomaji,videos,lessonContent,sourceLinks}:{day:number;title:string;japanese:string;romanji:string;action:string;actionRomaji:string;videos:{url:string;label:string}[];lessonContent:LessonEditorial;sourceLinks:{url:string;label:string}[]}) {
+export default function LessonRoom({day,title,japanese,romanji,action,actionRomaji,videos,sourceLinks}:{day:number;title:string;japanese:string;romanji:string;action:string;actionRomaji:string;videos:{url:string;label:string}[];sourceLinks:{url:string;label:string}[]}) {
   const supabase = useMemo(()=>getSupabaseBrowserClient(),[]);
   const [userId,setUserId]=useState<string|null>(null);
   const [lessonId,setLessonId]=useState<string|null>(null);
   const [published,setPublished]=useState(false);
   const [tier,setTier]=useState('free');
+  const [lessonContent,setLessonContent]=useState<LessonPreview|null>(null);
+  const [lockedLevels,setLockedLevels]=useState<string[]>([]);
   const [questions,setQuestions]=useState<Question[]>([]);
   const [answers,setAnswers]=useState<Record<string,string>>({});
   const [result,setResult]=useState<any>(null);
   const [notice,setNotice]=useState('Loading lesson…');
   const [busy,setBusy]=useState(false);
-  useEffect(()=>{if(!supabase)return;let alive=true;(async()=>{
+  useEffect(()=>{let alive=true;(async()=>{
+    try {
+      const response=await fetch(`/api/lesson/${day}`,{cache:'no-store'});
+      const payload=await response.json();
+      if(alive&&response.ok){setLessonContent(payload.editorial as LessonPreview);setLockedLevels(payload.lockedLevels??[]);setTier(payload.tier??'free');}
+      else if(alive)setNotice(payload.error??'Lesson content is not available right now.');
+    } catch {
+      if(alive)setNotice('Could not load the lesson content. Please try again.');
+    }
+    if(!supabase)return;
     const [{data:{user}},{data:lessonIdResult},{data:publicationState}]=await Promise.all([supabase.auth.getUser(),supabase.rpc('get_jgt_lesson_id',{p_day_number:day}),supabase.rpc('get_jgt_lesson_publish_state',{p_day_number:day})]);
     if(!alive)return;setUserId(user?.id??null);
     const resolvedLessonId=lessonIdResult as string | null;setPublished(Boolean(publicationState));if(resolvedLessonId){setLessonId(resolvedLessonId);setNotice('Lesson workspace connected. You can save your progress as you work through the material.');}
     else setNotice('This lesson is being prepared for the member learning room.');
-    if(user){const {data:ms}=await supabase.from('jgt_memberships').select('tier,status,starts_at,expires_at').eq('user_id',user.id).eq('status','active').order('created_at',{ascending:false}).limit(5);const now=Date.now();const active=(ms??[]).find(m=>(!m.starts_at||new Date(m.starts_at).getTime()<=now)&&(!m.expires_at||new Date(m.expires_at).getTime()>now));if(active)setTier(active.tier);
-      if(resolvedLessonId && publicationState){const {data:q}=await supabase.from('jgt_quiz_questions').select('id,prompt,options,points,question_type,level').eq('lesson_id',resolvedLessonId).order('sort_order');setQuestions(((q??[]) as Question[]).filter(question => active && (active.tier === 'complete' || active.tier === 'lifetime' || question.level === active.tier)));}
-    }
+    if(user && resolvedLessonId && publicationState){const {data:q}=await supabase.from('jgt_quiz_questions').select('id,prompt,options,points,question_type,level').eq('lesson_id',resolvedLessonId).order('sort_order');setQuestions((q??[]) as Question[]);}
   })();return()=>{alive=false}},[supabase,day]);
   async function saveProgress(complete=false){if(!supabase||!userId||!lessonId){setNotice('Sign in and wait for the lesson record to load before saving progress.');return;}setBusy(true);const {data:existing}=await supabase.from('jgt_lesson_progress').select('status,progress_percent,completed_at').eq('user_id',userId).eq('lesson_id',lessonId).maybeSingle();const percent=Math.max(existing?.progress_percent??0,complete?100:50);const isComplete=complete||existing?.status==='completed'||percent>=100;const now=new Date().toISOString();const {error}=await supabase.from('jgt_lesson_progress').upsert({user_id:userId,lesson_id:lessonId,status:isComplete?'completed':'in_progress',progress_percent:percent,completed_at:isComplete?(existing?.completed_at??now):null,updated_at:now},{onConflict:'user_id,lesson_id'});setNotice(error?error.message:(isComplete?'Lesson marked complete.':'Your progress has been saved.'));setBusy(false);}
   async function submitQuiz(){if(!supabase||!lessonId){setNotice('Quiz is not available yet for this lesson.');return;}setBusy(true);const {data,error}=await supabase.rpc('submit_jgt_quiz',{p_lesson_id:lessonId,p_answers:answers});if(error)setNotice(error.message);else{await saveProgress(false);setResult(data);setNotice('Your quiz has been marked securely and your lesson progress has been saved.');}setBusy(false);}
   const allowed=tier==='complete'||tier==='lifetime'||tier==='beginner'||tier==='intermediate'||tier==='advanced';
-  const allLevels=Object.values(lessonContent.levels);
-  const visibleLevels=tier==='complete'||tier==='lifetime'?allLevels:tier==='beginner'?[lessonContent.levels.beginner]:tier==='intermediate'?[lessonContent.levels.intermediate]:tier==='advanced'?[lessonContent.levels.advanced]:day===1?allLevels:[];
-  const visibleVocabulary=tier==='free'&&day!==1?lessonContent.vocabulary.slice(0,2):lessonContent.vocabulary;
-  const lockedLevels=allLevels.filter(level=>!visibleLevels.some(visible=>visible.label===level.label));
+  const visibleLevels=lessonContent?Object.values(lessonContent.levels).filter((level):level is LessonLevel=>Boolean(level)):[];
+  const visibleVocabulary=lessonContent?.vocabulary??[];
+  if(!lessonContent)return <section className="lesson-room"><p>{notice||'Loading lesson content…'}</p></section>;
   return <section className="lesson-room">
     <div className="lesson-overview"><div className="tag">Day {day} / 28</div><h2>{japanese} · {romanji}</h2><p>Today's action: <strong>{action} — {actionRomaji}</strong></p><p>Build your Japanese through language, stories, listening and real-life practice. These are original preview drafts; the source pages and episode-specific material are still being checked before publication.</p><button className="button" onClick={()=>saveProgress(false)} disabled={busy||!userId}>Save learning progress</button> <button className="button light" onClick={()=>saveProgress(true)} disabled={busy||!userId}>Mark as complete</button><p className="member-message" role="status">{notice}</p></div>
     <div className="lesson-practice">
@@ -89,7 +98,7 @@ export default function LessonRoom({day,title,japanese,romanji,action,actionRoma
         <p>{tier==='free'?'This is a free theme preview. The full lesson pathways and premium learning materials are available with a JGT membership. Day 1 is the free sample lesson.':`Your ${tier} membership includes the ${tier} pathway. The Complete membership opens Beginner, Intermediate and Advanced together.`}</p>
         <p><Link className="textlink" href="/membership">View JGT membership levels →</Link></p>
       </div>}
-      <div className="notice" style={{marginTop:20}}><strong>Your reflection</strong><p>{lessonContent.reflection}</p></div>
+      {lessonContent.reflection&&<div className="notice" style={{marginTop:20}}><strong>Your reflection</strong><p>{lessonContent.reflection}</p></div>}
     </div>
     {videos.length>0&&<div className="lesson-media"><div className="eyebrow">Watch and discover</div>{videos.map(v=><p key={v.url}><a className="textlink" href={v.url} target="_blank" rel="noreferrer">{v.label} ↗</a></p>)}</div>}
     <div className="lesson-practice"><div className="eyebrow">Practice room</div><h2>Put your Japanese into action.</h2><p>Use the vocabulary and phrases from the theme to create a short conversation. Your saved progress will be available when you return.</p><div className="notice">This preview includes three learning levels and a starter practice task. Recordings by Yurino and a native Japanese speaker, expanded listening exercises and the original episode-specific notes remain to be added and reviewed.</div></div>
