@@ -94,7 +94,7 @@ for (const entry of lessons) {
       const choices = array(args[1]);
       const answer = Number(args[2]?.text);
       if (!string(args[0]).trim()) fail('Day ' + day + ' ' + level + ' question ' + (index + 1) + ' has no prompt.');
-      if (choices.length < 2) fail('Day ' + day + ' ' + level + ' question ' + (index + 1) + ' needs at least two choices.');
+      if (choices.length !== 3) fail('Day ' + day + ' ' + level + ' question ' + (index + 1) + ' must have exactly three choices to match the database grading contract; found ' + choices.length + '.');
       if (!Number.isInteger(answer) || answer < 0 || answer >= choices.length) fail('Day ' + day + ' ' + level + ' question ' + (index + 1) + ' has an invalid answer index.');
       if (!string(args[3]).trim()) fail('Day ' + day + ' ' + level + ' question ' + (index + 1) + ' has no explanation.');
     });
@@ -121,13 +121,32 @@ for (const level of ['beginner','intermediate','advanced']) {
   if (items.length !== 3) fail('Day 1 ' + level + ' must have exactly 3 quiz questions; found ' + items.length + '.');
   dayOneTotal += items.length;
   items.forEach((item, index) => {
-    if (!string(prop(item, 'q')).trim() || array(prop(item, 'choices')).length < 2 || !string(prop(item, 'why')).trim()) {
-      fail('Day 1 ' + level + ' question ' + (index + 1) + ' needs a prompt, choices and explanation.');
+    if (!string(prop(item, 'q')).trim() || array(prop(item, 'choices')).length !== 3 || !string(prop(item, 'why')).trim()) {
+      fail('Day 1 ' + level + ' question ' + (index + 1) + ' needs a prompt, exactly three choices and an explanation.');
     }
   });
 }
 if (dayOneTotal !== 9) fail('Day 1 must contain 9 quiz questions; found ' + dayOneTotal + '.');
 report.push('Day 1 · ' + dayOneTotal + ' questions');
+
+// Keep Day 1's SQL grading key aligned with the server-side TypeScript fallback.
+// The Day 1 quiz source stores the questions separately from its answer key.
+const dayOneActionSource = parse('app/actions/lesson-activities.ts');
+const dayOneAnswerKeys = findVariable(dayOneActionSource, 'dayOneAnswerKeys');
+const dayOneSql = read('supabase/migrations/202612140004_jgt_server_authoritative_quiz.sql');
+const dayOneSqlKeys = new Map();
+for (const match of dayOneSql.matchAll(/when '(beginner|intermediate|advanced)' then array\\[([0-2, ]+)\\]/g)) {
+  dayOneSqlKeys.set(match[1], match[2].split(',').map(value => Number(value.trim())));
+}
+for (const level of ['beginner','intermediate','advanced']) {
+  const expected = array(prop(dayOneAnswerKeys, level)).map(value => Number(value.text));
+  const actual = dayOneSqlKeys.get(level);
+  if (!actual || JSON.stringify(actual) !== JSON.stringify(expected)) {
+    fail('Day 1 database answer key mismatch for ' + level + '.');
+  }
+}
+if (dayOneSqlKeys.size !== 3) fail('Day 1 SQL must contain exactly three level-specific answer keys; found ' + dayOneSqlKeys.size + '.');
+report.push('3 Day 1 database answer keys match the server action');
 
 report.push('Total assessed questions: ' + (questionTotal + dayOneTotal));
 
