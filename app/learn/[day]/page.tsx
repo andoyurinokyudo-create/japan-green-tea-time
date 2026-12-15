@@ -15,6 +15,7 @@ type LessonTheme = {
   youtubeVideos?: readonly { url: string; label: string }[];
   youtubeUrl?: string;
   youtubeLabel?: string;
+  sourceUrl?: string;
 };
 
 export function generateStaticParams() {
@@ -50,6 +51,7 @@ export default async function LearnPage({ params }: { params: Promise<{ day: str
           actionRomaji={theme.action_romaji}
           videos={videos}
           lessonContent={lessonEditorial[theme.day]}
+          sourceUrl={theme.sourceUrl}
         />
       </main>
     </Layout>
