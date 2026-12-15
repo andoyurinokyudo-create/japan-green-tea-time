@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from 'react';
 import { gradeThemeQuizAttempt } from '../../actions/theme-quiz';
+import { saveWritingDraft } from '../../actions/learning';
 import { saveThemeVocabulary } from '../../actions/vocabulary';
 import type { LessonLevel, PublicThemeLesson } from '../../../data/interactive-lessons';
 
@@ -14,7 +15,7 @@ function getYouTubeId(url: string) {
   return null;
 }
 
-export default function InteractiveThemeLesson({ lesson, level }: { lesson: PublicThemeLesson; level: LessonLevel }) {
+export default function InteractiveThemeLesson({ lesson, level, initialWritingDraft = '' }: { lesson: PublicThemeLesson; level: LessonLevel; initialWritingDraft?: string }) {
   const [answers, setAnswers] = useState<Record<number, number>>({});
   const [quizResult, setQuizResult] = useState<{score:number;total:number;feedback:{correct:boolean;explanation:string}[];savedToAccount:boolean;message:string}|null>(null);
   const [checking, setChecking] = useState(false);
@@ -34,7 +35,8 @@ export default function InteractiveThemeLesson({ lesson, level }: { lesson: Publ
       if (saved) {
         const parsed = JSON.parse(saved) as { version?: number; writing?: string; bestScore?: number | null; lastScore?: number | null; attempts?: number };
         if (parsed.version === 1) {
-          setWriting(typeof parsed.writing === 'string' ? parsed.writing : '');
+          const localWriting=typeof parsed.writing === 'string' ? parsed.writing : '';
+          setWriting(initialWritingDraft || localWriting);
           setBestScore(typeof parsed.bestScore === 'number' ? parsed.bestScore : null);
           setLastScore(typeof parsed.lastScore === 'number' ? parsed.lastScore : null);
           setAttempts(typeof parsed.attempts === 'number' ? parsed.attempts : 0);
@@ -193,9 +195,14 @@ export default function InteractiveThemeLesson({ lesson, level }: { lesson: Publ
     <section className="dayone-section">
       <div className="eyebrow">05 · CREATE YOUR OWN RESPONSE</div><h2>Writing studio.</h2>
       <p>{lesson.writing}</p>
-      <textarea value={writing} onChange={(event) => updateWriting(event.target.value)} rows={5} maxLength={2000} placeholder="Write your Japanese response here…" style={{width:'100%',padding:'1rem',border:'1px solid var(--line,#d8ddd3)',borderRadius:12,font:'inherit',lineHeight:1.6}} />
+      <form action={saveWritingDraft} className="dayone-writing-form">
+        <input type="hidden" name="theme_day" value={lesson.day}/>
+        <input type="hidden" name="learning_level" value={level}/>
+        <textarea name="draft_text" value={writing} onChange={(event) => updateWriting(event.target.value)} rows={5} maxLength={5000} placeholder="Write your Japanese response here…" style={{width:'100%',padding:'1rem',border:'1px solid var(--line,#d8ddd3)',borderRadius:12,font:'inherit',lineHeight:1.6}} />
+        <button type="submit" disabled={!writing.trim()}>Save draft to my JGT account</button>
+      </form>
       <div className="dayone-draft-tools">
-        <p className="dayone-save-message">{writing.trim().length} characters · {storageReady ? draftStatus : 'Restoring your draft…'} Drafts are stored only in this browser on this device, not synced to your account.</p>
+        <p className="dayone-save-message">{writing.trim().length} characters · {storageReady ? draftStatus : 'Restoring your draft…'} Saved drafts sync to your JGT account when you press Save; an on-device copy is also kept while editing.</p>
         <button type="button" onClick={exportDraft} disabled={!writing.trim()}>Export writing draft</button>
       </div>
       <div className="dayone-note"><strong>Extension · go deeper</strong><p>{lesson.extension}</p></div>
