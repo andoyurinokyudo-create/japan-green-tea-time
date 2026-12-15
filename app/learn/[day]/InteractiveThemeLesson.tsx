@@ -15,7 +15,7 @@ function getYouTubeId(url: string) {
 
 export default function InteractiveThemeLesson({ lesson, level }: { lesson: PublicThemeLesson; level: LessonLevel }) {
   const [answers, setAnswers] = useState<Record<number, number>>({});
-  const [quizResult, setQuizResult] = useState<{score:number;total:number;feedback:{correct:boolean;explanation:string}[]}|null>(null);
+  const [quizResult, setQuizResult] = useState<{score:number;total:number;feedback:{correct:boolean;explanation:string}[];savedToAccount:boolean;message:string}|null>(null);
   const [checking, setChecking] = useState(false);
   const [quizError, setQuizError] = useState('');
   const [writing, setWriting] = useState('');
@@ -199,7 +199,7 @@ export default function InteractiveThemeLesson({ lesson, level }: { lesson: Publ
         <button type="button" onClick={() => { setAnswers({}); setQuizResult(null); setQuizError(''); }}>Try again</button>
       </div>
       {quizError && <p className="dayone-save-message" role="alert">{quizError}</p>}
-      {quizResult && <p className="dayone-score" role="status">You scored {quizResult.score} out of {quizResult.total}. {quizResult.score===quizResult.total?'Excellent work!':'Read the explanations, review the vocabulary and try again.'} Your latest and best scores are retained on this device. The answer key was checked on the JGT server.</p>}
+      {quizResult && <p className="dayone-score" role="status">You scored {quizResult.score} out of {quizResult.total}. {quizResult.score===quizResult.total?'Excellent work!':'Read the explanations, review the vocabulary and try again.'} Your latest and best scores are retained on this device. The answer key was checked on the JGT server. {quizResult.message}</p>}
       <p className="dayone-save-message">Attempts on this device: {attempts}{lastScore!==null ? ` · Latest: ${lastScore}/${questions.length}` : ''}{bestScore!==null ? ` · Best: ${bestScore}/${questions.length}` : ''}. This is a practice record, not a certified assessment or account-synced result.</p>
     </section>
   </div>;
