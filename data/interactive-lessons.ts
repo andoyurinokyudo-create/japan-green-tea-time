@@ -18,7 +18,18 @@ export type PublicThemeLesson = Omit<ThemeLesson, 'questions'> & {
   questions: Record<LessonLevel, Omit<LessonQuestion, 'answer'>[]>;
 };
 
-const q = (prompt: string, choices: string[], answer: number, explanation: string): LessonQuestion => ({prompt, choices, answer, explanation});
+// Rotate answer positions deterministically so the correct option is not always first.
+const answerOffset = (prompt: string, choiceCount: number) => {
+  let hash = 5381;
+  for (let index = 0; index < prompt.length; index++) hash = ((hash * 33) ^ prompt.charCodeAt(index)) >>> 0;
+  return hash % choiceCount;
+};
+const q = (prompt: string, choices: string[], answer: number, explanation: string): LessonQuestion => {
+  const offset = answerOffset(prompt, choices.length);
+  const rotatedChoices = [...choices.slice(offset), ...choices.slice(0, offset)];
+  const rotatedAnswer = (answer - offset + choices.length) % choices.length;
+  return { prompt, choices: rotatedChoices, answer: rotatedAnswer, explanation };
+};
 
 export const interactiveLessons: Record<number, ThemeLesson> = {
   2: {
