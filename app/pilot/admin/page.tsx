@@ -9,20 +9,25 @@ export default async function PilotAdminPage({searchParams}:{searchParams:Promis
   const supabase=await createClient();
   const {data:{user}}=await supabase.auth.getUser();
   if(!user||user.app_metadata?.role!=='jgt_admin') redirect('/login?message=Administrator%20access%20is%20required.');
-  const [{data:applications}, {data:entitlements}, {count:quizSubmissions}, {count:feedbackCount}, {data:feedback}] = await Promise.all([
+  const [{data:applications}, {data:entitlements}, {count:quizSubmissions}, {count:feedbackCount}, {data:feedback}, {count:lessonOpens}, {data:lessonVisits}] = await Promise.all([
     supabase.from('jgt_pilot_applications').select('id,name,email,level,status,created_at').order('created_at',{ascending:true}),
     supabase.from('jgt_pilot_entitlements').select('id,user_id,cohort_wave,starts_at,ends_at,revoked_at').order('created_at',{ascending:false}),
     supabase.from('jgt_learning_events').select('id',{count:'exact',head:true}).eq('event_type','quiz_submitted'),
     supabase.from('jgt_pilot_feedback').select('id',{count:'exact',head:true}),
     supabase.from('jgt_pilot_feedback').select('id,theme_day,feedback_type,rating,most_valuable,difficult,improvement,willingness_level,willingness_complete,created_at').order('created_at',{ascending:false}).limit(30)
+    ,supabase.from('jgt_learning_events').select('id',{count:'exact',head:true}).eq('event_type','lesson_opened')
+    ,supabase.from('jgt_learning_events').select('user_id').eq('event_type','lesson_opened').limit(5000)
   ]);
   const waveCounts=[1,2,3].map(wave=>(entitlements||[]).filter(e=>e.cohort_wave===wave&&!e.revoked_at&&new Date(e.ends_at)>new Date()).length);
+  const visitCounts=new Map<string,number>();
+  for(const visit of lessonVisits||[]) visitCounts.set(visit.user_id,(visitCounts.get(visit.user_id)||0)+1);
+  const repeatLearners=[...visitCounts.values()].filter(count=>count>1).length;
   return <Layout><main className="member-page pilot-page">
     <PageHead eyebrow="JGT · Private administration" title="Founding Students." description="Review applications and allocate or revoke 30-day pilot access. This page is restricted to JGT administrators." />
     {params.error&&<p className="member-alert" role="alert">{params.error}</p>}
     {params.assigned&&<p className="member-success" role="status">Pilot access assigned.</p>}
     {params.revoked&&<p className="member-success" role="status">Pilot access revoked.</p>}{params.deleted&&<p className="member-success" role="status">Application record deleted.</p>}
-    <section className="pilot-admin-metrics"><article><strong>{applications?.length||0}</strong><span>Applications</span></article><article><strong>{quizSubmissions||0}</strong><span>Server-graded quiz submissions</span></article><article><strong>{feedbackCount||0}</strong><span>Feedback responses</span></article></section>
+    <section className="pilot-admin-metrics"><article><strong>{applications?.length||0}</strong><span>Applications</span></article><article><strong>{lessonOpens||0}</strong><span>Lesson visits</span></article><article><strong>{repeatLearners}</strong><span>Returning learners</span></article><article><strong>{quizSubmissions||0}</strong><span>Server-graded quiz submissions</span></article><article><strong>{feedbackCount||0}</strong><span>Feedback responses</span></article></section>
     <section className="member-panel"><h2>Wave capacity</h2><div className="pilot-admin-waves">{waveCounts.map((count,index)=><div key={index}><strong>{count}/{[20,30,50][index]}</strong><span>Wave {index+1}</span></div>)}</div></section>
     <section className="member-panel">
       <h2>Applications · {applications?.length||0}</h2>
