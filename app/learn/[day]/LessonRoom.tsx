@@ -13,7 +13,7 @@ export default function LessonRoom({day,title,japanese,romanji,action,actionRoma
   const [published,setPublished]=useState(false);
   const [tier,setTier]=useState('free');
   const [questions,setQuestions]=useState<Question[]>([]);
-  const [answers,setAnswers]=useState<Record<string,unknown>>({});
+  const [answers,setAnswers]=useState<Record<string,string>>({});
   const [result,setResult]=useState<any>(null);
   const [notice,setNotice]=useState('Loading lesson…');
   const [busy,setBusy]=useState(false);
