@@ -207,7 +207,7 @@ if (!themePageSource.includes("map(({answer,...question})=>question)")) fail('Da
 const dayOnePageSource = read('app/learn/1/page.tsx');
 if (!dayOnePageSource.includes('if(!access.allowed)')) fail('Day 1 must enforce server-side learning entitlement before rendering.');
 const themeQuizAction = read('app/actions/theme-quiz.ts');
-if (!themeQuizAction.includes('getJgtLearningAccess') || !themeQuizAction.includes('questions[index].answer')) fail('Theme quiz grading must verify account access and grade against server-side answers.');
+if (!themeQuizAction.includes('getJgtLearningAccess') || !themeQuizAction.includes('question.answer')) fail('Theme quiz grading must verify account access and grade against server-side answers.');
 const dayOneAction = read('app/actions/lesson-activities.ts');
 if (!dayOneAction.includes("rpc('jgt_submit_day_one_quiz'")) fail('Day 1 quiz must use the server-authoritative grading RPC.');
 const allocationSql = read('supabase/migrations/202612140005_jgt_atomic_pilot_allocation.sql');
