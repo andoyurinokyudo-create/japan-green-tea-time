@@ -1,12 +1,15 @@
 'use client';
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { useRouter } from 'next/navigation';
 import { getSupabaseBrowserClient } from '../../../lib/supabase/client';
 
 export default function AuthCallback() {
   const router = useRouter();
   const [message,setMessage] = useState('Confirming your JGT account…');
+  const started = useRef(false);
   useEffect(() => {
+    if (started.current) return;
+    started.current = true;
     const supabase = getSupabaseBrowserClient();
     if (!supabase) { setMessage('Account connection is not configured for this Preview.'); return; }
     const params = new URLSearchParams(window.location.search);
