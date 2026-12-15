@@ -2,7 +2,6 @@ import { Layout, PageHead } from '../../../components/Site';
 import LessonRoom from './LessonRoom';
 import { siteData } from '../../../data/site';
 import { notFound } from 'next/navigation';
-import { lessonEditorial } from '../../../data/lesson-content';
 
 type LessonTheme = {
   day: number;
@@ -51,7 +50,6 @@ export default async function LearnPage({ params }: { params: Promise<{ day: str
           action={theme.action_jp}
           actionRomaji={theme.action_romaji}
           videos={videos}
-          lessonContent={lessonEditorial[theme.day]}
           sourceLinks={theme.sourceUrls ? [...theme.sourceUrls] : theme.sourceUrl ? [{url:theme.sourceUrl,label:'Original JGT reference page'}] : []}
         />
       </main>
