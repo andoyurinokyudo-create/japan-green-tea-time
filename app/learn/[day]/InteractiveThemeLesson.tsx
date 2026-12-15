@@ -93,8 +93,10 @@ export default function InteractiveThemeLesson({ lesson, level }: { lesson: Publ
     const anchor = document.createElement('a');
     anchor.href = url;
     anchor.download = `jgt-day-${lesson.day}-${level}-writing.txt`;
+    document.body.appendChild(anchor);
     anchor.click();
-    URL.revokeObjectURL(url);
+    anchor.remove();
+    window.setTimeout(() => URL.revokeObjectURL(url), 1000);
   };
   const speak = (value: string) => {
     if (typeof window === 'undefined' || !('speechSynthesis' in window)) return;
