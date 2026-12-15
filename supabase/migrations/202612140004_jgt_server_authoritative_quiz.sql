@@ -59,6 +59,7 @@ begin
   v_key := case p_level
     when 'beginner' then array[1,0,1]
     when 'intermediate' then array[0,1,0]
+    when 'advanced' then array[1,0,2]
     else array[1,0,2]
   end;
 
