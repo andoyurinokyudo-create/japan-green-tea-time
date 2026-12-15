@@ -135,7 +135,7 @@ report.push('Total assessed questions: ' + (questionTotal + dayOneTotal));
 // This prevents account-saved quiz scores from drifting from server-rendered feedback.
 const gradingSql = read('supabase/migrations/202612150001_jgt_theme_quiz_grading.sql');
 const sqlKeys = new Map();
-for (const match of gradingSql.matchAll(/when '(\\d+):(beginner|intermediate|advanced)' then array\\[([0-2, ]+)\\]/g)) {
+for (const match of gradingSql.matchAll(/when '(\d+):(beginner|intermediate|advanced)' then array\[([0-2, ]+)\]/g)) {
   sqlKeys.set(match[1] + ':' + match[2], match[3].split(',').map(value => Number(value.trim())));
 }
 if (sqlKeys.size !== 81) fail('Theme quiz SQL must contain exactly 81 level-specific answer keys; found ' + sqlKeys.size + '.');
