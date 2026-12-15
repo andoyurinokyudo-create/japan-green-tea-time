@@ -43,7 +43,7 @@ export default function MemberSpace() {
   useEffect(() => {
     if (!supabase) { setLoading(false); return; }
     void refresh();
-    const { data: listener } = supabase.auth.onAuthStateChange(() => { void refresh(); });
+    const { data: listener } = supabase.auth.onAuthStateChange(() => { queueMicrotask(() => { void refresh(); }); });
     return () => listener.subscription.unsubscribe();
   }, [supabase]);
 
