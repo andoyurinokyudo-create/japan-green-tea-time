@@ -131,7 +131,8 @@ export const siteData = {
       "youtubeUrl": "",
       "youtubeLabel": "",
       "sourceUrls": [
-        { "url": "https://sites.google.com/view/moomiju?usp=sharing", "label": "Day 9 — Kanji source page" }
+        { "url": "https://sites.google.com/view/moomiju?usp=sharing", "label": "Day 9 — Kanji source page" },
+        { "url": "https://sites.google.com/view/oppppppo?usp=sharing", "label": "Day 9 — Shodō companion page" }
       ]
     },
     {
