@@ -1,0 +1,37 @@
+'use client';
+
+import { useEffect, useMemo, useState } from 'react';
+import Link from 'next/link';
+import { getSupabaseBrowserClient } from '../../../lib/supabase/client';
+
+type Question = { id: string; prompt: string; options: unknown; points: number; question_type: string; level: string };
+export default function LessonRoom({day,title,japanese,romanji,action,actionRomaji,videos}:{day:number;title:string;japanese:string;romanji:string;action:string;actionRomaji:string;videos:{url:string;label:string}[]}) {
+  const supabase = useMemo(()=>getSupabaseBrowserClient(),[]);
+  const [userId,setUserId]=useState<string|null>(null);
+  const [lessonId,setLessonId]=useState<string|null>(null);
+  const [tier,setTier]=useState('free');
+  const [questions,setQuestions]=useState<Question[]>([]);
+  const [answers,setAnswers]=useState<Record<string,unknown>>({});
+  const [result,setResult]=useState<any>(null);
+  const [notice,setNotice]=useState('Loading lesson…');
+  const [busy,setBusy]=useState(false);
+  useEffect(()=>{if(!supabase)return;let alive=true;(async()=>{
+    const [{data:{user}},{data:lessonRows}]=await Promise.all([supabase.auth.getUser(),supabase.from('jgt_lessons').select('id,content').eq('day_number',day).limit(1)]);
+    if(!alive)return;setUserId(user?.id??null);
+    const lesson=lessonRows?.[0];if(lesson){setLessonId(lesson.id);setNotice('Lesson record found. Editorial content is being prepared for this theme.');}
+    else setNotice('This lesson is being prepared for the member learning room.');
+    if(user){const {data:ms}=await supabase.from('jgt_memberships').select('tier,status,starts_at,expires_at').eq('user_id',user.id).eq('status','active').order('created_at',{ascending:false}).limit(5);const now=Date.now();const active=(ms??[]).find(m=>(!m.starts_at||new Date(m.starts_at).getTime()<=now)&&(!m.expires_at||new Date(m.expires_at).getTime()>now));if(active)setTier(active.tier);
+      if(lesson){const {data:q}=await supabase.from('jgt_quiz_questions').select('id,prompt,options,points,question_type,level').eq('lesson_id',lesson.id).order('sort_order');setQuestions((q??[]) as Question[]);}
+    }
+  })();return()=>{alive=false}},[supabase,day]);
+  async function saveProgress(){if(!supabase||!userId||!lessonId){setNotice('Sign in and wait for the lesson record to load before saving progress.');return;}setBusy(true);const {error}=await supabase.from('jgt_lesson_progress').upsert({user_id:userId,lesson_id:lessonId,status:'in_progress',progress_percent:50,updated_at:new Date().toISOString()},{onConflict:'user_id,lesson_id'});setNotice(error?error.message:'Your progress has been saved.');setBusy(false);}
+  async function submitQuiz(){if(!supabase||!lessonId){setNotice('Quiz is not available yet for this lesson.');return;}setBusy(true);const {data,error}=await supabase.rpc('submit_jgt_quiz',{p_lesson_id:lessonId,p_answers:answers});if(error)setNotice(error.message);else{setResult(data);setNotice('Your quiz has been marked securely.');}setBusy(false);}
+  const allowed=tier==='complete'||tier==='lifetime'||tier=== 'beginner'||tier==='intermediate'||tier==='advanced';
+  return <section className="lesson-room">
+    <div className="lesson-overview"><div className="tag">Day {day} / 28</div><h2>{japanese} · {romanji}</h2><p>Today's action: <strong>{action} — {actionRomaji}</strong></p><p>Build your Japanese through language, stories, listening and real-life practice. This is the connected lesson workspace; the full original editorial material is being transferred and reviewed before publication.</p><button className="button" onClick={saveProgress} disabled={busy||!userId}>Save learning progress</button><p className="member-message" role="status">{notice}</p></div>
+    {videos.length>0&&<div className="lesson-media"><div className="eyebrow">Watch and discover</div>{videos.map(v=><p key={v.url}><a className="textlink" href={v.url} target="_blank" rel="noreferrer">{v.label} ↗</a></p>)}</div>}
+    <div className="lesson-practice"><div className="eyebrow">Practice room</div><h2>Put your Japanese into action.</h2><p>Use the vocabulary and phrases from the theme to create a short conversation. Your saved progress will be available when you return.</p><div className="notice">Speaking prompts, audio recordings and the full three-level lesson text will be added after the original source material and recordings have been checked.</div></div>
+    <div className="lesson-quiz"><div className="eyebrow">Member challenge</div><h2>Knowledge check</h2>{!userId?<p><Link href="/your-jgt-space">Sign in</Link> to check your membership and access any available quizzes.</p>:!allowed?<p>Quiz access requires an active JGT membership. <Link href="/membership">Explore membership →</Link></p>:questions.length===0?<p>No quiz questions have been approved for this lesson yet. Quiz content will appear here once added.</p>:<>{questions.map((q,i)=><div className="lesson-question" key={q.id}><h3>{i+1}. {q.prompt}</h3>{Array.isArray(q.options)&&q.options.map((opt:any,index:number)=><label className="lesson-option" key={index}><input type="radio" name={q.id} checked={answers[q.id]===opt} onChange={()=>setAnswers(a=>({...a,[q.id]:opt}))}/>{String(opt)}</label>)}</div>)}<button className="button" onClick={submitQuiz} disabled={busy||Object.keys(answers).length!==questions.length}>Submit answers</button>{result&&<div className="notice">Score: {result.score} / {result.max_score} ({result.percentage}%). {JSON.stringify(result.feedback)}</div>}</>}
+    </div>
+  </section>;
+}
