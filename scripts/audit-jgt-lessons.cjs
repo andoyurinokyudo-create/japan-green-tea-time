@@ -18,8 +18,15 @@ function findVariable(source, name) {
   visit(source);
   return found;
 }
+function unwrap(node) {
+  while (node && (ts.isAsExpression(node) || ts.isSatisfiesExpression(node) || ts.isParenthesizedExpression(node))) {
+    node = node.expression;
+  }
+  return node;
+}
 function properties(node) {
-  return ts.isObjectLiteralExpression(node) ? node.properties.filter(ts.isPropertyAssignment) : [];
+  node = unwrap(node);
+  return node && ts.isObjectLiteralExpression(node) ? node.properties.filter(ts.isPropertyAssignment) : [];
 }
 function prop(node, name) {
   return properties(node).find(item => {
@@ -28,9 +35,11 @@ function prop(node, name) {
   })?.initializer;
 }
 function string(node) {
+  node = unwrap(node);
   return node && (ts.isStringLiteral(node) || ts.isNoSubstitutionTemplateLiteral(node)) ? node.text : '';
 }
 function array(node) {
+  node = unwrap(node);
   return node && ts.isArrayLiteralExpression(node) ? node.elements : [];
 }
 function fail(message) { errors.push(message); }
