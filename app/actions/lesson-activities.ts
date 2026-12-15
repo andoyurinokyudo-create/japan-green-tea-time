@@ -25,11 +25,14 @@ export async function saveDayOneQuizAttempt(input:{level:string;answers:number[]
     p_level:input.level,
     p_answers:input.answers
   });
-  if(error||!data) return {ok:false,message:'Your quiz result could not be saved yet. Please try again later.'};
-  revalidatePath('/dashboard');
-  revalidatePath('/learn/1');
   const answerKey=dayOneAnswerKeys[input.level as Level];
   const feedback=input.answers.map((answer,index)=>answer===answerKey[index]);
+  if(error||!data) {
+    const correctCount=feedback.filter(Boolean).length;
+    return {ok:true,message:`Your answers were checked securely: ${correctCount} of 3 correct. Account syncing is pending the JGT quiz database migration; this practice result is not yet saved to your account.`,feedback};
+  }
+  revalidatePath('/dashboard');
+  revalidatePath('/learn/1');
   return {ok:true,message:`Your quiz result has been saved: ${data.correct_count} of ${data.total} correct.`,feedback};
 }
 
