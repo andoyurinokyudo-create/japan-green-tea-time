@@ -12,7 +12,7 @@ const plans = [
 const benefits = [
   'All 28 Japanese learning themes',
   'Three guided learning levels, from Beginner to Advanced',
-  'Yurino and native-speaker audio',
+  'Japanese listening and pronunciation practice',
   'Listening, speaking, vocabulary and grammar practice',
   'Interactive quizzes with detailed explanations',
   'Learning progress and revision tools',
@@ -71,6 +71,7 @@ export default function Membership() {
               <div className="benefit" key={benefit}><span>{String(index + 1).padStart(2, '0')}</span><p>{benefit}</p></div>
             ))}
           </div>
+          <p className="pricing-footnote">Current lessons use original JGT podcast/video materials and device-based Japanese text-to-speech where supported. Separate studio recordings by Yurino and a native speaker are not yet embedded in the lesson library.</p>
         </section>
 
         <section className="section membership-levels">
