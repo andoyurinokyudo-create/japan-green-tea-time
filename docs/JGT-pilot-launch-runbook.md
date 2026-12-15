@@ -8,7 +8,7 @@ This runbook is for the authorised JGT operator. The pilot is not open until eve
 - No database migration in this pilot branch has been applied to the connected Supabase project.
 - No pilot entitlements have been granted and no payments are involved.
 - The branch contains 28 interactive theme lessons: Day 1 is implemented separately, and Days 2–28 are in the interactive lesson catalogue. Content and media still require editorial review; CI audits structure, not pedagogical accuracy.
-- A separate staging database is not currently available because the Supabase Free organisation has reached its two-project limit. Do not create a paid branch or project without explicit approval.
+- A separate staging database is not currently available because the Supabase organisation has reached its two-project limit. A development branch quote is US$0.01344/hour; no branch has been created. Obtain explicit approval for this recurring cost before proceeding.
 
 ## Database rollout
 Apply these migrations in order to a dedicated non-production Supabase project first:
@@ -73,6 +73,7 @@ The database function enforces each wave's current capacity. The operator should
 - Review the 28 interactive lesson set for Japanese accuracy, clarity, cultural nuance and media accuracy before inviting external testers.
 - Add accessibility, mobile Safari/iPad, email deliverability and end-to-end tests.
 - Review data retention, analytics consent and cross-border privacy obligations with an appropriate adviser.
+- Review the Supabase Auth warning that leaked-password protection is disabled; enable it only after checking sign-in and reset flows.
 
 ## Release boundaries
 Preview only. Do not merge the development branch, apply migrations to the existing production Supabase project, switch on public applications, invite the public, change membership prices, or enable payments without explicit approval.
