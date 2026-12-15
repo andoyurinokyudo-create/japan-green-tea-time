@@ -6,7 +6,7 @@ import { getSupabaseBrowserClient } from '../../../lib/supabase/client';
 import type { LessonEditorial } from '../../../data/lesson-content';
 
 type Question = { id: string; prompt: string; options: unknown; points: number; question_type: string; level: string };
-export default function LessonRoom({day,title,japanese,romanji,action,actionRomaji,videos,lessonContent}:{day:number;title:string;japanese:string;romanji:string;action:string;actionRomaji:string;videos:{url:string;label:string}[];lessonContent:LessonEditorial}) {
+export default function LessonRoom({day,title,japanese,romanji,action,actionRomaji,videos,lessonContent,sourceUrl}:{day:number;title:string;japanese:string;romanji:string;action:string;actionRomaji:string;videos:{url:string;label:string}[];lessonContent:LessonEditorial;sourceUrl?:string}) {
   const supabase = useMemo(()=>getSupabaseBrowserClient(),[]);
   const [userId,setUserId]=useState<string|null>(null);
   const [lessonId,setLessonId]=useState<string|null>(null);
@@ -32,6 +32,7 @@ export default function LessonRoom({day,title,japanese,romanji,action,actionRoma
   return <section className="lesson-room">
     <div className="lesson-overview"><div className="tag">Day {day} / 28</div><h2>{japanese} · {romanji}</h2><p>Today's action: <strong>{action} — {actionRomaji}</strong></p><p>Build your Japanese through language, stories, listening and real-life practice. This is the connected lesson workspace; the full original editorial material is being transferred and reviewed before publication.</p><button className="button" onClick={()=>saveProgress(false)} disabled={busy||!userId}>Save learning progress</button> <button className="button light" onClick={()=>saveProgress(true)} disabled={busy||!userId}>Mark as complete</button><p className="member-message" role="status">{notice}</p></div>
     <div className="lesson-practice">
+      {sourceUrl&&<p><a className="textlink" href={sourceUrl} target="_blank" rel="noreferrer">Open the original JGT reference page ↗</a></p>}
       <div className="eyebrow">The lesson · 本日のレッスン</div>
       <h2>Discover the theme.</h2>
       <p>{lessonContent.overview}</p>
