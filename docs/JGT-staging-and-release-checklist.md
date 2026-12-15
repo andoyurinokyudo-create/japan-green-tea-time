@@ -11,9 +11,20 @@ This document describes the safe next steps for the JGT learning-engine pilot. I
 - Creator Studio: `/creator-studio` (read-only; requires trusted `app_metadata.role = jgt_admin`)
 - The approved V10 production site, membership prices, Stripe settings and live learner records are outside this branch's release boundary.
 
+## Environment verification recorded 15 December 2026
+
+- Connected JGT Supabase project: `ukcflsfmhipmdlkwvysh`, status `ACTIVE_HEALTHY`.
+- The connected project currently reports three applied migrations. The eight learning-engine/pilot migrations in this branch are not applied.
+- No Supabase development branches currently exist.
+- A Supabase development branch quote was returned at **US$0.01344 per hour**. It has not been created; explicit cost approval is required before creation.
+- Supabase security advisors currently report leaked-password protection disabled. This is a warning to review and enable in a controlled auth-security change; it has not been changed.
+- GitHub Actions run #202 on commit `6bb9684dd740b12a7b29b6068501a3c59a451b73` passed the lesson audit, TypeScript validation and Next.js production build.
+- Vercel deployment listing and Preview creation were both rejected with HTTP 403 (not authorised). No new Preview was created and no Production deployment was attempted.
+- The pull request description must be kept aligned with the actual latest commit and CI state.
+
 ## Required before enabling central progress sync or a full CMS
 
-1. Provision a dedicated Supabase staging project. The current free organisation has reached its two-project limit; do not delete or pause another project and do not upgrade a plan without approval.
+1. Provision a dedicated Supabase staging project or development branch. The current organisation has reached its two-project limit. A branch quote of US$0.01344/hour has been returned but no branch has been created. Obtain explicit cost approval before creating it; do not delete or pause another project or upgrade a plan.
 2. Connect the staging project's URL and public anon/publishable key to the Vercel Preview environment only. Keep Production environment variables unchanged.
 3. Apply the eight additive JGT migrations to staging in timestamp order, beginning with `202612140001_jgt_learning_engine.sql` and ending with `202612150001_jgt_theme_quiz_grading.sql`. Review each migration and its RLS policies before applying it.
 4. Test with separate anonymous, ordinary learner, single-level member, Complete/Lifetime member, Founding Student and administrator accounts.
@@ -34,8 +45,8 @@ This document describes the safe next steps for the JGT learning-engine pilot. I
 ## Release gate
 
 - Latest GitHub Actions TypeScript validation and production build must pass on the exact PR head.
-- A Vercel Preview must be built from that same commit and manually checked on iPad and desktop.
-- Supabase staging migration, RLS and role tests must pass.
+- A Vercel Preview must be built from that same commit and manually checked on iPad and desktop. Current Vercel API access returned HTTP 403, so deployment access must be restored before this gate can pass.
+- Supabase staging migration, RLS and role tests must pass. Review the current leaked-password-protection warning and enable protection after confirming the user-facing auth impact.
 - The user must review and approve the preview.
 - Only then should the PR be considered for merge. Do not merge, publish Production, change payment settings or modify membership pricing without explicit approval.
 
