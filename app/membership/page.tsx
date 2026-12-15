@@ -12,7 +12,7 @@ const plans = [
 const benefits = [
   'All 28 Japanese learning themes',
   'Three guided learning levels, from Beginner to Advanced',
-  'Yurino and native-speaker audio',
+  'Japanese listening and pronunciation practice',
   'Listening, speaking, vocabulary and grammar practice',
   'Interactive quizzes with detailed explanations',
   'Learning progress and revision tools',
@@ -36,6 +36,7 @@ export default function Membership() {
             <h2>Learn Japanese.<br /><i>Discover the culture.</i></h2>
             <p>Move beyond memorising words. Build practical Japanese through original JGT themes, authentic stories, audio and carefully structured practice.</p>
             <Link className="button" href="/themes">Explore the 28 themes</Link>
+            <p className="sample-entry-link"><Link className="textlink" href="/sample/food">Try a free Japanese lesson sample →</Link></p>
           </div>
           <div className="membership-mark" aria-label="Japan Green Tea Time membership">
             <span>JGT</span>
@@ -70,6 +71,7 @@ export default function Membership() {
               <div className="benefit" key={benefit}><span>{String(index + 1).padStart(2, '0')}</span><p>{benefit}</p></div>
             ))}
           </div>
+          <p className="pricing-footnote">Current lessons use original JGT podcast/video materials and device-based Japanese text-to-speech where supported. Separate studio recordings by Yurino and a native speaker are not yet embedded in the lesson library.</p>
         </section>
 
         <section className="section membership-levels">

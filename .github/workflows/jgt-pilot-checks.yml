@@ -1,0 +1,36 @@
+name: JGT pilot checks
+
+on:
+  push:
+    branches:
+      - jgt-learning-engine-pilot
+  pull_request:
+    branches:
+      - integrate-original-google-sites
+
+permissions:
+  contents: read
+
+jobs:
+  typecheck:
+    name: TypeScript validation
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Install dependencies
+        run: npm install --no-package-lock
+      - name: Audit all 28 JGT lessons
+        run: npm run audit:jgt
+      - name: Type-check the application
+        run: npm run lint
+      - name: Production build with non-secret placeholders
+        run: npm run build
+        env:
+          NEXT_PUBLIC_SUPABASE_URL: https://build-check.supabase.co
+          NEXT_PUBLIC_SUPABASE_ANON_KEY: build-check-placeholder
