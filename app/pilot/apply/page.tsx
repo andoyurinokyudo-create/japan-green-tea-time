@@ -15,7 +15,7 @@ export default async function PilotApplyPage({searchParams}:{searchParams:Promis
       {!params.sent&&applicationsOpen&&<form action={submitPilotApplication} className="member-form">
         <label>Your name<input name="name" autoComplete="name" maxLength={100} required /></label>
         <label>Email address<input name="email" type="email" autoComplete="email" maxLength={254} required /></label>
-        <label>Current Japanese level<select name="level" required defaultValue=""><option value="" disabled>Select your level</option><option value="beginner">Beginner</option><option value="intermediate">Intermediate</option><option value="advanced">Advanced</option><option value="unsure">Not sure yet</option></select></label>
+        <label>Current Japanese level<select name="level" required defaultValue=""><option value="" disabled>Select your level</option><option value="beginner">Beginner</option><option value="intermediate">Intermediate</option><option value="advanced">Advanced</option></select></label>
         <label>What interests you about Japan Green Tea Time?<textarea name="interest" rows={4} maxLength={1200} placeholder="Tell us what you hope to learn or experience." required /></label>
         <label className="pilot-consent"><input type="checkbox" name="privacy_ack" value="yes" required /> I have read the <Link href="/pilot/privacy">pilot privacy information</Link> and understand that this is an application, not a confirmed place.</label>
         <label className="pilot-consent"><input type="checkbox" name="updates_opt_in" value="yes" /> I would also like to receive occasional JGT news and future learning announcements. (Optional)</label>
