@@ -45,8 +45,6 @@ export default function InteractiveThemeLesson({ lesson, level }: { lesson: Them
 
   const saveLocalRecord = (next: { writing?: string; bestScore?: number | null; lastScore?: number | null; attempts?: number }) => {
     try {
-      const existing = window.localStorage.getItem(storageKey);
-      const previous = existing ? JSON.parse(existing) as Record<string, unknown> : {};
       window.localStorage.setItem(storageKey, JSON.stringify({
         version: 1,
         writing: next.writing ?? writing,
