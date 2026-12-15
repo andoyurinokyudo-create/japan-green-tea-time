@@ -223,6 +223,11 @@ if (!writingAction.includes("from('jgt_writing_drafts').upsert") || !writingActi
 report.push('Premium lesson gates, answer-key isolation and account access checks');
 report.push('Founding Student 30-day expiry, admin-only allocation and closed intake');
 report.push('Writing drafts are account-scoped with row-level security');
+const progressMigration = read('supabase/migrations/202612150003_jgt_progress_uniqueness.sql');
+if (!progressMigration.includes('unique index') || !progressMigration.includes('user_id, theme_day, learning_level')) fail('Lesson progress must have a unique account/day/level key for cross-device writes.');
+const progressAction = read('app/actions/learning.ts');
+if (!progressAction.includes(".upsert({") || !progressAction.includes("onConflict:'user_id,theme_day,learning_level'")) fail('Lesson completion must use an atomic account/day/level upsert.');
+report.push('Lesson completion uses an atomic cross-device upsert');
 
 if (errors.length) {
   console.error('JGT content audit failed:');
