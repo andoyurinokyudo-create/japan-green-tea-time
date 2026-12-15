@@ -143,7 +143,15 @@ for (const entry of lessons) {
   const day = Number(entry.name.text);
   const questions = prop(entry.initializer, 'questions');
   for (const level of ['beginner','intermediate','advanced']) {
-    const expected = array(prop(questions, level)).map(item => Number(item.arguments[2]?.text));
+    const expected = array(prop(questions, level)).map(item => {
+      const prompt = string(item.arguments[0]);
+      const choices = array(item.arguments[1]);
+      const original = Number(item.arguments[2]?.text);
+      let hash = 5381;
+      for (let index = 0; index < prompt.length; index++) hash = ((hash * 33) ^ prompt.charCodeAt(index)) >>> 0;
+      const offset = hash % choices.length;
+      return (original - offset + choices.length) % choices.length;
+    });
     const actual = sqlKeys.get(day + ':' + level);
     if (!actual || JSON.stringify(actual) !== JSON.stringify(expected)) {
       fail('Database answer key mismatch for Day ' + day + ' ' + level + '.');
@@ -151,6 +159,22 @@ for (const entry of lessons) {
   }
 }
 report.push('81 database quiz answer keys match the lesson source');
+const answerPositionCounts = [0,0,0];
+for (const entry of lessons) {
+  const questions = prop(entry.initializer, 'questions');
+  for (const level of ['beginner','intermediate','advanced']) {
+    for (const item of array(prop(questions, level))) {
+      const prompt = string(item.arguments[0]);
+      const choices = array(item.arguments[1]);
+      let hash = 5381;
+      for (let index = 0; index < prompt.length; index++) hash = ((hash * 33) ^ prompt.charCodeAt(index)) >>> 0;
+      const offset = hash % choices.length;
+      answerPositionCounts[(Number(item.arguments[2]?.text) - offset + choices.length) % choices.length]++;
+    }
+  }
+}
+if (answerPositionCounts.some(count => count < 50)) fail('Correct answer positions must be distributed across all three options; found ' + answerPositionCounts.join('/'));
+report.push('Correct answer positions are distributed: ' + answerPositionCounts.join(' / '));
 
 
 if (errors.length) {
