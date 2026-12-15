@@ -29,6 +29,10 @@ export default function LessonRoom({day,title,japanese,romanji,action,actionRoma
   async function saveProgress(complete=false){if(!supabase||!userId||!lessonId){setNotice('Sign in and wait for the lesson record to load before saving progress.');return;}setBusy(true);const {data:existing}=await supabase.from('jgt_lesson_progress').select('status,progress_percent,completed_at').eq('user_id',userId).eq('lesson_id',lessonId).maybeSingle();const percent=Math.max(existing?.progress_percent??0,complete?100:50);const isComplete=complete||existing?.status==='completed'||percent>=100;const now=new Date().toISOString();const {error}=await supabase.from('jgt_lesson_progress').upsert({user_id:userId,lesson_id:lessonId,status:isComplete?'completed':'in_progress',progress_percent:percent,completed_at:isComplete?(existing?.completed_at??now):null,updated_at:now},{onConflict:'user_id,lesson_id'});setNotice(error?error.message:(isComplete?'Lesson marked complete.':'Your progress has been saved.'));setBusy(false);}
   async function submitQuiz(){if(!supabase||!lessonId){setNotice('Quiz is not available yet for this lesson.');return;}setBusy(true);const {data,error}=await supabase.rpc('submit_jgt_quiz',{p_lesson_id:lessonId,p_answers:answers});if(error)setNotice(error.message);else{await saveProgress(false);setResult(data);setNotice('Your quiz has been marked securely and your lesson progress has been saved.');}setBusy(false);}
   const allowed=tier==='complete'||tier==='lifetime'||tier==='beginner'||tier==='intermediate'||tier==='advanced';
+  const allLevels=Object.values(lessonContent.levels);
+  const visibleLevels=tier==='complete'||tier==='lifetime'?allLevels:tier==='beginner'?[lessonContent.levels.beginner]:tier==='intermediate'?[lessonContent.levels.intermediate]:tier==='advanced'?[lessonContent.levels.advanced]:day===1?allLevels:[];
+  const visibleVocabulary=tier==='free'&&day!==1?lessonContent.vocabulary.slice(0,2):lessonContent.vocabulary;
+  const lockedLevels=allLevels.filter(level=>!visibleLevels.some(visible=>visible.label===level.label));
   return <section className="lesson-room">
     <div className="lesson-overview"><div className="tag">Day {day} / 28</div><h2>{japanese} · {romanji}</h2><p>Today's action: <strong>{action} — {actionRomaji}</strong></p><p>Build your Japanese through language, stories, listening and real-life practice. These are original preview drafts; the source pages and episode-specific material are still being checked before publication.</p><button className="button" onClick={()=>saveProgress(false)} disabled={busy||!userId}>Save learning progress</button> <button className="button light" onClick={()=>saveProgress(true)} disabled={busy||!userId}>Mark as complete</button><p className="member-message" role="status">{notice}</p></div>
     <div className="lesson-practice">
@@ -43,8 +47,9 @@ export default function LessonRoom({day,title,japanese,romanji,action,actionRoma
         <p>{lessonContent.phrase.romaji}</p>
         <p>{lessonContent.phrase.meaning}</p>
       </div>
+      {day===1&&tier==='free'&&<div className="tag">Free sample lesson · 無料サンプル</div>}
       <div className="eyebrow" style={{marginTop:28}}>Vocabulary · 語彙</div>
-      <div className="grid">{lessonContent.vocabulary.map((word)=><article className="tile" key={word.japanese}><h3>{word.japanese}</h3><p>{word.kana} · {word.romaji}</p><small>{word.meaning}</small></article>)}</div>
+      <div className="grid">{visibleVocabulary.map((word)=><article className="tile" key={word.japanese}><h3>{word.japanese}</h3><p>{word.kana} · {word.romaji}</p><small>{word.meaning}</small></article>)}</div>
       <div className="eyebrow" style={{marginTop:28}}>Romaji reading guide · ローマ字</div>
       <div className="notice">
         <p>Romaji is a pronunciation bridge, not a replacement for kana and kanji. Read the Japanese first, then use romaji to check the sound.</p>
@@ -72,13 +77,18 @@ export default function LessonRoom({day,title,japanese,romanji,action,actionRoma
       </div>
       <div className="eyebrow" style={{marginTop:28}}>Choose your learning depth</div>
       <div className="grid">
-        {Object.values(lessonContent.levels).map((level)=><article className="tile" key={level.label}>
+        {visibleLevels.map((level)=><article className="tile" key={level.label}>
           <small>{level.label} · {level.jlpt}</small>
           <h3>{level.focus}</h3>
           <p><strong>Language focus</strong><br/>{level.grammar}</p>
           <p><strong>Try it</strong><br/>{level.practice}</p>
         </article>)}
       </div>
+      {lockedLevels.length>0&&<div className="notice" style={{marginTop:20}}>
+        <strong>{tier==='free'?'Unlock the full learning pathway':'Explore all three levels'}</strong>
+        <p>{tier==='free'?'This is a free theme preview. The full lesson pathways and premium learning materials are available with a JGT membership. Day 1 is the free sample lesson.':`Your ${tier} membership includes the ${tier} pathway. The Complete membership opens Beginner, Intermediate and Advanced together.`}</p>
+        <p><Link className="textlink" href="/membership">View JGT membership levels →</Link></p>
+      </div>}
       <div className="notice" style={{marginTop:20}}><strong>Your reflection</strong><p>{lessonContent.reflection}</p></div>
     </div>
     {videos.length>0&&<div className="lesson-media"><div className="eyebrow">Watch and discover</div>{videos.map(v=><p key={v.url}><a className="textlink" href={v.url} target="_blank" rel="noreferrer">{v.label} ↗</a></p>)}</div>}
