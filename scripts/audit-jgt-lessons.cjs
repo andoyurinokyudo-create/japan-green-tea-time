@@ -128,7 +128,30 @@ for (const level of ['beginner','intermediate','advanced']) {
 }
 if (dayOneTotal !== 9) fail('Day 1 must contain 9 quiz questions; found ' + dayOneTotal + '.');
 report.push('Day 1 · ' + dayOneTotal + ' questions');
+
 report.push('Total assessed questions: ' + (questionTotal + dayOneTotal));
+
+// Keep the database grading answer keys identical to the lesson source.
+// This prevents account-saved quiz scores from drifting from server-rendered feedback.
+const gradingSql = read('supabase/migrations/202612150001_jgt_theme_quiz_grading.sql');
+const sqlKeys = new Map();
+for (const match of gradingSql.matchAll(/when '(\\d+):(beginner|intermediate|advanced)' then array\\[([0-2, ]+)\\]/g)) {
+  sqlKeys.set(match[1] + ':' + match[2], match[3].split(',').map(value => Number(value.trim())));
+}
+if (sqlKeys.size !== 81) fail('Theme quiz SQL must contain exactly 81 level-specific answer keys; found ' + sqlKeys.size + '.');
+for (const entry of lessons) {
+  const day = Number(entry.name.text);
+  const questions = prop(entry.initializer, 'questions');
+  for (const level of ['beginner','intermediate','advanced']) {
+    const expected = array(prop(questions, level)).map(item => Number(item.arguments[2]?.text));
+    const actual = sqlKeys.get(day + ':' + level);
+    if (!actual || JSON.stringify(actual) !== JSON.stringify(expected)) {
+      fail('Database answer key mismatch for Day ' + day + ' ' + level + '.');
+    }
+  }
+}
+report.push('81 database quiz answer keys match the lesson source');
+
 
 if (errors.length) {
   console.error('JGT content audit failed:');
