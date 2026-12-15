@@ -38,3 +38,15 @@ This document describes the safe next steps for the JGT learning-engine pilot. I
 - Supabase staging migration, RLS and role tests must pass.
 - The user must review and approve the preview.
 - Only then should the PR be considered for merge. Do not merge, publish Production, change payment settings or modify membership pricing without explicit approval.
+
+## Personal vocabulary workbook QA
+
+The protected `/learn/workbook` route stores a learner's vocabulary notebook locally on the current device. Before release, verify:
+
+- Anonymous users are redirected to sign-in; signed-in users without active membership or a current Founding Student entitlement are redirected to membership.
+- The workbook key is scoped to the signed-in account so two accounts sharing a device do not see each other's notebook.
+- New vocabulary items accept Japanese, meaning, optional kana reading, romaji and example sentences.
+- Items appear in the correct theme filter and due-review list.
+- “I remembered it” advances the 1 / 3 / 7 / 14 / 28-day review schedule; “Practise again tomorrow” resets the interval.
+- Export produces a readable UTF-8 text backup with all saved items.
+- Test local storage unavailable, malformed stored data and account switching. The page must explain that records are device-local and not account-synced.
