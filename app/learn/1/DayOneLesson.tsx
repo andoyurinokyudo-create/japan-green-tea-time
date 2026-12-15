@@ -1,25 +1,25 @@
 'use client';
 
-import { useMemo, useState } from 'react';
+import { useState } from 'react';
 import { saveDayOneQuizAttempt, saveDayOneVocabulary } from '../../actions/lesson-activities';
 
 type Level = 'beginner' | 'intermediate' | 'advanced';
 
-const quizzes: Record<Level, {q:string; choices:string[]; answer:number; why:string}[]> = {
+const quizzes: Record<Level, {q:string; choices:string[]; why:string}[]> = {
   beginner: [
-    {q:'What does 食べ物 (tabemono) mean?',choices:['Drink','Food','Restaurant'],answer:1,why:'食べ物 means food. 食べる (taberu) is the verb “to eat”.'},
-    {q:'How do you politely say “This one, please”?',choices:['これをください。','おいしいです。','これは何ですか。'],answer:0,why:'これをください is a useful phrase when ordering or pointing to an item.'},
-    {q:'Complete: ご飯 ___ 好きです。',choices:['を','が','に'],answer:1,why:'好きです is commonly paired with が to mark the thing liked.'}
+    {q:'What does 食べ物 (tabemono) mean?',choices:['Drink','Food','Restaurant'],why:'食べ物 means food. 食べる (taberu) is the verb “to eat”.'},
+    {q:'How do you politely say “This one, please”?',choices:['これをください。','おいしいです。','これは何ですか。'],why:'これをください is a useful phrase when ordering or pointing to an item.'},
+    {q:'Complete: ご飯 ___ 好きです。',choices:['を','が','に'],why:'好きです is commonly paired with が to mark the thing liked.'}
   ],
   intermediate: [
-    {q:'What does 材料 (zairyō) mean?',choices:['Ingredients','Dessert','Restaurant'],answer:0,why:'材料 refers to the ingredients or materials used to make something.'},
-    {q:'Which question asks what is inside a dish?',choices:['おすすめは何ですか。','これは何が入っていますか。','どんな料理が好きですか。'],answer:1,why:'何が入っていますか asks what ingredients are included.'},
-    {q:'Which means “I like cooking”?',choices:['料理を作るのが好きです。','料理を食べました。','料理は辛いです。'],answer:0,why:'A dictionary-form verb + のが好きです expresses an activity you enjoy.'}
+    {q:'What does 材料 (zairyō) mean?',choices:['Ingredients','Dessert','Restaurant'],why:'材料 refers to the ingredients or materials used to make something.'},
+    {q:'Which question asks what is inside a dish?',choices:['おすすめは何ですか。','これは何が入っていますか。','どんな料理が好きですか。'],why:'何が入っていますか asks what ingredients are included.'},
+    {q:'Which means “I like cooking”?',choices:['料理を作るのが好きです。','料理を食べました。','料理は辛いです。'],why:'A dictionary-form verb + のが好きです expresses an activity you enjoy.'}
   ],
   advanced: [
-    {q:'Which word means texture or mouthfeel?',choices:['産地','食感','旬'],answer:1,why:'食感 (shokkan) describes the texture or mouthfeel of food.'},
-    {q:'思ったよりあっさりしています means…',choices:['It is lighter than I expected.','It is more expensive than I expected.','It is hotter than I expected.'],answer:0,why:'思ったより means “than I expected”; あっさり describes a light flavour.'},
-    {q:'Which phrase means “depending on the region”?',choices:['地域のために','地域のように','地域によって'],answer:2,why:'～によって can express variation depending on place or circumstance.'}
+    {q:'Which word means texture or mouthfeel?',choices:['産地','食感','旬'],why:'食感 (shokkan) describes the texture or mouthfeel of food.'},
+    {q:'思ったよりあっさりしています means…',choices:['It is lighter than I expected.','It is more expensive than I expected.','It is hotter than I expected.'],why:'思ったより means “than I expected”; あっさり describes a light flavour.'},
+    {q:'Which phrase means “depending on the region”?',choices:['地域のために','地域のように','地域によって'],why:'～によって can express variation depending on place or circumstance.'}
   ]
 };
 
@@ -49,11 +49,12 @@ export default function DayOneLesson({level}:{level:Level}) {
   const [answers,setAnswers]=useState<Record<number,number>>({});
   const [scenario,setScenario]=useState(0);
   const [showResults,setShowResults]=useState(false);
+  const [quizFeedback,setQuizFeedback]=useState<boolean[]|null>(null);
   const [savingQuiz,setSavingQuiz]=useState(false);
   const [saveMessage,setSaveMessage]=useState('');
   const [savedWords,setSavedWords]=useState<string[]>([]);
   const questions=quizzes[level];
-  const score=useMemo(()=>questions.filter((q,i)=>answers[i]===q.answer).length,[answers,questions]);
+  const score=quizFeedback?.filter(Boolean).length??0;
   const speak=(text:string)=> {
     if (typeof window==='undefined' || !('speechSynthesis' in window)) return;
     window.speechSynthesis.cancel();
@@ -108,8 +109,8 @@ export default function DayOneLesson({level}:{level:Level}) {
 
     <section className="dayone-section dayone-quiz">
       <div className="eyebrow">06 · CHALLENGE</div><h2>Food culture quiz.</h2><p>Choose one answer for each question. You can change your answers before checking.</p>
-      {questions.map((q,i)=><fieldset key={q.q}><legend>{i+1}. {q.q}</legend>{q.choices.map((choice,j)=><label key={choice}><input type="radio" name={'q'+i} checked={answers[i]===j} onChange={()=>{setAnswers(a=>({...a,[i]:j}));setShowResults(false)}} />{choice}</label>)}{showResults&&<div className={answers[i]===q.answer?'correct':'incorrect'}>{answers[i]===q.answer?'Correct. ':'Not quite. '}{q.why}</div>}</fieldset>)}
-      <button className="dayone-check" type="button" disabled={Object.keys(answers).length!==questions.length||savingQuiz} onClick={async()=>{setShowResults(true);setSavingQuiz(true);setSaveMessage('');const result=await saveDayOneQuizAttempt({level,answers:questions.map((_,i)=>answers[i]),score});setSaveMessage(result.message);setSavingQuiz(false);}}> {savingQuiz?'Saving…':'Check answers & save result'}</button>
+      {questions.map((q,i)=><fieldset key={q.q}><legend>{i+1}. {q.q}</legend>{q.choices.map((choice,j)=><label key={choice}><input type="radio" name={'q'+i} checked={answers[i]===j} onChange={()=>{setAnswers(a=>({...a,[i]:j}));setShowResults(false);setQuizFeedback(null)}} />{choice}</label>)}{quizFeedback && <div className={quizFeedback[i]?'correct':'incorrect'}>{quizFeedback[i]?'Correct. ':'Not quite. '}{q.why}</div>}</fieldset>)}
+      <button className="dayone-check" type="button" disabled={Object.keys(answers).length!==questions.length||savingQuiz} onClick={async()=>{setSavingQuiz(true);setSaveMessage('');const result=await saveDayOneQuizAttempt({level,answers:questions.map((_,i)=>answers[i]),score});setSaveMessage(result.message);if(result.ok){setQuizFeedback(result.feedback);setShowResults(true);}setSavingQuiz(false);}}> {savingQuiz?'Saving…':'Check answers & save result'}</button>
       {saveMessage&&<p className="dayone-save-message" role="status">{saveMessage}</p>}
       {showResults&&<p className="dayone-score" role="status">You scored {score} out of {questions.length}. {score===questions.length?'Excellent work!':'Review the explanations and give it another try.'}</p>}
     </section>
