@@ -7,7 +7,7 @@ This runbook is for the authorised JGT operator. The pilot is not open until eve
 - Applications remain closed unless JGT_PILOT_APPLICATIONS_OPEN is explicitly set to true.
 - No database migration in this pilot branch has been applied to the connected Supabase project.
 - No pilot entitlements have been granted and no payments are involved.
-- The learning pilot currently has one interactive lesson (Day 1), not 28 completed interactive lessons.
+- The branch contains 28 interactive theme lessons: Day 1 is implemented separately, and Days 2–28 are in the interactive lesson catalogue. Content and media still require editorial review; CI audits structure, not pedagogical accuracy.
 - A separate staging database is not currently available because the Supabase Free organisation has reached its two-project limit. Do not create a paid branch or project without explicit approval.
 
 ## Database rollout
