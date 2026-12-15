@@ -3,7 +3,7 @@
 import { createClient as createSupabaseClient } from '@supabase/supabase-js';
 import { redirect } from 'next/navigation';
 
-const emailPattern=/^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/;
+const emailPattern=/^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
 export async function submitPilotApplication(formData:FormData) {
   if(process.env.JGT_PILOT_APPLICATIONS_OPEN!=='true') redirect('/pilot/apply?error=Applications%20are%20not%20open%20yet.');
