@@ -26,6 +26,11 @@ This branch is a development preview based on the approved V10 design. It is not
 - RLS limits member profiles, memberships, progress and attempts to the signed-in user's own records, with quiz questions additionally restricted by active membership tier.
 - All 28 lessons remain unpublished drafts.
 
+
+## Content confidentiality limitation
+
+The GitHub repository is currently public, and the original preview lesson draft file has already appeared in its public commit history. The website's server-side tier check limits what an ordinary browser session receives, but it cannot make that source confidential while the repository history remains public. Do not treat the full lesson editorial as protected premium intellectual property until the repository visibility/history issue is resolved with the owner's approval. Quiz answer keys are separately stored in Supabase's private schema and are not exposed in the public repository.
+
 ## Still required before a real pilot
 
 1. Obtain a successful Vercel Preview deployment. Vercel currently reports the free daily deployment cap (100 deployments) and a 24-hour retry window.
