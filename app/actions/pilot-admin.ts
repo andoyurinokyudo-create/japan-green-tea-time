@@ -51,7 +51,8 @@ export async function deletePilotApplication(formData:FormData) {
   const applicationId=String(formData.get('application_id')||'');
   if(!/^[0-9a-f-]{36}$/i.test(applicationId)) redirect('/pilot/admin?error=Invalid%20application%20record.');
   const supabase=await adminClient();
-  const {data:entitlements}=await supabase.from('jgt_pilot_entitlements').select('id').eq('application_id',applicationId).is('revoked_at',null);
+  const {data:entitlements,error:lookupError}=await supabase.from('jgt_pilot_entitlements').select('id').eq('application_id',applicationId).is('revoked_at',null);
+  if(lookupError) redirect('/pilot/admin?error=Linked%20pilot%20access%20could%20not%20be%20checked.%20The%20application%20was%20not%20deleted.');
   if(entitlements?.length) {
     const {error:revokeError}=await supabase.from('jgt_pilot_entitlements').update({revoked_at:new Date().toISOString()}).eq('application_id',applicationId).is('revoked_at',null);
     if(revokeError) redirect('/pilot/admin?error=Linked%20pilot%20access%20could%20not%20be%20revoked.%20The%20application%20was%20not%20deleted.');
