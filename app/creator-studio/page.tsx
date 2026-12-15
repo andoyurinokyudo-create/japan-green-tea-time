@@ -134,6 +134,7 @@ export default async function CreatorStudioPage() {
           <span className="member-kicker">SAFE EDITORIAL WORKFLOW</span>
           <h2>Content changes stay controlled.</h2>
           <p>This Creator Studio release is an editorial audit surface, not a live CMS. Content editing, centrally saved drafts and publishing will be enabled only after a separate staging database and an explicit JGT administrator role are configured. No live database migration has been run.</p>
+          <p>Audio production note: lessons currently use linked JGT podcasts/videos and device-based Japanese text-to-speech where supported. Separate studio recordings by Yurino and a native speaker are still outstanding and should be added before describing them as included benefits.</p>
           <p className="member-plan-detail">Signed in as {user.email}. Admin access is verified using the existing trusted Supabase administrator metadata.</p>
           <Link className="member-inline-link" href="/dashboard">Return to your JGT dashboard →</Link>
         </section>
