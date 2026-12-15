@@ -1,0 +1,93 @@
+'use client';
+
+import { useEffect, useMemo, useState } from 'react';
+import Link from 'next/link';
+import { getSupabaseBrowserClient } from '../../lib/supabase/client';
+import { siteData } from '../../data/site';
+
+type Membership = { tier: string; status: string; starts_at: string | null; expires_at: string | null };
+type Progress = { lesson_id: string; status: string; progress_percent: number | null; completed_at: string | null };
+
+export default function MemberSpace() {
+  const supabase = useMemo(() => getSupabaseBrowserClient(), []);
+  const [email, setEmail] = useState('');
+  const [password, setPassword] = useState('');
+  const [displayName, setDisplayName] = useState('');
+  const [mode, setMode] = useState<'signin'|'signup'>('signin');
+  const [userEmail, setUserEmail] = useState<string | null>(null);
+  const [membership, setMembership] = useState<Membership | null>(null);
+  const [progress, setProgress] = useState<Progress[]>([]);
+  const [loading, setLoading] = useState(true);
+  const [busy, setBusy] = useState(false);
+  const [message, setMessage] = useState('');
+
+  async function refresh() {
+    if (!supabase) { setLoading(false); return; }
+    const { data: { user } } = await supabase.auth.getUser();
+    setUserEmail(user?.email ?? null);
+    if (!user) { setMembership(null); setProgress([]); setLoading(false); return; }
+    const [{ data: memberships }, { data: rows }] = await Promise.all([
+      supabase.from('jgt_memberships').select('tier,status,starts_at,expires_at').eq('user_id', user.id).order('created_at', { ascending: false }).limit(5),
+      supabase.from('jgt_lesson_progress').select('lesson_id,status,progress_percent,completed_at').eq('user_id', user.id),
+    ]);
+    const now = Date.now();
+    const active = (memberships ?? []).find((m: Membership) => m.status === 'active' && (!m.starts_at || new Date(m.starts_at).getTime() <= now) && (!m.expires_at || new Date(m.expires_at).getTime() > now)) as Membership | undefined;
+    setMembership(active ?? null);
+    setProgress((rows ?? []) as Progress[]);
+    setLoading(false);
+  }
+
+  useEffect(() => {
+    if (!supabase) { setLoading(false); return; }
+    void refresh();
+    const { data: listener } = supabase.auth.onAuthStateChange(() => { void refresh(); });
+    return () => listener.subscription.unsubscribe();
+  }, [supabase]);
+
+  async function submit(event: React.FormEvent) {
+    event.preventDefault();
+    if (!supabase) return;
+    setBusy(true); setMessage('');
+    const result = mode === 'signup'
+      ? await supabase.auth.signUp({ email, password, options: { data: { display_name: displayName, preferred_language: 'en' }, emailRedirectTo: typeof window !== 'undefined' ? window.location.origin + '/auth/callback' : undefined } })
+      : await supabase.auth.signInWithPassword({ email, password });
+    if (result.error) setMessage(result.error.message);
+    else if (mode === 'signup' && !result.data.session) setMessage('Please check your email to confirm your account, then return to sign in.');
+    else { setMessage('Welcome to your JGT Space.'); await refresh(); }
+    setBusy(false);
+  }
+
+  async function signOut() { if (supabase) { await supabase.auth.signOut(); setUserEmail(null); setMembership(null); setProgress([]); } }
+
+  if (!supabase) return <section className="member-panel"><h2>Account connection needed</h2><p>The Preview environment is missing its public Supabase URL or anon key. Add NEXT_PUBLIC_SUPABASE_URL and NEXT_PUBLIC_SUPABASE_ANON_KEY to the Vercel Preview environment.</p></section>;
+  if (loading) return <section className="member-panel"><p>Loading your JGT Space…</p></section>;
+
+  if (!userEmail) return <section className="member-panel">
+    <div className="member-form-wrap"><div className="eyebrow">Member access</div><h2>{mode === 'signin' ? 'Welcome back.' : 'Create your JGT account.'}</h2>
+      <p className="sectionintro">Sign in to save your learning progress across devices. Creating an account is free; paid membership is managed separately.</p>
+      <form className="member-form" onSubmit={submit}>
+        {mode === 'signup' && <label>Your name<input value={displayName} onChange={e=>setDisplayName(e.target.value)} autoComplete="name" required /></label>}
+        <label>Email address<input type="email" value={email} onChange={e=>setEmail(e.target.value)} autoComplete="email" required /></label>
+        <label>Password<input type="password" value={password} onChange={e=>setPassword(e.target.value)} autoComplete={mode === 'signin' ? 'current-password' : 'new-password'} minLength={8} required /></label>
+        <button className="button" disabled={busy}>{busy ? 'Please wait…' : mode === 'signin' ? 'Sign in' : 'Create account'}</button>
+      </form>
+      {message && <p className="member-message" role="status">{message}</p>}
+      <button className="textlink member-switch" onClick={()=>{setMode(mode === 'signin' ? 'signup' : 'signin');setMessage('')}}>{mode === 'signin' ? 'New to JGT? Create a free account' : 'Already have an account? Sign in'}</button>
+    </div>
+  </section>;
+
+  const completed = progress.filter(p => p.status === 'completed' || (p.progress_percent ?? 0) >= 100).length;
+  const tier = membership?.tier ?? 'free';
+  const accessLabel = tier === 'free' ? 'Free account' : tier.charAt(0).toUpperCase()+tier.slice(1)+' membership';
+  return <section className="member-panel">
+    <div className="member-welcome"><div><div className="eyebrow">Your learning space</div><h2>Yoohoo! Welcome back.</h2><p>{userEmail}</p></div><button className="member-signout" onClick={signOut}>Sign out</button></div>
+    <div className="member-stats"><div><strong>{completed} / 28</strong><span>Themes completed</span></div><div><strong>{progress.length}</strong><span>Learning records</span></div><div><strong>{accessLabel}</strong><span>Current access</span></div></div>
+    {!membership && <div className="notice">You have a free JGT account. Premium quizzes and full learning pathways require an active membership. <Link href="/membership">Explore membership →</Link></div>}
+    <div className="member-course-head"><div><div className="eyebrow">The 28-day journey</div><h2>Continue exploring Japan.</h2></div><Link className="textlink" href="/themes">All themes →</Link></div>
+    <div className="member-course-grid">{siteData.themes.map(theme => {
+      const record = progress.find(p => p.lesson_id === String(theme.day));
+      const done = record?.status === 'completed' || (record?.progress_percent ?? 0) >= 100;
+      return <Link className="member-course-card" href={`/learn/${theme.day}`} key={theme.day}><small>DAY {String(theme.day).padStart(2,'0')} · {theme.category}</small><h3>{theme.title}</h3><p>{theme.japanese} · {theme.romanji}</p><span>{done ? 'Completed' : record ? 'In progress' : 'Explore lesson'} →</span></Link>;
+    })}</div>
+  </section>;
+}
