@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from 'react';
 import { gradeThemeQuizAttempt } from '../../actions/theme-quiz';
+import { saveThemeVocabulary } from '../../actions/vocabulary';
 import type { LessonLevel, PublicThemeLesson } from '../../../data/interactive-lessons';
 
 function getYouTubeId(url: string) {
@@ -151,7 +152,7 @@ export default function InteractiveThemeLesson({ lesson, level }: { lesson: Publ
       <p>Listen to the Japanese pronunciation using your device’s available Japanese speech voice. This is text-to-speech, not a recording of Yurino or a native speaker.</p>
       <div className="dayone-vocab">{lesson.vocabulary.map((word) => <article key={word.jp}>
         <div><strong lang="ja">{word.jp}</strong><span>{word.reading} · {word.romaji}</span><p>{word.meaning}</p></div>
-        <div className="dayone-vocab-actions"><button type="button" onClick={() => speak(word.jp)}>▶ Listen</button></div>
+        <div className="dayone-vocab-actions"><button type="button" onClick={() => speak(word.jp)}>▶ Listen</button><form action={saveThemeVocabulary}><input type="hidden" name="theme_day" value={lesson.day}/><input type="hidden" name="learning_level" value={level}/><input type="hidden" name="japanese" value={word.jp}/><button type="submit">＋ Vocabulary</button></form></div>
       </article>)}</div>
       <div className="dayone-note"><strong>Grammar focus · {lesson.grammar.pattern}</strong><p>{lesson.grammar.explanation}</p><p lang="ja"><strong>{lesson.grammar.example}</strong></p><p>{lesson.grammar.translation}</p><button type="button" onClick={() => speak(lesson.grammar.example)}>▶ Hear the example</button></div>
     </section>
