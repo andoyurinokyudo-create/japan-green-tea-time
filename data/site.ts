@@ -171,8 +171,11 @@ export const siteData = {
       "category": "Tourism",
       "action_jp": "乗る",
       "action_romaji": "Noru",
-      "youtubeUrl": "",
-      "youtubeLabel": ""
+      "youtubeUrl": "https://youtu.be/uTqUiqszKAg?si=GjLoaa4BtxS_xRdh",
+      "youtubeLabel": "Day 12 — Densha: Japanese trains",
+      "sourceUrls": [
+        { "url": "https://sites.google.com/view/kolplp/trains", "label": "Day 12 — Shinkansen & trains" }
+      ]
     },
     {
       "day": 13,
