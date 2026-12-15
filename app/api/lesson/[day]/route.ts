@@ -40,16 +40,22 @@ export async function GET(_request: Request, { params }: { params: Promise<{ day
   if (user) {
     const { data: memberships } = await supabase
       .from('jgt_memberships')
-      .select('tier,status,starts_at,expires_at')
+      .select('tier,status,starts_at,expires_at,created_at')
       .eq('user_id', user.id)
       .eq('status', 'active')
       .order('created_at', { ascending: false })
       .limit(5);
     const now = Date.now();
-    const active = (memberships ?? []).find((membership) =>
-      (!membership.starts_at || new Date(membership.starts_at).getTime() <= now) &&
-      (!membership.expires_at || new Date(membership.expires_at).getTime() > now)
-    );
+    const active = (memberships ?? [])
+      .filter((membership) =>
+        (!membership.starts_at || new Date(membership.starts_at).getTime() <= now) &&
+        (!membership.expires_at || new Date(membership.expires_at).getTime() > now)
+      )
+      .sort((a, b) => {
+        const aPriority = a.tier === 'complete' || a.tier === 'lifetime' ? 0 : 1;
+        const bPriority = b.tier === 'complete' || b.tier === 'lifetime' ? 0 : 1;
+        return aPriority - bPriority || new Date(b.created_at).getTime() - new Date(a.created_at).getTime();
+      })[0];
     if (active) tier = active.tier;
   }
 
