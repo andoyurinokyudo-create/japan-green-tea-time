@@ -5,7 +5,7 @@ import Link from 'next/link';
 import { getSupabaseBrowserClient } from '../../lib/supabase/client';
 import { siteData } from '../../data/site';
 
-type Membership = { tier: string; status: string; starts_at: string | null; expires_at: string | null };
+type Membership = { tier: string; status: string; starts_at: string | null; expires_at: string | null; created_at?: string };
 type Progress = { lesson_id: string; status: string; progress_percent: number | null; completed_at: string | null };
 
 export default function MemberSpace() {
@@ -28,12 +28,12 @@ export default function MemberSpace() {
     setUserEmail(user?.email ?? null);
     if (!user) { setMembership(null); setProgress([]); setLoading(false); return; }
     const [{ data: memberships }, { data: rows }, { data: lessons }] = await Promise.all([
-      supabase.from('jgt_memberships').select('tier,status,starts_at,expires_at').eq('user_id', user.id).order('created_at', { ascending: false }).limit(5),
+      supabase.from('jgt_memberships').select('tier,status,starts_at,expires_at,created_at').eq('user_id', user.id).order('created_at', { ascending: false }).limit(5),
       supabase.from('jgt_lesson_progress').select('lesson_id,status,progress_percent,completed_at').eq('user_id', user.id),
       supabase.rpc('get_jgt_lesson_index'),
     ]);
     const now = Date.now();
-    const active = (memberships ?? []).find((m: Membership) => m.status === 'active' && (!m.starts_at || new Date(m.starts_at).getTime() <= now) && (!m.expires_at || new Date(m.expires_at).getTime() > now)) as Membership | undefined;
+    const active = ((memberships ?? []) as Membership[]).filter((m) => m.status === 'active' && (!m.starts_at || new Date(m.starts_at).getTime() <= now) && (!m.expires_at || new Date(m.expires_at).getTime() > now)).sort((a,b) => { const aPriority=a.tier==='complete'||a.tier==='lifetime'?0:1; const bPriority=b.tier==='complete'||b.tier==='lifetime'?0:1; return aPriority-bPriority || new Date(b.created_at??0).getTime()-new Date(a.created_at??0).getTime(); })[0];
     setMembership(active ?? null);
     setProgress((rows ?? []) as Progress[]);
     setLessonDays(Object.fromEntries((lessons ?? []).map((lesson: {lesson_id:string;day_number:number}) => [lesson.lesson_id, lesson.day_number])));
