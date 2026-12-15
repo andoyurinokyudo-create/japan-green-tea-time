@@ -10,7 +10,7 @@ import '../1/dayone.css';
 const levels = ['beginner','intermediate','advanced'] as const;
 type Level = typeof levels[number];
 
-export default async function InteractiveThemePage({params,searchParams}:{params:Promise<{day:string}>;searchParams:Promise<{level?:string}>}) {
+export default async function InteractiveThemePage({params,searchParams}:{params:Promise<{day:string}>;searchParams:Promise<{level?:string;error?:string;draft?:string}>}) {
   const {day:rawDay}=await params;
   const day=Number(rawDay);
   if(!Number.isInteger(day)||day<2||day>28) notFound();
@@ -36,6 +36,8 @@ export default async function InteractiveThemePage({params,searchParams}:{params
   ]);
   return <Layout><main className="member-page dayone-page">
     <PageHead eyebrow={access.accessType==='pilot'?'Founding Students · Day '+day+' of 28':'Your JGT member lesson · Day '+day+' of 28'} title={theme.romanji+' — '+theme.title+'.'} description="Explore the original JGT theme through Japanese language, listening, culture and practical activities." />
+    {query.error&&<p className="member-alert" role="alert">{query.error}</p>}
+    {query.draft==='saved'&&<p className="member-success" role="status">Your writing draft has been saved to your JGT account and will be available when you sign in on another device.</p>}
     <nav className="dayone-levels" aria-label="Learning level">{allowed.map(level=><Link key={level} className={level===requested?'selected':''} href={'/learn/'+day+'?level='+level}>{level}</Link>)}</nav>
     <InteractiveThemeLesson lesson={publicLesson} level={requested} initialWritingDraft={draft?.draft_text||''}/>
     <section className="dayone-complete"><div><span className="eyebrow">YOUR PROGRESS</span><h2>{progress?.completed?'Day '+day+' completed':'Ready to complete Day '+day+'?'}</h2><p>Mark the lesson complete when you have finished the activities. Your written draft and practice quiz score are not submitted.</p></div>
