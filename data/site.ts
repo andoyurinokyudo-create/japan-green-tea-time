@@ -73,6 +73,10 @@ export const siteData = {
       "youtubeVideos": [
         { "url": "https://youtu.be/UzRVEQDxiOo?si=dvm4PFL7y9pibJVq", "label": "Tohoku — Main video" },
         { "url": "https://youtu.be/pdbSLpBgQ2I?si=nD-IZddI91j8t_Nu", "label": "Tohoku — Companion video" }
+      ],
+      "sourceUrls": [
+        { "url": "https://sites.google.com/view/ttyttuuuoooo?usp=sharing", "label": "Day 6 — Tohoku main lesson" },
+        { "url": "https://sites.google.com/view/nouui?usp=sharing", "label": "Day 6 — Tohoku companion page" }
       ]
     },
     {
@@ -94,8 +98,12 @@ export const siteData = {
       "category": "Tourism",
       "action_jp": "旅行する",
       "action_romaji": "Ryokousuru",
-      "youtubeUrl": "",
-      "youtubeLabel": ""
+      "youtubeUrl": "https://youtu.be/H0yHKc3LdAE?si=vWayXucVYJAgDUtr",
+      "youtubeLabel": "Day 8 — Kansai featured video",
+      "sourceUrls": [
+        { "url": "https://sites.google.com/view/kolpoooo?usp=sharing", "label": "Day 8 — Kansai main lesson" },
+        { "url": "https://sites.google.com/view/g-can-ji?usp=sharing", "label": "Day 8 — Shikoku, Kyushu & Okinawa companion" }
+      ]
     },
     {
       "day": 9,
