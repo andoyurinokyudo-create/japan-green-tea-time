@@ -29,6 +29,7 @@ export default async function InteractiveThemePage({params,searchParams}:{params
   if(!access.user) redirect('/login?message=Sign%20in%20to%20access%20your%20member%20lesson.');
   if(!access.allowed) redirect('/membership?message=This%20learning%20level%20is%20not%20included%20in%20your%20access.');
   const allowed:Level[]=access.accessType==='pilot'?[...levels]:[requested];
+  await access.supabase.rpc('jgt_record_lesson_open',{p_theme_day:day,p_level:requested});
   const {data:progress}=await access.supabase.from('lesson_progress').select('completed').eq('user_id',access.user.id).eq('theme_day',day).eq('learning_level',requested).maybeSingle();
   return <Layout><main className="member-page dayone-page">
     <PageHead eyebrow={access.accessType==='pilot'?'Founding Students · Day '+day+' of 28':'Your JGT member lesson · Day '+day+' of 28'} title={theme.romanji+' — '+theme.title+'.'} description="Explore the original JGT theme through Japanese language, listening, culture and practical activities." />
