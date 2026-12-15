@@ -16,12 +16,12 @@ export default function LessonRoom({day,title,japanese,romanji,action,actionRoma
   const [notice,setNotice]=useState('Loading lesson…');
   const [busy,setBusy]=useState(false);
   useEffect(()=>{if(!supabase)return;let alive=true;(async()=>{
-    const [{data:{user}},{data:lessonRows}]=await Promise.all([supabase.auth.getUser(),supabase.from('jgt_lessons').select('id,content').eq('day_number',day).limit(1)]);
+    const [{data:{user}},{data:lessonIdResult}]=await Promise.all([supabase.auth.getUser(),supabase.rpc('get_jgt_lesson_id',{p_day_number:day})]);
     if(!alive)return;setUserId(user?.id??null);
-    const lesson=lessonRows?.[0];if(lesson){setLessonId(lesson.id);setNotice('Lesson record found. Editorial content is being prepared for this theme.');}
+    const resolvedLessonId=lessonIdResult as string | null;if(resolvedLessonId){setLessonId(resolvedLessonId);setNotice('Lesson record found. Editorial content is being prepared for this theme.');}
     else setNotice('This lesson is being prepared for the member learning room.');
     if(user){const {data:ms}=await supabase.from('jgt_memberships').select('tier,status,starts_at,expires_at').eq('user_id',user.id).eq('status','active').order('created_at',{ascending:false}).limit(5);const now=Date.now();const active=(ms??[]).find(m=>(!m.starts_at||new Date(m.starts_at).getTime()<=now)&&(!m.expires_at||new Date(m.expires_at).getTime()>now));if(active)setTier(active.tier);
-      if(lesson){const {data:q}=await supabase.from('jgt_quiz_questions').select('id,prompt,options,points,question_type,level').eq('lesson_id',lesson.id).order('sort_order');setQuestions(((q??[]) as Question[]).filter(question => active && (active.tier === 'complete' || active.tier === 'lifetime' || question.level === active.tier)));}
+      if(resolvedLessonId){const {data:q}=await supabase.from('jgt_quiz_questions').select('id,prompt,options,points,question_type,level').eq('lesson_id',resolvedLessonId).order('sort_order');setQuestions(((q??[]) as Question[]).filter(question => active && (active.tier === 'complete' || active.tier === 'lifetime' || question.level === active.tier)));}
     }
   })();return()=>{alive=false}},[supabase,day]);
   async function saveProgress(){if(!supabase||!userId||!lessonId){setNotice('Sign in and wait for the lesson record to load before saving progress.');return;}setBusy(true);const {error}=await supabase.from('jgt_lesson_progress').upsert({user_id:userId,lesson_id:lessonId,status:'in_progress',progress_percent:50,updated_at:new Date().toISOString()},{onConflict:'user_id,lesson_id'});setNotice(error?error.message:'Your progress has been saved.');setBusy(false);}
