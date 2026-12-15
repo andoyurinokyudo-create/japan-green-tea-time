@@ -7,9 +7,9 @@ import { interactiveLessons } from '../../data/interactive-lessons';
 
 export const metadata = { title: 'Creator Studio' };
 
-const isYouTube = (url: string) => /youtu\\.be|youtube\\.com/i.test(url);
-const isPodcast = (url: string) => /spreaker|music\\.amazon|spotify|podcasts\\.apple/i.test(url);
-const isOriginalSource = (url: string) => /sites\\.google\\.com/i.test(url);
+const isYouTube = (url: string) => url.includes('youtu.be') || url.includes('youtube.com');
+const isPodcast = (url: string) => ['spreaker.com', 'music.amazon', 'spotify.com', 'podcasts.apple.com'].some(domain => url.includes(domain));
+const isOriginalSource = (url: string) => url.includes('sites.google.com');
 
 export default async function CreatorStudioPage() {
   const supabase = await createClient();
