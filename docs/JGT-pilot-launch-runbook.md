@@ -24,7 +24,7 @@ Important migration behavior:
 - Authenticated learners can read their own quiz attempts but cannot insert or edit scores directly. Day 1 grading runs in a restricted database function.
 - Learners cannot write engagement-event rows or activity-completion rows directly.
 - Pilot allocation is an admin-only database function that serializes wave-capacity checks and rejects duplicate active entitlements.
-- Feedback insertion requires an active, unrevoked pilot entitlement and bounded text fields.
+- Feedback insertion requires an active, unrevoked pilot entitlement and bounded text fields. The feedback stages are first impressions (Day 0), Day 7, Day 21, Day 30 and optional after-lesson notes.
 - Anonymous and ordinary authenticated clients cannot insert pilot applications directly. If intake is later enabled, the server action requires the server-only SUPABASE_SERVICE_ROLE_KEY. Never expose this key through NEXT_PUBLIC variables or browser code.
 - The public application switch remains off until legal, privacy, anti-abuse and end-to-end gates are complete.
 
@@ -70,7 +70,7 @@ The database function enforces each wave's current capacity. The operator should
 - Complete account deletion and data export processes.
 - Add an admin-only CSV/export and applicant deletion workflow.
 - Test expiry/revocation across every protected lesson route and server action.
-- Build the remaining pilot lesson set before inviting students beyond the initial internal test.
+- Review the 28 interactive lesson set for Japanese accuracy, clarity, cultural nuance and media accuracy before inviting external testers.
 - Add accessibility, mobile Safari/iPad, email deliverability and end-to-end tests.
 - Review data retention, analytics consent and cross-border privacy obligations with an appropriate adviser.
 
