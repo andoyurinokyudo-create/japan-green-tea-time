@@ -25,7 +25,10 @@ export const siteData = {
       "action_jp": "飲む",
       "action_romaji": "Nomu",
       "youtubeUrl": "",
-      "youtubeLabel": ""
+      "youtubeLabel": "",
+      "sourceUrls": [
+        { "url": "https://sites.google.com/view/nommmmiiii/drinks", "label": "Day 2 — Drinks" }
+      ]
     },
     {
       "day": 3,
@@ -36,7 +39,11 @@ export const siteData = {
       "action_jp": "作る・匂う",
       "action_romaji": "Tsukuru / Niou",
       "youtubeUrl": "",
-      "youtubeLabel": ""
+      "youtubeLabel": "",
+      "sourceUrls": [
+        { "url": "https://sites.google.com/view/ppppppppaasn/bakery", "label": "Day 3 — Breakfast & Bread" },
+        { "url": "https://sites.google.com/u/0/d/1HwQ-CEl8IxztczQ52GWggTPdafx-Es4-/preview", "label": "Day 3 — Companion source preview" }
+      ]
     },
     {
       "day": 4,
@@ -47,7 +54,11 @@ export const siteData = {
       "action_jp": "お菓子",
       "action_romaji": "Okashi",
       "youtubeUrl": "",
-      "youtubeLabel": ""
+      "youtubeLabel": "",
+      "sourceUrls": [
+        { "url": "https://sites.google.com/view/uuuuuuuujij/snacks", "label": "Day 4 — Convenience Stores & Sweets" },
+        { "url": "https://sites.google.com/u/0/d/1gDKbFN9YCDoaYjjmLy0fqc6Mf-rOoYCG/preview", "label": "Day 4 — Companion source preview" }
+      ]
     },
     {
       "day": 5,
