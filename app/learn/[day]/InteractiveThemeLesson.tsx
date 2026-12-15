@@ -1,6 +1,6 @@
 'use client';
 
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import type { LessonLevel, ThemeLesson } from '../../../data/interactive-lessons';
 
 function getYouTubeId(url: string) {
@@ -16,7 +16,81 @@ export default function InteractiveThemeLesson({ lesson, level }: { lesson: Them
   const [answers, setAnswers] = useState<Record<number, number>>({});
   const [checked, setChecked] = useState(false);
   const [writing, setWriting] = useState('');
+  const [draftStatus, setDraftStatus] = useState('Loading your saved draft…');
+  const [bestScore, setBestScore] = useState<number | null>(null);
+  const [lastScore, setLastScore] = useState<number | null>(null);
+  const [attempts, setAttempts] = useState(0);
+  const [storageReady, setStorageReady] = useState(false);
+  const storageKey = `jgt-lesson-v1-${lesson.day}-${level}`;
   const questions = lesson.questions[level];
+
+  useEffect(() => {
+    try {
+      const saved = window.localStorage.getItem(storageKey);
+      if (saved) {
+        const parsed = JSON.parse(saved) as { version?: number; writing?: string; bestScore?: number | null; lastScore?: number | null; attempts?: number };
+        if (parsed.version === 1) {
+          setWriting(typeof parsed.writing === 'string' ? parsed.writing : '');
+          setBestScore(typeof parsed.bestScore === 'number' ? parsed.bestScore : null);
+          setLastScore(typeof parsed.lastScore === 'number' ? parsed.lastScore : null);
+          setAttempts(typeof parsed.attempts === 'number' ? parsed.attempts : 0);
+        }
+      }
+      setDraftStatus('Your draft is saved on this device.');
+    } catch {
+      setDraftStatus('Local saving is unavailable in this browser. Use Export draft to keep a copy.');
+    }
+    setStorageReady(true);
+  }, [storageKey]);
+
+  const saveLocalRecord = (next: { writing?: string; bestScore?: number | null; lastScore?: number | null; attempts?: number }) => {
+    try {
+      const existing = window.localStorage.getItem(storageKey);
+      const previous = existing ? JSON.parse(existing) as Record<string, unknown> : {};
+      window.localStorage.setItem(storageKey, JSON.stringify({
+        version: 1,
+        writing: next.writing ?? writing,
+        bestScore: next.bestScore ?? bestScore,
+        lastScore: next.lastScore ?? lastScore,
+        attempts: next.attempts ?? attempts,
+      }));
+      setDraftStatus('Saved on this device.');
+    } catch {
+      setDraftStatus('Could not save locally. Please export a copy of your draft.');
+    }
+  };
+
+  const updateWriting = (value: string) => {
+    setWriting(value);
+    saveLocalRecord({ writing: value });
+  };
+
+  const checkAnswers = () => {
+    const result = questions.filter((item, index) => answers[index] === item.answer).length;
+    const nextAttempts = attempts + 1;
+    const nextBest = bestScore === null ? result : Math.max(bestScore, result);
+    setLastScore(result);
+    setBestScore(nextBest);
+    setAttempts(nextAttempts);
+    setChecked(true);
+    saveLocalRecord({ lastScore: result, bestScore: nextBest, attempts: nextAttempts });
+  };
+
+  const exportDraft = () => {
+    const content = [
+      `Japan Green Tea Time · Day ${lesson.day} · ${level}`,
+      new Date().toLocaleString(),
+      '',
+      writing,
+    ].join('\\n');
+    const blob = new Blob([content], { type: 'text/plain;charset=utf-8' });
+    const url = URL.createObjectURL(blob);
+    const anchor = document.createElement('a');
+    anchor.href = url;
+    anchor.download = `jgt-day-${lesson.day}-${level}-writing.txt`;
+    anchor.click();
+    URL.revokeObjectURL(url);
+  };
   const score = useMemo(() => questions.filter((item, index) => answers[index] === item.answer).length, [answers, questions]);
   const speak = (value: string) => {
     if (typeof window === 'undefined' || !('speechSynthesis' in window)) return;
@@ -100,8 +174,11 @@ export default function InteractiveThemeLesson({ lesson, level }: { lesson: Them
     <section className="dayone-section">
       <div className="eyebrow">05 · CREATE YOUR OWN RESPONSE</div><h2>Writing studio.</h2>
       <p>{lesson.writing}</p>
-      <textarea value={writing} onChange={(event) => setWriting(event.target.value)} rows={5} maxLength={2000} placeholder="Write your Japanese response here…" style={{width:'100%',padding:'1rem',border:'1px solid var(--line,#d8ddd3)',borderRadius:12,font:'inherit',lineHeight:1.6}} />
-      <p className="dayone-save-message">{writing.trim().length} characters · Your draft stays in this page and is not submitted or saved to your account.</p>
+      <textarea value={writing} onChange={(event) => updateWriting(event.target.value)} rows={5} maxLength={2000} placeholder="Write your Japanese response here…" style={{width:'100%',padding:'1rem',border:'1px solid var(--line,#d8ddd3)',borderRadius:12,font:'inherit',lineHeight:1.6}} />
+      <div className="dayone-draft-tools">
+        <p className="dayone-save-message">{writing.trim().length} characters · {storageReady ? draftStatus : 'Restoring your draft…'} Drafts are stored only in this browser on this device, not synced to your account.</p>
+        <button type="button" onClick={exportDraft} disabled={!writing.trim()}>Export writing draft</button>
+      </div>
       <div className="dayone-note"><strong>Extension · go deeper</strong><p>{lesson.extension}</p></div>
     </section>
 
@@ -113,8 +190,12 @@ export default function InteractiveThemeLesson({ lesson, level }: { lesson: Them
         {item.choices.map((choice,choiceIndex) => <label key={choice}><input type="radio" name={'lesson-q-'+index} checked={answers[index]===choiceIndex} onChange={() => {setAnswers(current=>({...current,[index]:choiceIndex}));setChecked(false);}} />{choice}</label>)}
         {checked && <div className={answers[index]===item.answer?'correct':'incorrect'}>{answers[index]===item.answer?'Correct. ':'Not quite. '}{item.explanation}</div>}
       </fieldset>)}
-      <button className="dayone-check" type="button" disabled={Object.keys(answers).length!==questions.length} onClick={() => setChecked(true)}>Check answers</button>
-      {checked && <p className="dayone-score" role="status">You scored {score} out of {questions.length}. {score===questions.length?'Excellent work!':'Read the explanations, review the vocabulary and try again.'} This is an on-page practice score, not a saved or certified assessment.</p>}
+      <div className="dayone-quiz-actions">
+        <button className="dayone-check" type="button" disabled={Object.keys(answers).length!==questions.length} onClick={checkAnswers}>Check answers</button>
+        <button type="button" onClick={() => { setAnswers({}); setChecked(false); }}>Try again</button>
+      </div>
+      {checked && <p className="dayone-score" role="status">You scored {score} out of {questions.length}. {score===questions.length?'Excellent work!':'Read the explanations, review the vocabulary and try again.'} Your latest and best scores are retained on this device.</p>}
+      <p className="dayone-save-message">Attempts on this device: {attempts}{lastScore!==null ? ` · Latest: ${lastScore}/${questions.length}` : ''}{bestScore!==null ? ` · Best: ${bestScore}/${questions.length}` : ''}. This is a practice record, not a certified assessment or account-synced result.</p>
     </section>
   </div>;
 }
