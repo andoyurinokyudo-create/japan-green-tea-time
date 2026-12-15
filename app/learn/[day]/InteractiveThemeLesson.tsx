@@ -3,6 +3,15 @@
 import { useMemo, useState } from 'react';
 import type { LessonLevel, ThemeLesson } from '../../../data/interactive-lessons';
 
+function getYouTubeId(url: string) {
+  try {
+    const parsed = new URL(url);
+    if (parsed.hostname === 'youtu.be') return parsed.pathname.slice(1);
+    if (parsed.hostname.endsWith('youtube.com')) return parsed.searchParams.get('v');
+  } catch { return null; }
+  return null;
+}
+
 export default function InteractiveThemeLesson({ lesson, level }: { lesson: ThemeLesson; level: LessonLevel }) {
   const [answers, setAnswers] = useState<Record<number, number>>({});
   const [checked, setChecked] = useState(false);
@@ -60,7 +69,23 @@ export default function InteractiveThemeLesson({ lesson, level }: { lesson: Them
       <p>{lesson.listening}</p>
       <p className="dayone-save-message">Audio in this draft: device Japanese text-to-speech plus the original linked JGT media where supplied. Yurino and native-speaker studio recordings are not embedded yet; TTS is not presented as either speaker’s voice.</p>
       <ul className="dayone-etiquette"><li>Write down three words you recognise.</li><li>Note one phrase that communicates a request, opinion or action.</li><li>Explain what you understood without inventing words that were not in the recording.</li></ul>
-      {lesson.media.length > 0 && <div className="dayone-media"><h3>Original JGT media references</h3>{lesson.media.map((item) => <p key={item.url}><a href={item.url} target="_blank" rel="noreferrer">{item.label} ↗</a></p>)}</div>}
+      <div className="dayone-media">
+        <h3>Your JGT media library · Day {lesson.day}</h3>
+        <p>Watch the original videos alongside the lesson. Where a podcast or source page is listed, open it for the full episode or supporting material.</p>
+        {lesson.media.map((item) => {
+          const videoId = getYouTubeId(item.url);
+          return <div key={item.url} className="dayone-media-item">
+            {videoId && <div className="dayone-video"><iframe src={`https://www.youtube-nocookie.com/embed/${videoId}`} title={item.label} loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowFullScreen /></div>}
+            <p><a href={item.url} target="_blank" rel="noreferrer">{item.label} ↗</a></p>
+          </div>;
+        })}
+        <div className="dayone-note">
+          <strong>Continue with Yurino and JGT</strong>
+          <p><a href="https://www.youtube.com/@JapanGreenTeaTime" target="_blank" rel="noreferrer">Japan Green Tea Time on YouTube ↗</a></p>
+          <p><a href="https://www.spreaker.com/podcast/japan-green-tea-time--7078992" target="_blank" rel="noreferrer">JGT podcast library on Spreaker ↗</a></p>
+          <p><a href="https://www.instagram.com/yurinoeats" target="_blank" rel="noreferrer">Yurino’s Instagram · behind-the-scenes and food culture ↗</a></p>
+        </div>
+      </div>
     </section>
 
     <section className="dayone-section">
@@ -81,8 +106,8 @@ export default function InteractiveThemeLesson({ lesson, level }: { lesson: Them
     </section>
 
     <section className="dayone-section dayone-quiz">
-      <div className="eyebrow">06 · CHECK YOUR UNDERSTANDING</div><h2>Knowledge check.</h2>
-      <p>Choose one answer for each question. You can change your choices before checking. Each answer includes an explanation.</p>
+      <div className="eyebrow">06 · PREMIUM MEMBER ASSESSMENT</div><h2>Knowledge check.</h2>
+      <p>This quiz is part of your member lesson and is available only after the server has verified your JGT sign-in and learning-level entitlement. Choose one answer for each question. Each answer includes an explanation.</p>
       {questions.map((item,index) => <fieldset key={item.prompt}>
         <legend>{index+1}. {item.prompt}</legend>
         {item.choices.map((choice,choiceIndex) => <label key={choice}><input type="radio" name={'lesson-q-'+index} checked={answers[index]===choiceIndex} onChange={() => {setAnswers(current=>({...current,[index]:choiceIndex}));setChecked(false);}} />{choice}</label>)}
