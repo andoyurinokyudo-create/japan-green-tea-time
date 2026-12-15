@@ -6,6 +6,28 @@ import { getJgtLearningAccess } from '../../lib/jgt/access';
 
 const levels = ['beginner', 'intermediate', 'advanced'] as const;
 
+export async function saveWritingDraft(formData:FormData) {
+  const themeDay=Number(formData.get('theme_day'));
+  const learningLevel=String(formData.get('learning_level')||'');
+  const draftText=String(formData.get('draft_text')||'');
+  if(!Number.isInteger(themeDay)||themeDay<1||themeDay>28
+    ||!levels.includes(learningLevel as typeof levels[number])
+    ||draftText.length>5000) {
+    redirect('/learn?error=Your%20writing%20draft%20could%20not%20be%20saved.');
+  }
+  const access=await getJgtLearningAccess(learningLevel as typeof levels[number]);
+  if(!access.user) redirect('/login?message=Sign%20in%20to%20save%20your%20writing%20draft.');
+  if(!access.allowed) redirect('/membership?message=This%20learning%20level%20is%20not%20included%20in%20your%20access.');
+  const {error}=await access.supabase.from('jgt_writing_drafts').upsert({
+    user_id:access.user.id,theme_day:themeDay,learning_level:learningLevel,
+    draft_text:draftText,updated_at:new Date().toISOString()
+  },{onConflict:'user_id,theme_day,learning_level'});
+  if(error) redirect('/learn/'+themeDay+'?level='+learningLevel+'&error=Your%20draft%20could%20not%20be%20synced%20yet.%20Please%20try%20again.');
+  revalidatePath('/dashboard');
+  revalidatePath('/learn/'+themeDay);
+  redirect('/learn/'+themeDay+'?level='+learningLevel+'&draft=saved');
+}
+
 export async function toggleLessonProgress(formData: FormData) {
   const themeDay = Number(formData.get('theme_day'));
   const learningLevel = String(formData.get('learning_level') || '');
