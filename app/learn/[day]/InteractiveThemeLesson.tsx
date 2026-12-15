@@ -96,7 +96,7 @@ export default function InteractiveThemeLesson({ lesson, level }: { lesson: Publ
       new Date().toLocaleString(),
       '',
       writing,
-    ].join('\\n');
+    ].join('\n');
     const blob = new Blob([content], { type: 'text/plain;charset=utf-8' });
     const url = URL.createObjectURL(blob);
     const anchor = document.createElement('a');
