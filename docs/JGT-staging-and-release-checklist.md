@@ -1,0 +1,40 @@
+# Japan Green Tea Time — staging and release checklist
+
+This document describes the safe next steps for the JGT learning-engine pilot. It is deliberately conservative: the development branch is not production, and the prepared database migrations must not be applied to the live Supabase project without a separate staging validation and explicit approval.
+
+## Current implementation boundary
+
+- Development branch: `jgt-learning-engine-pilot`
+- Review pull request: [JGT 28 interactive lesson engine and Day 1 pilot](https://github.com/andoyurinokyudo-create/japan-green-tea-time/pull/3)
+- Public sample preview route: `/sample/food` (no login; no member quiz)
+- Member lessons: `/learn/1` and `/learn/[day]` (existing server-side entitlement checks remain in place)
+- Creator Studio: `/creator-studio` (read-only; requires trusted `app_metadata.role = jgt_admin`)
+- The approved V10 production site, membership prices, Stripe settings and live learner records are outside this branch's release boundary.
+
+## Required before enabling central progress sync or a full CMS
+
+1. Provision a dedicated Supabase staging project. The current free organisation has reached its two-project limit; do not delete or pause another project and do not upgrade a plan without approval.
+2. Connect the staging project's URL and public anon/publishable key to the Vercel Preview environment only. Keep Production environment variables unchanged.
+3. Apply the eight additive JGT migrations to staging in timestamp order, beginning with `202612140001_jgt_learning_engine.sql` and ending with `202612150001_jgt_theme_quiz_grading.sql`. Review each migration and its RLS policies before applying it.
+4. Test with separate anonymous, ordinary learner, single-level member, Complete/Lifetime member, Founding Student and administrator accounts.
+5. Verify that anonymous users can open only the public sample; member lessons and quizzes remain inaccessible without the correct entitlement; invalid or cross-level quiz submissions are rejected; answer keys never appear in client payloads; and direct client writes to protected tables are denied.
+6. Verify server-side quiz grading, account persistence, progress updates, vocabulary saves, pilot feedback and expiry behaviour in staging.
+7. Assign the administrator role only through a trusted server-side Supabase Admin API workflow. The app checks `app_metadata.role = jgt_admin`; never grant this through user-editable `user_metadata`.
+8. Test the Creator Studio on iPad and desktop. It is currently a read-only audit; do not add content editing or publish actions until version history, draft review, rollback and per-field validation are implemented.
+
+## Content and media QA
+
+- Review every assigned YouTube, Google Sites and podcast link in its lesson context.
+- Confirm that any repeated video is intentionally cross-referenced and correctly labelled.
+- Check that original Google Sites pages remain accessible and that each link points to the intended theme.
+- Add exact Instagram post/reel and episode-level Spreaker links only when those exact URLs are supplied or verified; do not infer them from channel/feed links.
+- Separate studio recordings by Yurino and a native speaker are still outstanding. Current device text-to-speech is not a substitute for those recordings.
+- Confirm content permissions and attribution for embedded third-party media before public launch.
+
+## Release gate
+
+- Latest GitHub Actions TypeScript validation and production build must pass on the exact PR head.
+- A Vercel Preview must be built from that same commit and manually checked on iPad and desktop.
+- Supabase staging migration, RLS and role tests must pass.
+- The user must review and approve the preview.
+- Only then should the PR be considered for merge. Do not merge, publish Production, change payment settings or modify membership pricing without explicit approval.
