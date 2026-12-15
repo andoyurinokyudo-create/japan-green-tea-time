@@ -69,8 +69,15 @@ export const siteData = {
       "category": "Entertainment",
       "action_jp": "歌う",
       "action_romaji": "Utau",
-      "youtubeUrl": "",
-      "youtubeLabel": ""
+      "youtubeUrl": "https://youtu.be/0lR1VoxSttY?si=pUu-s562Xl8rPgtR",
+      "youtubeLabel": "Day 5 — Uta to Karaoke",
+      "youtubeVideos": [
+        { "url": "https://youtu.be/0lR1VoxSttY?si=pUu-s562Xl8rPgtR", "label": "Uta to Karaoke — Main video" },
+        { "url": "https://youtu.be/vBmU5v2EyxM?si=tZ_XKVlIQ3NSJ8pt", "label": "HOT LIMIT — T.M.Revolution companion video" }
+      ],
+      "sourceUrls": [
+        { "url": "https://sites.google.com/view/yuririyiuiui/musica-2/entertainment/sing", "label": "Day 5 — Uta & Karaoke" }
+      ]
     },
     {
       "day": 6,
