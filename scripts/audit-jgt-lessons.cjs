@@ -196,6 +196,34 @@ if (answerPositionCounts.some(count => count < 50)) fail('Correct answer positio
 report.push('Correct answer positions are distributed: ' + answerPositionCounts.join(' / '));
 
 
+// Guard the premium boundary, account ownership and trial-expiry contracts.
+const accessSource = read('lib/jgt/access.ts');
+for (const fragment of ["membership_status==='active'", ".is('revoked_at',null)", ".lte('starts_at',now)", ".gt('ends_at',now)"]) {
+  if (!accessSource.includes(fragment)) fail('JGT access helper is missing required membership/entitlement check: ' + fragment);
+}
+const themePageSource = read('app/learn/[day]/page.tsx');
+if (!themePageSource.includes('if(!access.allowed)')) fail('Days 2–28 must enforce server-side learning entitlement before rendering.');
+if (!themePageSource.includes("map(({answer,...question})=>question)")) fail('Days 2–28 must strip answer keys before passing quiz data to the browser.');
+const dayOnePageSource = read('app/learn/1/page.tsx');
+if (!dayOnePageSource.includes('if(!access.allowed)')) fail('Day 1 must enforce server-side learning entitlement before rendering.');
+const themeQuizAction = read('app/actions/theme-quiz.ts');
+if (!themeQuizAction.includes('getJgtLearningAccess') || !themeQuizAction.includes('questions[index].answer')) fail('Theme quiz grading must verify account access and grade against server-side answers.');
+const dayOneAction = read('app/actions/lesson-activities.ts');
+if (!dayOneAction.includes("rpc('jgt_submit_day_one_quiz'")) fail('Day 1 quiz must use the server-authoritative grading RPC.');
+const allocationSql = read('supabase/migrations/202612140005_jgt_atomic_pilot_allocation.sql');
+if (!allocationSql.includes("interval '30 days'") || !allocationSql.includes("auth.jwt() -> 'app_metadata' ->> 'role'")) fail('Founding Student allocation must enforce a 30-day term and trusted admin role.');
+const pilotAction = read('app/actions/pilot.ts');
+if (!pilotAction.includes("JGT_PILOT_APPLICATIONS_OPEN!=='true'")) fail('Founding Student applications must remain closed unless explicitly enabled.');
+const writingMigration = read('supabase/migrations/202612150002_jgt_writing_drafts.sql');
+for (const fragment of ['enable row level security','auth.uid() = user_id','unique(user_id, theme_day, learning_level)']) {
+  if (!writingMigration.toLowerCase().includes(fragment.toLowerCase())) fail('Writing draft migration is missing account isolation: ' + fragment);
+}
+const writingAction = read('app/actions/learning.ts');
+if (!writingAction.includes("from('jgt_writing_drafts').upsert") || !writingAction.includes('getJgtLearningAccess')) fail('Writing draft sync must save only for an entitled learner.');
+report.push('Premium lesson gates, answer-key isolation and account access checks');
+report.push('Founding Student 30-day expiry, admin-only allocation and closed intake');
+report.push('Writing drafts are account-scoped with row-level security');
+
 if (errors.length) {
   console.error('JGT content audit failed:');
   errors.forEach(error => console.error(' - ' + error));
