@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import { createHash } from 'node:crypto';
 import { redirect } from 'next/navigation';
 import { Layout, PageHead } from '../../../components/Site';
 import { createClient } from '../../../lib/supabase/server';
@@ -23,9 +24,11 @@ export default async function WorkbookPage() {
 
   if (!active && !pilot) redirect('/membership?message=Your%20JGT%20member%20workbook%20requires%20active%20learning%20access.');
 
+  const storageScope = createHash('sha256').update(user.id).digest('hex').slice(0, 16);
+
   return <Layout><main className="member-page">
     <PageHead eyebrow="JGT member study companion" title="Your vocabulary workbook." description="Build a personal word bank from all 28 themes and revisit each item using a simple spaced-retrieval schedule." />
     <p><Link className="member-inline-link" href="/learn">← Back to your 28-theme learning area</Link></p>
-    <WorkbookClient />
+    <WorkbookClient storageScope={storageScope} />
   </main></Layout>;
 }
