@@ -187,7 +187,10 @@ export const siteData = {
       "action_jp": "働く",
       "action_romaji": "Hataraku",
       "youtubeUrl": "",
-      "youtubeLabel": ""
+      "youtubeLabel": "",
+      "sourceUrls": [
+        { "url": "https://sites.google.com/view/jikmujp/office", "label": "Day 13 — Companies & Work" }
+      ]
     },
     {
       "day": 14,
@@ -198,7 +201,10 @@ export const siteData = {
       "action_jp": "学ぶ",
       "action_romaji": "Manabu",
       "youtubeUrl": "",
-      "youtubeLabel": ""
+      "youtubeLabel": "",
+      "sourceUrls": [
+        { "url": "https://sites.google.com/view/remishiop/history", "label": "Day 14 — Japanese History" }
+      ]
     },
     {
       "day": 15,
@@ -209,7 +215,10 @@ export const siteData = {
       "action_jp": "入る",
       "action_romaji": "Hairu",
       "youtubeUrl": "",
-      "youtubeLabel": ""
+      "youtubeLabel": "",
+      "sourceUrls": [
+        { "url": "https://sites.google.com/view/kom-yuky/onsen", "label": "Day 15 — Hot Springs / Onsen" }
+      ]
     },
     {
       "day": 16,
@@ -220,7 +229,10 @@ export const siteData = {
       "action_jp": "呼ぶ",
       "action_romaji": "Yobu",
       "youtubeUrl": "",
-      "youtubeLabel": ""
+      "youtubeLabel": "",
+      "sourceUrls": [
+        { "url": "https://sites.google.com/view/yujhmmmo/fortune", "label": "Day 16 — Good Fortune" }
+      ]
     },
     {
       "day": 17,
