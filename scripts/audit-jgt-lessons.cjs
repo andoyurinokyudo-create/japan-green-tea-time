@@ -135,7 +135,7 @@ const dayOneActionSource = parse('app/actions/lesson-activities.ts');
 const dayOneAnswerKeys = findVariable(dayOneActionSource, 'dayOneAnswerKeys');
 const dayOneSql = read('supabase/migrations/202612140004_jgt_server_authoritative_quiz.sql');
 const dayOneSqlKeys = new Map();
-for (const match of dayOneSql.matchAll(/when '(beginner|intermediate|advanced)' then array\\[([0-2, ]+)\\]/g)) {
+for (const match of dayOneSql.matchAll(/when '(beginner|intermediate|advanced)' then array\[([0-2, ]+)\]/g)) {
   dayOneSqlKeys.set(match[1], match[2].split(',').map(value => Number(value.trim())));
 }
 for (const level of ['beginner','intermediate','advanced']) {
