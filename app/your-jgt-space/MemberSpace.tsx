@@ -83,17 +83,18 @@ export default function MemberSpace() {
   </section>;
 
   const completed = progress.filter(p => p.status === 'completed' || (p.progress_percent ?? 0) >= 100).length;
+  const overallPercent = Math.round((completed / 28) * 100);
   const tier = membership?.tier ?? 'free';
   const accessLabel = tier === 'free' ? 'Free account' : tier.charAt(0).toUpperCase()+tier.slice(1)+' membership';
   return <section className="member-panel">
     <div className="member-welcome"><div><div className="eyebrow">Your learning space</div><h2>Yoohoo! Welcome back.</h2><p>{userEmail}</p></div><button className="member-signout" onClick={signOut}>Sign out</button></div>
-    <div className="member-stats"><div><strong>{completed} / 28</strong><span>Themes completed</span></div><div><strong>{progress.length}</strong><span>Learning records</span></div><div><strong>{accessLabel}</strong><span>Current access</span></div></div>
+    <div className="member-stats"><div><strong>{completed} / 28</strong><span>Themes completed</span></div><div><strong>{overallPercent}%</strong><span>Programme completion</span></div><div><strong>{accessLabel}</strong><span>Current access</span></div></div><div className="member-progress-track" role="progressbar" aria-label="Overall programme completion" aria-valuemin={0} aria-valuemax={100} aria-valuenow={overallPercent}><span style={{width:overallPercent+'%'}} /></div>
     {!membership && <div className="notice">You have a free JGT account. Premium quizzes and full learning pathways require an active membership. <Link href="/membership">Explore membership →</Link></div>}
     <div className="member-course-head"><div><div className="eyebrow">The 28-day journey</div><h2>Continue exploring Japan.</h2></div><Link className="textlink" href="/themes">All themes →</Link></div>
     <div className="member-course-grid">{siteData.themes.map(theme => {
       const record = progress.find(p => lessonDays[p.lesson_id] === theme.day);
       const done = record?.status === 'completed' || (record?.progress_percent ?? 0) >= 100;
-      return <Link className="member-course-card" href={`/learn/${theme.day}`} key={theme.day}><small>DAY {String(theme.day).padStart(2,'0')} · {theme.category}</small><h3>{theme.title}</h3><p>{theme.japanese} · {theme.romanji}</p><span>{done ? 'Completed' : record ? 'In progress' : 'Explore lesson'} →</span></Link>;
+      return <Link className="member-course-card" href={`/learn/${theme.day}`} key={theme.day}><small>DAY {String(theme.day).padStart(2,'0')} · {theme.category}</small><h3>{theme.title}</h3><p>{theme.japanese} · {theme.romanji}</p><span>{done ? 'Completed' : record ? (record.progress_percent ?? 0)+'% in progress' : 'Explore lesson'} →</span><div className="member-card-progress" aria-hidden="true"><span style={{width:(done?100:(record?.progress_percent??0))+'%'}} /></div></Link>;
     })}</div>
   </section>;
 }
