@@ -69,16 +69,25 @@ export default function InteractiveThemeLesson({ lesson, level }: { lesson: Publ
   const checkAnswers = async () => {
     setChecking(true);
     setQuizError('');
-    const result = await gradeThemeQuizAttempt({day: lesson.day, level, answers: questions.map((_, index) => answers[index])});
-    setChecking(false);
-    if (!result.ok) { setQuizError(result.message); return; }
-    setQuizResult(result);
-    const nextAttempts = attempts + 1;
-    const nextBest = bestScore === null ? result.score : Math.max(bestScore, result.score);
-    setLastScore(result.score);
-    setBestScore(nextBest);
-    setAttempts(nextAttempts);
-    saveLocalRecord({lastScore: result.score, bestScore: nextBest, attempts: nextAttempts});
+    try {
+      if (questions.some((_, index) => !Number.isInteger(answers[index]))) {
+        setQuizError('Please choose one answer for every question before checking your work.');
+        return;
+      }
+      const result = await gradeThemeQuizAttempt({day: lesson.day, level, answers: questions.map((_, index) => answers[index])});
+      if (!result.ok) { setQuizError(result.message); return; }
+      setQuizResult(result);
+      const nextAttempts = attempts + 1;
+      const nextBest = bestScore === null ? result.score : Math.max(bestScore, result.score);
+      setLastScore(result.score);
+      setBestScore(nextBest);
+      setAttempts(nextAttempts);
+      saveLocalRecord({lastScore: result.score, bestScore: nextBest, attempts: nextAttempts});
+    } catch {
+      setQuizError('We could not check the quiz just now. Your answers are still on screen; please try again.');
+    } finally {
+      setChecking(false);
+    }
   };
 
   const exportDraft = () => {
@@ -99,7 +108,10 @@ export default function InteractiveThemeLesson({ lesson, level }: { lesson: Publ
     window.setTimeout(() => URL.revokeObjectURL(url), 1000);
   };
   const speak = (value: string) => {
-    if (typeof window === 'undefined' || !('speechSynthesis' in window)) return;
+    if (typeof window === 'undefined' || !('speechSynthesis' in window)) {
+      setDraftStatus('Japanese speech is not available in this browser. You can still read the kana and romaji.');
+      return;
+    }
     window.speechSynthesis.cancel();
     const utterance = new SpeechSynthesisUtterance(value);
     utterance.lang = 'ja-JP';
