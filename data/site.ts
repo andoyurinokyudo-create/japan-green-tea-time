@@ -24,10 +24,17 @@ export const siteData = {
       "category": "Food & Drink",
       "action_jp": "飲む",
       "action_romaji": "Nomu",
-      "youtubeUrl": "",
-      "youtubeLabel": "",
+      "youtubeUrl": "https://youtu.be/o1sUaVJUeB0?si=bSUQ3HoRGBs9CZ0f",
+      "youtubeLabel": "Day 2 — Nomimono: featured video",
+      "youtubeVideos": [
+        { "url": "https://youtu.be/o1sUaVJUeB0?si=bSUQ3HoRGBs9CZ0f", "label": "Nomimono — Drinks video 1" },
+        { "url": "https://youtu.be/sgCUsApR6ew?si=Duj1EA9oiSd2yvMq", "label": "Nomimono — Drinks video 2" },
+        { "url": "https://youtu.be/ZKr_b4glJlQ?si=iC1bSpqbcvM8ZOqC", "label": "Sake — Companion video" }
+      ],
       "sourceUrls": [
-        { "url": "https://sites.google.com/view/nommmmiiii/drinks", "label": "Day 2 — Drinks" }
+        { "url": "https://sites.google.com/view/nommmmiiii/drinks", "label": "Day 2 — Drinks source page" },
+        { "url": "https://sites.google.com/view/food-order-retaurant-japanese/drinks", "label": "Day 2 — Drinks companion page" },
+        { "url": "https://sites.google.com/view/how-to-order-sake-in-japanese?usp=sharing", "label": "Day 2 — Sake companion page" }
       ]
     },
     {
