@@ -51,7 +51,7 @@ export default async function DashboardPage({ searchParams }: { searchParams: Pr
   let completed = 0;
   let recentQuiz: {score:number|null;attempted_at:string;activity_key:string}|null=null;
   let vocabularyCount=0;
-  const total = allowedLevels.length * (pilotActive ? 1 : siteData.themes.length);
+  const total = allowedLevels.length * siteData.themes.length;
 
   if ((active || pilotActive) && allowedLevels.length > 0) {
     const { data: progressData } = await supabase
@@ -61,7 +61,7 @@ export default async function DashboardPage({ searchParams }: { searchParams: Pr
     const progress = (progressData || []) as ProgressItem[];
     completed = new Set(
       progress
-        .filter((item) => item.completed && (!pilotActive || item.theme_day===1) && allowedLevels.includes(item.learning_level as typeof levels[number]))
+        .filter((item) => item.completed && allowedLevels.includes(item.learning_level as typeof levels[number]))
         .map((item) => `${item.learning_level}:${item.theme_day}`)
     ).size;
     const [{data:quizRows},{count:vocabTotal}]=await Promise.all([
@@ -109,7 +109,7 @@ export default async function DashboardPage({ searchParams }: { searchParams: Pr
                   {pilotActive ? `Your complimentary Founding Student access is active until ${new Date(pilot!.ends_at).toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'})}. It ends automatically; no payment is taken.` : plan === 'lifetime' ? 'Your one-time Lifetime membership is active, with permanent access to all three learning levels.' : 'Your membership is active. Your included learning pathway is ready.'}
                 </p>
                 <p className="member-plan-detail">
-                  {allowedLevels.length === 3 ? (pilotActive?'Beginner, Intermediate and Advanced · selected pilot lessons':'Beginner, Intermediate and Advanced · all 28 themes') : allowedLevels.length === 1 ? `${titleCase(allowedLevels[0])} · all 28 themes` : 'Please contact JGT support to review your membership access.'}
+                  {allowedLevels.length === 3 ? (pilotActive?'Beginner, Intermediate and Advanced · all 28 interactive themes':'Beginner, Intermediate and Advanced · all 28 themes') : allowedLevels.length === 1 ? `${titleCase(allowedLevels[0])} · all 28 themes` : 'Please contact JGT support to review your membership access.'}
                 </p>
               </>
             ) : (
@@ -136,7 +136,7 @@ export default async function DashboardPage({ searchParams }: { searchParams: Pr
             <>
               <h2>{completed} of {total} themes completed.</h2>
               <p>
-                                  {pilotActive ? 'Your Founding Student pilot includes the selected pilot lessons at Beginner, Intermediate and Advanced levels. The full 28-lesson interactive programme is still being developed.' : allowedLevels.length === 3 ? 'Your Complete or Lifetime membership includes all three learning levels across the original 28 themes.' : `Your ${titleCase(allowedLevels[0])} membership includes all 28 themes at this learning level.`}
+                                  {pilotActive ? 'Your Founding Student pilot includes all 28 interactive themes across Beginner, Intermediate and Advanced. Choose the level that feels right as you learn.' : allowedLevels.length === 3 ? 'Your Complete or Lifetime membership includes all three learning levels across the original 28 themes.' : `Your ${titleCase(allowedLevels[0])} membership includes all 28 themes at this learning level.`}
               </p>
               <progress
                 aria-label="Learning progress"
