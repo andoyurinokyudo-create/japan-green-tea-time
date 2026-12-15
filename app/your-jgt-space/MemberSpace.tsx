@@ -51,13 +51,21 @@ export default function MemberSpace() {
     event.preventDefault();
     if (!supabase) return;
     setBusy(true); setMessage('');
-    const result = mode === 'signup'
-      ? await supabase.auth.signUp({ email, password, options: { data: { display_name: displayName, preferred_language: 'en' }, emailRedirectTo: typeof window !== 'undefined' ? window.location.origin + '/auth/callback' : undefined } })
-      : mode === 'recovery'
-        ? await supabase.auth.resetPasswordForEmail(email, { redirectTo: typeof window !== 'undefined' ? window.location.origin + '/auth/callback?next=/reset-password' : undefined })
-        : await supabase.auth.signInWithPassword({ email, password });
-    if (result.error) setMessage(result.error.message);
-    else if (mode === 'signup' && !result.data.session) setMessage('Please check your email to confirm your account, then return to sign in.');
+    let error: { message: string } | null = null;
+    let confirmationRequired = false;
+    if (mode === 'signup') {
+      const result = await supabase.auth.signUp({ email, password, options: { data: { display_name: displayName, preferred_language: 'en' }, emailRedirectTo: window.location.origin + '/auth/callback' } });
+      error = result.error;
+      confirmationRequired = !result.data.session;
+    } else if (mode === 'recovery') {
+      const result = await supabase.auth.resetPasswordForEmail(email, { redirectTo: window.location.origin + '/auth/callback?next=/reset-password' });
+      error = result.error;
+    } else {
+      const result = await supabase.auth.signInWithPassword({ email, password });
+      error = result.error;
+    }
+    if (error) setMessage(error.message);
+    else if (confirmationRequired) setMessage('Please check your email to confirm your account, then return to sign in.');
     else if (mode === 'recovery') setMessage('If an account exists for that email, a password-reset link has been sent. Open it on this device, then choose a new password.');
     else { setMessage('Welcome to your JGT Space.'); await refresh(); }
     setBusy(false);
