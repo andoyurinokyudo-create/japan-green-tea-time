@@ -1,3 +1,5 @@
+import 'server-only';
+
 import { siteData } from './site';
 
 export type LessonLevel = 'beginner' | 'intermediate' | 'advanced';
