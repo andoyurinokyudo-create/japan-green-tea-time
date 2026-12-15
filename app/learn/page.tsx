@@ -48,8 +48,8 @@ export default async function LearnPage({ searchParams }: { searchParams: Promis
     <section className="member-panel workbook-entry">
       <span className="member-kicker">YOUR STUDY COMPANION</span>
       <h2>Build your own vocabulary bank.</h2>
-      <p>Save useful words from any theme, add your own examples and revisit them using a 1 · 3 · 7 · 14 · 28-day review schedule. Your workbook stays on this device until account syncing is introduced.</p>
-      <Link className="member-inline-link" href="/learn/workbook">Open your vocabulary workbook →</Link>
+      <p>Save useful words from any theme, keep your readings and meanings together, and review them using your account-backed spaced-retrieval notebook. Your saved vocabulary and review history are available wherever you sign in.</p>
+      <Link className="member-inline-link" href="/vocabulary">Open your account-synced vocabulary notebook →</Link>
     </section>
     <section className="member-panel dashboard-learning"><span className="member-kicker">YOUR LEARNING PROGRESS</span><h2>{finished} of {total} themes completed</h2><p>{pilot ? 'Founding Student pilot' : plan === 'lifetime' ? 'Lifetime' : plan ? plan.charAt(0).toUpperCase()+plan.slice(1) : 'Member'} access · {allowedLevels.length} learning level{allowedLevels.length===1?'':'s'} · 28 original themes.</p><progress aria-label="Learning progress" value={Math.min(finished,total)} max={total||1} style={{width:'100%',height:'8px',accentColor:'var(--green)'}} /></section>
     {allowedLevels.length===0 && <section className="member-panel"><h2>Membership access needs attention</h2><p>Your account is active, but the learning level could not be matched to a current JGT plan. Please contact JGT support.</p></section>}
