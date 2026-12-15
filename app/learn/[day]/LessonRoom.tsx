@@ -45,6 +45,31 @@ export default function LessonRoom({day,title,japanese,romanji,action,actionRoma
       </div>
       <div className="eyebrow" style={{marginTop:28}}>Vocabulary · 語彙</div>
       <div className="grid">{lessonContent.vocabulary.map((word)=><article className="tile" key={word.japanese}><h3>{word.japanese}</h3><p>{word.kana} · {word.romaji}</p><small>{word.meaning}</small></article>)}</div>
+      <div className="eyebrow" style={{marginTop:28}}>Romaji reading guide · ローマ字</div>
+      <div className="notice">
+        <p>Romaji is a pronunciation bridge, not a replacement for kana and kanji. Read the Japanese first, then use romaji to check the sound.</p>
+        <ul>
+          <li>Vowels are consistent: a, i, u, e, o.</li>
+          <li>Long vowels may be shown with macrons, such as ō and ū.</li>
+          <li>A small っ usually doubles the following consonant.</li>
+          <li>ん is written n; an apostrophe can clarify it before a vowel or y sound.</li>
+        </ul>
+      </div>
+      <div className="eyebrow" style={{marginTop:28}}>Audio recording plan · 音声</div>
+      <div className="grid">
+        <article className="tile">
+          <small>Yurino · Lesson introduction</small>
+          <p>{lessonContent.overview}</p>
+          <span className="guide-status">Recording script prepared · audio not yet supplied</span>
+        </article>
+        <article className="tile">
+          <small>Native Japanese speaker · Model reading</small>
+          <h3>{lessonContent.phrase.japanese}</h3>
+          <p>{lessonContent.phrase.romaji}</p>
+          <p>{lessonContent.phrase.meaning}</p>
+          <span className="guide-status">Reading script prepared · audio not yet supplied</span>
+        </article>
+      </div>
       <div className="eyebrow" style={{marginTop:28}}>Choose your learning depth</div>
       <div className="grid">
         {Object.values(lessonContent.levels).map((level)=><article className="tile" key={level.label}>
