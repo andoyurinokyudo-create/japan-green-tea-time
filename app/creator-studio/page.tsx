@@ -73,7 +73,7 @@ export default async function CreatorStudioPage() {
           <article className="member-panel dashboard-card">
             <span className="member-kicker">QUIZ QUESTIONS</span>
             <h2>{quizQuestionCount}</h2>
-            <p>261 total questions across all three learning levels: 252 in Days 2–28 and 9 in Day 1.</p>
+            <p>252 total questions across all three learning levels: 243 in Days 2–28 and 9 in Day 1.</p>
           </article>
           <article className="member-panel dashboard-card">
             <span className="member-kicker">MEDIA & ORIGINAL SOURCES</span>
