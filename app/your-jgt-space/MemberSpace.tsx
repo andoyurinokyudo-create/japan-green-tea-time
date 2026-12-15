@@ -13,7 +13,7 @@ export default function MemberSpace() {
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
   const [displayName, setDisplayName] = useState('');
-  const [mode, setMode] = useState<'signin'|'signup'>('signin');
+  const [mode, setMode] = useState<'signin'|'signup'|'recovery'>('signin');
   const [userEmail, setUserEmail] = useState<string | null>(null);
   const [membership, setMembership] = useState<Membership | null>(null);
   const [progress, setProgress] = useState<Progress[]>([]);
@@ -53,9 +53,12 @@ export default function MemberSpace() {
     setBusy(true); setMessage('');
     const result = mode === 'signup'
       ? await supabase.auth.signUp({ email, password, options: { data: { display_name: displayName, preferred_language: 'en' }, emailRedirectTo: typeof window !== 'undefined' ? window.location.origin + '/auth/callback' : undefined } })
-      : await supabase.auth.signInWithPassword({ email, password });
+      : mode === 'recovery'
+        ? await supabase.auth.resetPasswordForEmail(email, { redirectTo: typeof window !== 'undefined' ? window.location.origin + '/auth/callback?next=/reset-password' : undefined })
+        : await supabase.auth.signInWithPassword({ email, password });
     if (result.error) setMessage(result.error.message);
     else if (mode === 'signup' && !result.data.session) setMessage('Please check your email to confirm your account, then return to sign in.');
+    else if (mode === 'recovery') setMessage('If an account exists for that email, a password-reset link has been sent. Open it on this device, then choose a new password.');
     else { setMessage('Welcome to your JGT Space.'); await refresh(); }
     setBusy(false);
   }
@@ -66,16 +69,16 @@ export default function MemberSpace() {
   if (loading) return <section className="member-panel"><p>Loading your JGT Space…</p></section>;
 
   if (!userEmail) return <section className="member-panel">
-    <div className="member-form-wrap"><div className="eyebrow">Member access</div><h2>{mode === 'signin' ? 'Welcome back.' : 'Create your JGT account.'}</h2>
-      <p className="sectionintro">Sign in to save your learning progress across devices. Creating an account is free; paid membership is managed separately.</p>
+    <div className="member-form-wrap"><div className="eyebrow">Member access</div><h2>{mode === 'signin' ? 'Welcome back.' : mode === 'signup' ? 'Create your JGT account.' : 'Reset your password.'}</h2>
+      <p className="sectionintro">{mode === 'recovery' ? 'Enter your account email and we will send you a secure password-reset link.' : 'Sign in to save your learning progress across devices. Creating an account is free; paid membership is managed separately.'}</p>
       <form className="member-form" onSubmit={submit}>
         {mode === 'signup' && <label>Your name<input value={displayName} onChange={e=>setDisplayName(e.target.value)} autoComplete="name" required /></label>}
         <label>Email address<input type="email" value={email} onChange={e=>setEmail(e.target.value)} autoComplete="email" required /></label>
-        <label>Password<input type="password" value={password} onChange={e=>setPassword(e.target.value)} autoComplete={mode === 'signin' ? 'current-password' : 'new-password'} minLength={8} required /></label>
-        <button className="button" disabled={busy}>{busy ? 'Please wait…' : mode === 'signin' ? 'Sign in' : 'Create account'}</button>
+        {mode !== 'recovery' && <label>Password<input type="password" value={password} onChange={e=>setPassword(e.target.value)} autoComplete={mode === 'signin' ? 'current-password' : 'new-password'} minLength={8} required /></label>}
+        <button className="button" disabled={busy}>{busy ? 'Please wait…' : mode === 'signin' ? 'Sign in' : mode === 'signup' ? 'Create account' : 'Send reset link'}</button>
       </form>
       {message && <p className="member-message" role="status">{message}</p>}
-      <button className="textlink member-switch" onClick={()=>{setMode(mode === 'signin' ? 'signup' : 'signin');setMessage('')}}>{mode === 'signin' ? 'New to JGT? Create a free account' : 'Already have an account? Sign in'}</button>
+      {mode === 'signin' && <button type="button" className="textlink member-switch" onClick={()=>{setMode('recovery');setMessage('')}}>Forgot your password?</button>}<button type="button" className="textlink member-switch" onClick={()=>{setMode(mode === 'signin' ? 'signup' : 'signin');setMessage('')}}>{mode === 'signin' ? 'New to JGT? Create a free account' : 'Already have an account? Sign in'}</button>
     </div>
   </section>;
 
