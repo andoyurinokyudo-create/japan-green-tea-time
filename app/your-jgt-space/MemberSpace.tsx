@@ -30,13 +30,13 @@ export default function MemberSpace() {
     const [{ data: memberships }, { data: rows }, { data: lessons }] = await Promise.all([
       supabase.from('jgt_memberships').select('tier,status,starts_at,expires_at').eq('user_id', user.id).order('created_at', { ascending: false }).limit(5),
       supabase.from('jgt_lesson_progress').select('lesson_id,status,progress_percent,completed_at').eq('user_id', user.id),
-      supabase.from('jgt_lessons').select('id,day_number'),
+      supabase.rpc('get_jgt_lesson_index'),
     ]);
     const now = Date.now();
     const active = (memberships ?? []).find((m: Membership) => m.status === 'active' && (!m.starts_at || new Date(m.starts_at).getTime() <= now) && (!m.expires_at || new Date(m.expires_at).getTime() > now)) as Membership | undefined;
     setMembership(active ?? null);
     setProgress((rows ?? []) as Progress[]);
-    setLessonDays(Object.fromEntries((lessons ?? []).map((lesson: {id:string;day_number:number}) => [lesson.id, lesson.day_number])));
+    setLessonDays(Object.fromEntries((lessons ?? []).map((lesson: {lesson_id:string;day_number:number}) => [lesson.lesson_id, lesson.day_number])));
     setLoading(false);
   }
 
