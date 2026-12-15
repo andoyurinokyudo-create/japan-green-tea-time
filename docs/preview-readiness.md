@@ -4,14 +4,14 @@ This branch is a development preview based on the approved V10 design. It is not
 
 ## Implemented in the preview branch
 
-- Member account creation, sign-in, sign-out and password-reset flow.
+- Member account creation, sign-in, sign-out and password-reset flow, using Supabase SSR cookies so server routes can verify the session.
 - Email callback with a safe internal redirect and a guard against duplicate PKCE code exchange.
 - "Your JGT Space" dashboard with membership status, 28-theme progress and per-theme progress indicators.
 - Lesson progress stored against the canonical `jgt_lesson_progress` table. Saving a lesson cannot reduce a previously saved completion percentage.
-- Lesson workspace routes for all 28 days.
+- Lesson workspace routes for all 28 days, with lesson editorial delivered by a server route that checks the signed-in member's active tier before returning the relevant level content. Day 1 is the free sample; other free visitors receive a limited preview. Fixed tiers receive only their own level; Complete/Lifetime receive all three.
 - Original preview teaching drafts for all 28 themes: overview, cultural note, model phrase, vocabulary, three learning levels, indicative JLPT alignment and reflection.
 - Romaji reading guidance and prepared scripts for Yurino and native-speaker recordings. Actual audio files have not yet been supplied.
-- Starter quiz questions for every theme. Day 1 has nine questions; Days 2–28 have one question per level. Answer keys are stored in the private schema and grading is performed by the security-definer RPC.
+- Starter quiz questions for every theme. Day 1 has nine questions; Days 2–28 have six each (two per level). Answer keys are stored in the private schema and grading is performed by the security-definer RPC.
 - Separate Books & Novels culture feature, linked to Day 25 without changing the 28-day numbering.
 - Verified original source links for Day 1 and Day 28, and the two known Day 6 Tohoku video links.
 - Approved membership prices shown in the membership page. Checkout remains disabled.
