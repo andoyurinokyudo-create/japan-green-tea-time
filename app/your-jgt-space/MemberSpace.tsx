@@ -17,6 +17,7 @@ export default function MemberSpace() {
   const [userEmail, setUserEmail] = useState<string | null>(null);
   const [membership, setMembership] = useState<Membership | null>(null);
   const [progress, setProgress] = useState<Progress[]>([]);
+  const [lessonDays, setLessonDays] = useState<Record<string, number>>({});
   const [loading, setLoading] = useState(true);
   const [busy, setBusy] = useState(false);
   const [message, setMessage] = useState('');
@@ -26,14 +27,16 @@ export default function MemberSpace() {
     const { data: { user } } = await supabase.auth.getUser();
     setUserEmail(user?.email ?? null);
     if (!user) { setMembership(null); setProgress([]); setLoading(false); return; }
-    const [{ data: memberships }, { data: rows }] = await Promise.all([
+    const [{ data: memberships }, { data: rows }, { data: lessons }] = await Promise.all([
       supabase.from('jgt_memberships').select('tier,status,starts_at,expires_at').eq('user_id', user.id).order('created_at', { ascending: false }).limit(5),
       supabase.from('jgt_lesson_progress').select('lesson_id,status,progress_percent,completed_at').eq('user_id', user.id),
+      supabase.from('jgt_lessons').select('id,day_number'),
     ]);
     const now = Date.now();
     const active = (memberships ?? []).find((m: Membership) => m.status === 'active' && (!m.starts_at || new Date(m.starts_at).getTime() <= now) && (!m.expires_at || new Date(m.expires_at).getTime() > now)) as Membership | undefined;
     setMembership(active ?? null);
     setProgress((rows ?? []) as Progress[]);
+    setLessonDays(Object.fromEntries((lessons ?? []).map((lesson: {id:string;day_number:number}) => [lesson.id, lesson.day_number])));
     setLoading(false);
   }
 
@@ -85,7 +88,7 @@ export default function MemberSpace() {
     {!membership && <div className="notice">You have a free JGT account. Premium quizzes and full learning pathways require an active membership. <Link href="/membership">Explore membership →</Link></div>}
     <div className="member-course-head"><div><div className="eyebrow">The 28-day journey</div><h2>Continue exploring Japan.</h2></div><Link className="textlink" href="/themes">All themes →</Link></div>
     <div className="member-course-grid">{siteData.themes.map(theme => {
-      const record = progress.find(p => p.lesson_id === String(theme.day));
+      const record = progress.find(p => lessonDays[p.lesson_id] === theme.day);
       const done = record?.status === 'completed' || (record?.progress_percent ?? 0) >= 100;
       return <Link className="member-course-card" href={`/learn/${theme.day}`} key={theme.day}><small>DAY {String(theme.day).padStart(2,'0')} · {theme.category}</small><h3>{theme.title}</h3><p>{theme.japanese} · {theme.romanji}</p><span>{done ? 'Completed' : record ? 'In progress' : 'Explore lesson'} →</span></Link>;
     })}</div>
