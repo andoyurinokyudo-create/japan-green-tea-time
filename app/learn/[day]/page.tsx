@@ -16,6 +16,7 @@ type LessonTheme = {
   youtubeUrl?: string;
   youtubeLabel?: string;
   sourceUrl?: string;
+  sourceUrls?: readonly { url: string; label: string }[];
 };
 
 export function generateStaticParams() {
@@ -51,7 +52,7 @@ export default async function LearnPage({ params }: { params: Promise<{ day: str
           actionRomaji={theme.action_romaji}
           videos={videos}
           lessonContent={lessonEditorial[theme.day]}
-          sourceUrl={theme.sourceUrl}
+          sourceLinks={theme.sourceUrls ? [...theme.sourceUrls] : theme.sourceUrl ? [{url:theme.sourceUrl,label:'Original JGT reference page'}] : []}
         />
       </main>
     </Layout>
