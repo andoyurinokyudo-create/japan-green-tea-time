@@ -129,7 +129,10 @@ export const siteData = {
       "action_jp": "書く",
       "action_romaji": "Kaku",
       "youtubeUrl": "",
-      "youtubeLabel": ""
+      "youtubeLabel": "",
+      "sourceUrls": [
+        { "url": "https://sites.google.com/view/moomiju?usp=sharing", "label": "Day 9 — Kanji source page" }
+      ]
     },
     {
       "day": 10,
@@ -140,7 +143,10 @@ export const siteData = {
       "action_jp": "謝る",
       "action_romaji": "Ayamaru",
       "youtubeUrl": "",
-      "youtubeLabel": ""
+      "youtubeLabel": "",
+      "sourceUrls": [
+        { "url": "https://sites.google.com/view/yuririyiuiui/musica-2/culture/polite?authuser=0", "label": "Day 10 — Manners & Etiquette" }
+      ]
     },
     {
       "day": 11,
