@@ -25,6 +25,8 @@ jobs:
           node-version: 22
       - name: Install dependencies
         run: npm install --no-package-lock
+      - name: Audit all 28 JGT lessons
+        run: npm run audit:jgt
       - name: Type-check the application
         run: npm run lint
       - name: Production build with non-secret placeholders
