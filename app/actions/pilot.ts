@@ -16,7 +16,7 @@ export async function submitPilotApplication(formData:FormData) {
   const honeypot=String(formData.get('website')||'').trim();
 
   if(honeypot) redirect('/pilot/apply?sent=1');
-  if(name.length<2||name.length>100||!emailPattern.test(email)||email.length>254||!['beginner','intermediate','advanced','unsure'].includes(level)||interest.length<10||interest.length>1200||!privacyAck) {
+  if(name.length<2||name.length>100||!emailPattern.test(email)||email.length>254||!['beginner','intermediate','advanced'].includes(level)||interest.length<10||interest.length>1200||!privacyAck) {
     redirect('/pilot/apply?error=Please%20check%20your%20details%20and%20privacy%20confirmation.');
   }
 
