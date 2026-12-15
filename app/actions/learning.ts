@@ -43,19 +43,11 @@ export async function toggleLessonProgress(formData: FormData) {
   if(!user) redirect('/login?message=Please%20sign%20in%20again.');
   if(!access.allowed) redirect('/membership?message=This%20learning%20level%20is%20not%20included%20in%20your%20access.');
 
-  const { data: existing, error: lookupError } = await supabase
-    .from('lesson_progress')
-    .select('id')
-    .eq('user_id', user.id)
-    .eq('theme_day', themeDay)
-    .eq('learning_level', learningLevel)
-    .maybeSingle();
-
-  if (lookupError) redirect('/learn?error=We%20could%20not%20load%20your%20progress.%20Please%20try%20again.');
-
-  const result = existing
-    ? await supabase.from('lesson_progress').update({ completed, updated_at: new Date().toISOString() }).eq('id', existing.id)
-    : await supabase.from('lesson_progress').insert({ user_id: user.id, theme_day: themeDay, learning_level: learningLevel, completed });
+  // The unique account/day/level key makes completion atomic across devices.
+  const result=await supabase.from('lesson_progress').upsert({
+    user_id:user.id,theme_day:themeDay,learning_level:learningLevel,
+    completed,updated_at:new Date().toISOString()
+  },{onConflict:'user_id,theme_day,learning_level'});
 
   if (result.error) {
     redirect('/learn?error=Your%20progress%20could%20not%20be%20saved.%20Please%20try%20again.');
