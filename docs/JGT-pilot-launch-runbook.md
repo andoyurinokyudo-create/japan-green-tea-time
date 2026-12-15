@@ -45,7 +45,7 @@ The admin page can allocate a 30-day entitlement only after the applicant has cr
 ## Application intake
 The application page is intentionally guarded. Keep JGT_PILOT_APPLICATIONS_OPEN unset or false until:
 - JGT's legal data controller name and a monitored privacy contact address are inserted into the privacy page;
-- the privacy notice and retention policy are reviewed for the jurisdictions being targeted;
+- the privacy notice explains application data and pilot learning analytics, and the retention policy is reviewed for the jurisdictions being targeted;
 - an administrator deletion/request process is in place;
 - the migrations and RLS/function tests pass in a separate non-production project;
 - robust rate limiting and bot protection are implemented and tested;
