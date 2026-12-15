@@ -17,15 +17,14 @@ type Entry = {
 };
 
 const intervals = [1, 3, 7, 14, 28];
-const key = 'jgt-workbook-v1';
-
 function dateAfter(days: number) {
   const date = new Date();
   date.setDate(date.getDate() + days);
   return date.toISOString();
 }
 
-export default function WorkbookClient() {
+export default function WorkbookClient({ storageScope }: { storageScope: string }) {
+  const storageKey = `jgt-workbook-v1-${storageScope}`;
   const [entries, setEntries] = useState<Entry[]>([]);
   const [day, setDay] = useState('1');
   const [japanese, setJapanese] = useState('');
@@ -39,7 +38,7 @@ export default function WorkbookClient() {
 
   useEffect(() => {
     try {
-      const raw = window.localStorage.getItem(key);
+      const raw = window.localStorage.getItem(storageKey);
       if (raw) {
         const parsed = JSON.parse(raw) as { version?: number; entries?: Entry[] };
         if (parsed.version === 1 && Array.isArray(parsed.entries)) setEntries(parsed.entries);
@@ -49,12 +48,12 @@ export default function WorkbookClient() {
       setMessage('Local storage is unavailable. Export your workbook regularly to keep a copy.');
     }
     setReady(true);
-  }, []);
+  }, [storageKey]);
 
   const persist = (next: Entry[]) => {
     setEntries(next);
     try {
-      window.localStorage.setItem(key, JSON.stringify({ version: 1, entries: next }));
+      window.localStorage.setItem(storageKey, JSON.stringify({ version: 1, entries: next }));
       setMessage('Saved on this device.');
     } catch {
       setMessage('Could not save locally. Export a copy of your workbook.');
