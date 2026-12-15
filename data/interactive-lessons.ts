@@ -12,6 +12,10 @@ export type ThemeLesson = {
   media: { url: string; label: string }[];
 };
 
+export type PublicThemeLesson = Omit<ThemeLesson, 'questions'> & {
+  questions: Record<LessonLevel, Omit<LessonQuestion, 'answer'>[]>;
+};
+
 const q = (prompt: string, choices: string[], answer: number, explanation: string): LessonQuestion => ({prompt, choices, answer, explanation});
 
 export const interactiveLessons: Record<number, ThemeLesson> = {
