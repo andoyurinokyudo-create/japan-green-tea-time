@@ -75,6 +75,18 @@ export default function Founding100Page() {
         </section>
 
         <section className="section f100-section">
+          <div className="eyebrow">Choose your Japanese level</div>
+          <h2>You know your starting point best.</h2>
+          <p className="sectionintro">When applications open, each tester will choose the level they want to explore. You do not need a certificate or placement test. Choose the level that feels right today — you can ask to change it during the trial if it feels too easy or too challenging.</p>
+          <div className="f100-audience f100-levels">
+            <article><h3>Beginner</h3><p>For people starting Japanese or building confidence with essential words, phrases and everyday situations.</p></article>
+            <article><h3>Intermediate</h3><p>For learners who know the basics and want to communicate more naturally and understand more complex language.</p></article>
+            <article><h3>Advanced</h3><p>For confident learners who want to explore nuance, context, richer vocabulary and sophisticated expression.</p></article>
+          </div>
+          <p className="f100-note">The level you select is your preferred learning pathway, not a judgement of your ability. The pilot will also gather feedback about whether the level feels appropriately challenging.</p>
+        </section>
+
+        <section className="section f100-section">
           <div className="eyebrow">Our promise to testers</div>
           <h2>No pressure. No hidden charge.</h2>
           <ul className="f100-questions">
