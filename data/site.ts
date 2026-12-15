@@ -373,8 +373,14 @@ export const siteData = {
       "category": "Health & Fitness",
       "action_jp": "生活する",
       "action_romaji": "Seikatsusuru",
-      "youtubeUrl": "",
-      "youtubeLabel": ""
+      "youtubeUrl": "https://youtu.be/3ugnQu5Pr30?si=BbqMnHMd1om6M55F",
+      "youtubeLabel": "Day 27 — Health featured video",
+      "youtubeVideos": [
+        { "url": "https://youtu.be/3ugnQu5Pr30?si=BbqMnHMd1om6M55F", "label": "Health — Video 1" },
+        { "url": "https://youtu.be/UE4ICJDkcVg?si=deOkxbJZ20dVN_vS", "label": "Health — Video 2" },
+        { "url": "https://youtu.be/aRDURmIYBZ4?si=yxQR6Fl5ks-t2iQy", "label": "Health — Video 3" },
+        { "url": "https://youtu.be/vNd-xdN7hQE?si=Ipw7Suvg-uus0Jcf", "label": "Health — Video 4" }
+      ]
     },
     {
       "day": 28,
@@ -385,8 +391,12 @@ export const siteData = {
       "action_jp": "運動する",
       "action_romaji": "Undousuru",
       "sourceUrl": "https://sites.google.com/view/kim-moou?usp=sharing",
-      "youtubeUrl": "",
-      "youtubeLabel": ""
+      "youtubeUrl": "https://youtu.be/zSe-bcW7kwE?si=KGtfpXf1kvdtFTls",
+      "youtubeLabel": "Day 28 — Sports featured video",
+      "youtubeVideos": [
+        { "url": "https://youtu.be/zSe-bcW7kwE?si=KGtfpXf1kvdtFTls", "label": "Sports — Video 1" },
+        { "url": "https://youtu.be/IvDTkTKi5pA?si=a84DiGP_c7z34lJA", "label": "Sports — Video 2" }
+      ]
     }
   ],
   "categories": [
