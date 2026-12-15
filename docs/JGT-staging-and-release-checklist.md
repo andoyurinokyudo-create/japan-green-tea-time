@@ -18,7 +18,7 @@ This document describes the safe next steps for the JGT learning-engine pilot. I
 - No Supabase development branches currently exist.
 - A Supabase development branch quote was returned at **US$0.01344 per hour**. It has not been created; explicit cost approval is required before creation.
 - Supabase security advisors currently report leaked-password protection disabled. This is a warning to review and enable in a controlled auth-security change; it has not been changed.
-- GitHub Actions run #205 passed on the exact PR head `c88809f609ba403120dcbe7e7ec5e018f581cfc7`: lesson audit, TypeScript validation and Next.js production build all succeeded.
+- GitHub Actions run #205 passed on PR head `c88809f609ba403120dcbe7e7ec5e018f581cfc7`: lesson audit, TypeScript validation and Next.js production build all succeeded. A later documentation-only checklist commit records that result; no application code changed in that follow-up.
 - Vercel deployment listing and Preview creation were both rejected with HTTP 403 (not authorised). No new Preview was created and no Production deployment was attempted.
 - The pull request description must be kept aligned with the actual latest commit and CI state.
 
