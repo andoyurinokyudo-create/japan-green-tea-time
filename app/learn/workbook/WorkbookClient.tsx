@@ -23,6 +23,21 @@ function dateAfter(days: number) {
   return date.toISOString();
 }
 
+function isEntry(value: unknown): value is Entry {
+  if (!value || typeof value !== 'object') return false;
+  const item = value as Partial<Entry>;
+  return typeof item.id === 'string'
+    && Number.isInteger(item.day) && Number(item.day) >= 1 && Number(item.day) <= 28
+    && typeof item.japanese === 'string'
+    && typeof item.reading === 'string'
+    && typeof item.romaji === 'string'
+    && typeof item.meaning === 'string'
+    && typeof item.example === 'string'
+    && Number.isInteger(item.stage) && Number(item.stage) >= 0 && Number(item.stage) < intervals.length
+    && typeof item.dueAt === 'string' && Number.isFinite(Date.parse(item.dueAt))
+    && typeof item.createdAt === 'string';
+}
+
 export default function WorkbookClient({ storageScope }: { storageScope: string }) {
   const storageKey = `jgt-workbook-v1-${storageScope}`;
   const [entries, setEntries] = useState<Entry[]>([]);
@@ -37,11 +52,12 @@ export default function WorkbookClient({ storageScope }: { storageScope: string 
   const [message, setMessage] = useState('');
 
   useEffect(() => {
+    setEntries([]);
     try {
       const raw = window.localStorage.getItem(storageKey);
       if (raw) {
-        const parsed = JSON.parse(raw) as { version?: number; entries?: Entry[] };
-        if (parsed.version === 1 && Array.isArray(parsed.entries)) setEntries(parsed.entries);
+        const parsed = JSON.parse(raw) as { version?: number; entries?: unknown[] };
+        if (parsed.version === 1 && Array.isArray(parsed.entries)) setEntries(parsed.entries.filter(isEntry));
       }
       setMessage('Your workbook is stored on this device only.');
     } catch {
