@@ -6,6 +6,8 @@ import { getJgtLearningAccess } from '../../lib/jgt/access';
 const levels=['beginner','intermediate','advanced'] as const;
 type Level=typeof levels[number];
 
+const dayOneAnswerKeys:Record<Level,number[]>={beginner:[1,0,1],intermediate:[0,1,0],advanced:[1,0,2]};
+
 async function authorisedLearner(level:Level) {
   const access=await getJgtLearningAccess(level);
   if(!access.user||!access.allowed) return {error:'Please sign in with an account that has access to this learning level.',supabase:null,userId:null};
@@ -26,7 +28,9 @@ export async function saveDayOneQuizAttempt(input:{level:string;answers:number[]
   if(error||!data) return {ok:false,message:'Your quiz result could not be saved yet. Please try again later.'};
   revalidatePath('/dashboard');
   revalidatePath('/learn/1');
-  return {ok:true,message:`Your quiz result has been saved: ${data.correct_count} of ${data.total} correct.`};
+  const answerKey=dayOneAnswerKeys[input.level as Level];
+  const feedback=input.answers.map((answer,index)=>answer===answerKey[index]);
+  return {ok:true,message:`Your quiz result has been saved: ${data.correct_count} of ${data.total} correct.`,feedback};
 }
 
 export async function saveDayOneVocabulary(input:{level:string;japanese:string;romaji:string;meaning:string}) {
