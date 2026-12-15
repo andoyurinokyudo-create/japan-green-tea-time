@@ -16,8 +16,8 @@ export default async function CreatorStudioPage() {
   const supabase = await createClient();
   const { data: { user } } = await supabase.auth.getUser();
   if (!user) redirect('/login?message=Sign%20in%20to%20continue.');
-  // Admin access is based only on trusted Supabase app_metadata, never user-editable user_metadata.
-  if (user.app_metadata?.jgt_role !== 'admin') notFound();
+  // Admin access is based only on trusted the existing trusted Supabase administrator metadata, never user-editable user_metadata.
+  if (user.app_metadata?.role !== 'jgt_admin') notFound();
 
   const themes = siteData.themes;
   const lessons = Object.values(interactiveLessons);
@@ -133,7 +133,7 @@ export default async function CreatorStudioPage() {
           <span className="member-kicker">SAFE EDITORIAL WORKFLOW</span>
           <h2>Content changes stay controlled.</h2>
           <p>This Creator Studio release is an editorial audit surface, not a live CMS. Content editing, centrally saved drafts and publishing will be enabled only after a separate staging database and an explicit JGT administrator role are configured. No live database migration has been run.</p>
-          <p className="member-plan-detail">Signed in as {user.email}. Admin access is verified using Supabase app_metadata.</p>
+          <p className="member-plan-detail">Signed in as {user.email}. Admin access is verified using the existing trusted Supabase administrator metadata.</p>
           <Link className="member-inline-link" href="/dashboard">Return to your JGT dashboard →</Link>
         </section>
       </main>
