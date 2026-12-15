@@ -1,0 +1,130 @@
+#!/usr/bin/env node
+const fs = require('node:fs');
+const path = require('node:path');
+const ts = require('typescript');
+
+const root = process.cwd();
+const errors = [];
+const report = [];
+const read = (file) => fs.readFileSync(path.join(root, file), 'utf8');
+const parse = (file) => ts.createSourceFile(file, read(file), ts.ScriptTarget.Latest, true, ts.ScriptKind.TS);
+
+function findVariable(source, name) {
+  let found = null;
+  function visit(node) {
+    if (ts.isVariableDeclaration(node) && ts.isIdentifier(node.name) && node.name.text === name) found = node.initializer;
+    if (!found) ts.forEachChild(node, visit);
+  }
+  visit(source);
+  return found;
+}
+function properties(node) {
+  return ts.isObjectLiteralExpression(node) ? node.properties.filter(ts.isPropertyAssignment) : [];
+}
+function prop(node, name) {
+  return properties(node).find(item => {
+    const key = item.name;
+    return (ts.isIdentifier(key) || ts.isStringLiteral(key) || ts.isNumericLiteral(key)) && key.text === String(name);
+  })?.initializer;
+}
+function string(node) {
+  return node && (ts.isStringLiteral(node) || ts.isNoSubstitutionTemplateLiteral(node)) ? node.text : '';
+}
+function array(node) {
+  return node && ts.isArrayLiteralExpression(node) ? node.elements : [];
+}
+function fail(message) { errors.push(message); }
+
+const siteSource = parse('data/site.ts');
+const siteData = findVariable(siteSource, 'siteData');
+const themes = array(prop(siteData, 'themes'));
+if (themes.length !== 28) fail('siteData must contain exactly 28 themes; found ' + themes.length);
+themes.forEach((theme, index) => {
+  const day = Number(prop(theme, 'day')?.text);
+  if (day !== index + 1) fail('Theme index ' + (index + 1) + ' must have day ' + (index + 1) + '; found ' + day);
+});
+report.push('28 ordered theme records');
+
+const lessonSource = parse('data/interactive-lessons.ts');
+const lessonMap = findVariable(lessonSource, 'interactiveLessons');
+const lessons = properties(lessonMap);
+const days = lessons.map(item => Number(item.name.text)).sort((a, b) => a - b);
+const expectedDays = Array.from({ length: 27 }, (_, index) => index + 2);
+if (JSON.stringify(days) !== JSON.stringify(expectedDays)) fail('Interactive lessons must contain each day from 2 to 28 exactly once.');
+let questionTotal = 0;
+for (const entry of lessons) {
+  const day = Number(entry.name.text);
+  const lesson = entry.initializer;
+  for (const field of ['outcome','story','culture','niche','writing','speaking','listening','extension']) {
+    if (!string(prop(lesson, field)).trim()) fail('Day ' + day + ' is missing ' + field + '.');
+  }
+  const vocabulary = array(prop(lesson, 'vocabulary'));
+  if (!vocabulary.length) fail('Day ' + day + ' has no vocabulary.');
+  vocabulary.forEach((word, index) => {
+    for (const field of ['jp','reading','romaji','meaning']) {
+      if (!string(prop(word, field)).trim()) fail('Day ' + day + ' vocabulary item ' + (index + 1) + ' is missing ' + field + '.');
+    }
+  });
+  const grammar = prop(lesson, 'grammar');
+  for (const field of ['pattern','explanation','example','translation']) {
+    if (!string(prop(grammar, field)).trim()) fail('Day ' + day + ' grammar is missing ' + field + '.');
+  }
+  const roleplay = prop(lesson, 'roleplay');
+  if (!string(prop(roleplay, 'situation')).trim() || array(prop(roleplay, 'lines')).length < 2) fail('Day ' + day + ' needs a roleplay situation and at least two dialogue lines.');
+  const questions = prop(lesson, 'questions');
+  for (const level of ['beginner','intermediate','advanced']) {
+    const items = array(prop(questions, level));
+    if (items.length !== 3) fail('Day ' + day + ' ' + level + ' must have exactly 3 quiz questions; found ' + items.length + '.');
+    questionTotal += items.length;
+    items.forEach((item, index) => {
+      if (!ts.isCallExpression(item) || !ts.isIdentifier(item.expression) || item.expression.text !== 'q') {
+        fail('Day ' + day + ' ' + level + ' question ' + (index + 1) + ' must use the q() helper.');
+        return;
+      }
+      const args = item.arguments;
+      const choices = array(args[1]);
+      const answer = Number(args[2]?.text);
+      if (!string(args[0]).trim()) fail('Day ' + day + ' ' + level + ' question ' + (index + 1) + ' has no prompt.');
+      if (choices.length < 2) fail('Day ' + day + ' ' + level + ' question ' + (index + 1) + ' needs at least two choices.');
+      if (!Number.isInteger(answer) || answer < 0 || answer >= choices.length) fail('Day ' + day + ' ' + level + ' question ' + (index + 1) + ' has an invalid answer index.');
+      if (!string(args[3]).trim()) fail('Day ' + day + ' ' + level + ' question ' + (index + 1) + ' has no explanation.');
+    });
+  }
+  const media = array(prop(lesson, 'media'));
+  if (!media.length) fail('Day ' + day + ' has no linked media.');
+  media.forEach((item, index) => {
+    const url = string(prop(item, 'url'));
+    if (!string(prop(item, 'label')).trim()) fail('Day ' + day + ' media item ' + (index + 1) + ' has no label.');
+    try {
+      const parsed = new URL(url);
+      if (!['https:','http:'].includes(parsed.protocol)) fail('Day ' + day + ' media item ' + (index + 1) + ' must use HTTP(S).');
+    } catch { fail('Day ' + day + ' media item ' + (index + 1) + ' has an invalid URL.'); }
+  });
+}
+if (questionTotal !== 243) fail('Days 2–28 must contain 243 questions; found ' + questionTotal + '.');
+report.push('27 interactive lessons · ' + questionTotal + ' questions · 3 levels each');
+
+const dayOneSource = parse('app/learn/1/DayOneLesson.tsx');
+const dayOneQuizzes = findVariable(dayOneSource, 'quizzes');
+let dayOneTotal = 0;
+for (const level of ['beginner','intermediate','advanced']) {
+  const items = array(prop(dayOneQuizzes, level));
+  if (items.length !== 3) fail('Day 1 ' + level + ' must have exactly 3 quiz questions; found ' + items.length + '.');
+  dayOneTotal += items.length;
+  items.forEach((item, index) => {
+    if (!string(prop(item, 'q')).trim() || array(prop(item, 'choices')).length < 2 || !string(prop(item, 'why')).trim()) {
+      fail('Day 1 ' + level + ' question ' + (index + 1) + ' needs a prompt, choices and explanation.');
+    }
+  });
+}
+if (dayOneTotal !== 9) fail('Day 1 must contain 9 quiz questions; found ' + dayOneTotal + '.');
+report.push('Day 1 · ' + dayOneTotal + ' questions');
+report.push('Total assessed questions: ' + (questionTotal + dayOneTotal));
+
+if (errors.length) {
+  console.error('JGT content audit failed:');
+  errors.forEach(error => console.error(' - ' + error));
+  process.exit(1);
+}
+console.log('JGT content audit passed:');
+report.forEach(item => console.log(' ✓ ' + item));
