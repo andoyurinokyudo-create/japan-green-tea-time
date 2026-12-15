@@ -136,7 +136,11 @@ export const siteData = {
       "action_jp": "笑う",
       "action_romaji": "Warau",
       "youtubeUrl": "",
-      "youtubeLabel": ""
+      "youtubeLabel": "",
+      "sourceUrls": [
+        { "url": "https://sites.google.com/view/waraihu?usp=sharing", "label": "Day 11 — Owarai / Japanese comedy" },
+        { "url": "https://sites.google.com/view/yuririyiuiui/musica-2/culture/theatre?authuser=0", "label": "Day 11 — Theatre companion feature" }
+      ]
     },
     {
       "day": 12,
