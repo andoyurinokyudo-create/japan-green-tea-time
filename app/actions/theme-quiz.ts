@@ -1,5 +1,6 @@
 'use server';
 
+import { revalidatePath } from 'next/cache';
 import { getJgtLearningAccess, type JGTLevel } from '../../lib/jgt/access';
 import { getThemeLesson } from '../../data/interactive-lessons';
 
@@ -41,6 +42,10 @@ export async function gradeThemeQuizAttempt(input: { day: number; level: string;
     p_answers: input.answers,
   });
   const savedToAccount = !saveError && Boolean(savedAttempt);
+  if (savedToAccount) {
+    revalidatePath('/dashboard');
+    revalidatePath('/learn');
+  }
 
   return {
     ok: true as const,
