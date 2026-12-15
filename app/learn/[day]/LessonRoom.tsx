@@ -49,6 +49,7 @@ export default function LessonRoom({day,title,japanese,romanji,action,actionRoma
       <div className="eyebrow">The lesson · 本日のレッスン</div>
       <h2>Discover the theme.</h2>
       <p>{lessonContent.overview}</p>
+      <div className="tag">Flexible pace · 10–15 min quick review · 30–45 min deeper study</div>
       <div className="notice"><strong>Cultural note</strong><p>{lessonContent.culturalNote}</p></div>
       <div className="tile" style={{marginTop:20}}>
         <small>Useful expression · 使える表現</small>
