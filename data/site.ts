@@ -88,7 +88,11 @@ export const siteData = {
       "action_jp": "登る",
       "action_romaji": "Noboru",
       "youtubeUrl": "",
-      "youtubeLabel": ""
+      "youtubeLabel": "",
+      "sourceUrls": [
+        { "url": "https://sites.google.com/view/uoilgh?usp=sharing", "label": "Day 7 — Mount Fuji and Shizuoka" },
+        { "url": "https://sites.google.com/view/huyghyt/shizuoka-walking-map", "label": "Day 7 — Shizuoka walking map" }
+      ]
     },
     {
       "day": 8,
