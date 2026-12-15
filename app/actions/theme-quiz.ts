@@ -32,12 +32,24 @@ export async function gradeThemeQuizAttempt(input: { day: number; level: string;
     explanation: question.explanation,
   }));
   const score = feedback.filter((item) => item.correct).length;
+  // The account-sync RPC is supplied by the additive migration. Until that
+  // migration is applied to a safe database, grading still works server-side
+  // and the client keeps a clearly labelled on-device practice record.
+  const { data: savedAttempt, error: saveError } = await access.supabase.rpc('jgt_submit_theme_quiz', {
+    p_theme_day: input.day,
+    p_level: input.level,
+    p_answers: input.answers,
+  });
+  const savedToAccount = !saveError && Boolean(savedAttempt);
 
   return {
     ok: true as const,
     score,
     total: questions.length,
     feedback,
-    savedToAccount: false as const,
+    savedToAccount,
+    message: savedToAccount
+      ? 'Your quiz result has been saved to your JGT account.'
+      : 'Your answers were checked securely. This result is currently retained on this device; account syncing will activate after the JGT quiz database migration is applied.',
   };
 }
