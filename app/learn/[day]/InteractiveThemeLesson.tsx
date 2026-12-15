@@ -1,7 +1,8 @@
 'use client';
 
-import { useEffect, useMemo, useState } from 'react';
-import type { LessonLevel, ThemeLesson } from '../../../data/interactive-lessons';
+import { useEffect, useState } from 'react';
+import { gradeThemeQuizAttempt } from '../../actions/theme-quiz';
+import type { LessonLevel, PublicThemeLesson } from '../../../data/interactive-lessons';
 
 function getYouTubeId(url: string) {
   try {
@@ -12,9 +13,11 @@ function getYouTubeId(url: string) {
   return null;
 }
 
-export default function InteractiveThemeLesson({ lesson, level }: { lesson: ThemeLesson; level: LessonLevel }) {
+export default function InteractiveThemeLesson({ lesson, level }: { lesson: PublicThemeLesson; level: LessonLevel }) {
   const [answers, setAnswers] = useState<Record<number, number>>({});
-  const [checked, setChecked] = useState(false);
+  const [quizResult, setQuizResult] = useState<{score:number;total:number;feedback:{correct:boolean;explanation:string}[]}|null>(null);
+  const [checking, setChecking] = useState(false);
+  const [quizError, setQuizError] = useState('');
   const [writing, setWriting] = useState('');
   const [draftStatus, setDraftStatus] = useState('Loading your saved draft…');
   const [bestScore, setBestScore] = useState<number | null>(null);
@@ -63,15 +66,19 @@ export default function InteractiveThemeLesson({ lesson, level }: { lesson: Them
     saveLocalRecord({ writing: value });
   };
 
-  const checkAnswers = () => {
-    const result = questions.filter((item, index) => answers[index] === item.answer).length;
+  const checkAnswers = async () => {
+    setChecking(true);
+    setQuizError('');
+    const result = await gradeThemeQuizAttempt({day: lesson.day, level, answers: questions.map((_, index) => answers[index])});
+    setChecking(false);
+    if (!result.ok) { setQuizError(result.message); return; }
+    setQuizResult(result);
     const nextAttempts = attempts + 1;
-    const nextBest = bestScore === null ? result : Math.max(bestScore, result);
-    setLastScore(result);
+    const nextBest = bestScore === null ? result.score : Math.max(bestScore, result.score);
+    setLastScore(result.score);
     setBestScore(nextBest);
     setAttempts(nextAttempts);
-    setChecked(true);
-    saveLocalRecord({ lastScore: result, bestScore: nextBest, attempts: nextAttempts });
+    saveLocalRecord({lastScore: result.score, bestScore: nextBest, attempts: nextAttempts});
   };
 
   const exportDraft = () => {
@@ -89,7 +96,6 @@ export default function InteractiveThemeLesson({ lesson, level }: { lesson: Them
     anchor.click();
     URL.revokeObjectURL(url);
   };
-  const score = useMemo(() => questions.filter((item, index) => answers[index] === item.answer).length, [answers, questions]);
   const speak = (value: string) => {
     if (typeof window === 'undefined' || !('speechSynthesis' in window)) return;
     window.speechSynthesis.cancel();
@@ -185,14 +191,15 @@ export default function InteractiveThemeLesson({ lesson, level }: { lesson: Them
       <p>This quiz is part of your member lesson and is available only after the server has verified your JGT sign-in and learning-level entitlement. Choose one answer for each question. Each answer includes an explanation.</p>
       {questions.map((item,index) => <fieldset key={item.prompt}>
         <legend>{index+1}. {item.prompt}</legend>
-        {item.choices.map((choice,choiceIndex) => <label key={choice}><input type="radio" name={'lesson-q-'+index} checked={answers[index]===choiceIndex} onChange={() => {setAnswers(current=>({...current,[index]:choiceIndex}));setChecked(false);}} />{choice}</label>)}
-        {checked && <div className={answers[index]===item.answer?'correct':'incorrect'}>{answers[index]===item.answer?'Correct. ':'Not quite. '}{item.explanation}</div>}
+        {item.choices.map((choice,choiceIndex) => <label key={choice}><input type="radio" name={'lesson-q-'+index} checked={answers[index]===choiceIndex} onChange={() => {setAnswers(current=>({...current,[index]:choiceIndex}));setQuizResult(null);setQuizError('');}} />{choice}</label>)}
+        {quizResult && <div className={quizResult.feedback[index].correct?'correct':'incorrect'}>{quizResult.feedback[index].correct?'Correct. ':'Not quite. '}{quizResult.feedback[index].explanation}</div>}
       </fieldset>)}
       <div className="dayone-quiz-actions">
-        <button className="dayone-check" type="button" disabled={Object.keys(answers).length!==questions.length} onClick={checkAnswers}>Check answers</button>
-        <button type="button" onClick={() => { setAnswers({}); setChecked(false); }}>Try again</button>
+        <button className="dayone-check" type="button" disabled={Object.keys(answers).length!==questions.length||checking} onClick={checkAnswers}>{checking?'Checking securely…':'Check answers'}</button>
+        <button type="button" onClick={() => { setAnswers({}); setQuizResult(null); setQuizError(''); }}>Try again</button>
       </div>
-      {checked && <p className="dayone-score" role="status">You scored {score} out of {questions.length}. {score===questions.length?'Excellent work!':'Read the explanations, review the vocabulary and try again.'} Your latest and best scores are retained on this device.</p>}
+      {quizError && <p className="dayone-save-message" role="alert">{quizError}</p>}
+      {quizResult && <p className="dayone-score" role="status">You scored {quizResult.score} out of {quizResult.total}. {quizResult.score===quizResult.total?'Excellent work!':'Read the explanations, review the vocabulary and try again.'} Your latest and best scores are retained on this device. The answer key was checked on the JGT server.</p>}
       <p className="dayone-save-message">Attempts on this device: {attempts}{lastScore!==null ? ` · Latest: ${lastScore}/${questions.length}` : ''}{bestScore!==null ? ` · Best: ${bestScore}/${questions.length}` : ''}. This is a practice record, not a certified assessment or account-synced result.</p>
     </section>
   </div>;
