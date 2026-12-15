@@ -36,6 +36,7 @@ export default function Membership() {
             <h2>Learn Japanese.<br /><i>Discover the culture.</i></h2>
             <p>Move beyond memorising words. Build practical Japanese through original JGT themes, authentic stories, audio and carefully structured practice.</p>
             <Link className="button" href="/themes">Explore the 28 themes</Link>
+            <p className="sample-entry-link"><Link className="textlink" href="/sample/food">Try a free Japanese lesson sample →</Link></p>
           </div>
           <div className="membership-mark" aria-label="Japan Green Tea Time membership">
             <span>JGT</span>
