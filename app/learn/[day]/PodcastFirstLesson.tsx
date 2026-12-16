@@ -1,13 +1,7 @@
 'use client';
 
 import { useEffect, useState } from 'react';
-
-const episodeNotes: Record<number, string> = {
-  1: 'Episode 1 – Food / Tabemono',
-  3: 'Day 3 – Asagohan to Pan',
-  6: 'Day 6 – Tourism / Ryokousuru',
-  8: 'Day 6 – Tourism / Ryokousuru (also supports Day 8)',
-};
+import { podcastEpisodes, confirmedPodcastByDay } from '../../../data/podcast-catalog';
 
 const steps = [
   { title: 'Listen first', prompt: 'Play the podcast before studying. Enjoy the topic; you do not need to understand every word.' },
@@ -49,13 +43,13 @@ export default function PodcastFirstLesson({ day }: { day: number }) {
     } catch {}
   }, [key, restored, step, firstNote, secondNote, practice, done]);
 
-  const episode = episodeNotes[day];
+  const episode = confirmedPodcastByDay[day];
   return (
     <section className="lesson-practice podcast-first" aria-labelledby="podcast-first-title">
       <div className="eyebrow">Start here · Listen first</div>
       <h2 id="podcast-first-title">Listen to the podcast. Then the Japanese makes sense.</h2>
       <p>Start with Yurino’s podcast. Listen for the story and the ideas first; the lesson will help you unpack the Japanese and culture afterwards.</p>
-      {episode && <p className="tag">Suggested episode: {episode}</p>}
+      {episode ? <p className="tag">Matched podcast episode: {episode}</p> : <p className="tag">Podcast episode match: editorial confirmation needed</p>}
       <div className="jgt-video-embed" style={{ aspectRatio: '16 / 9', minHeight: 220 }}>
         <iframe
           src="https://widget.spreaker.com/player?show_id=7078992&theme=dark&playlist=true"
@@ -65,7 +59,8 @@ export default function PodcastFirstLesson({ day }: { day: number }) {
           style={{ width: '100%', height: '100%', border: 0 }}
         />
       </div>
-      <p className="member-message">Use the playlist to select the suggested episode for this theme. The episode catalogue is still being matched to all 28 days, so no unverified episode is assigned here.</p>
+      <p className="member-message">Use the player playlist to choose the episode named above. The public catalogue currently exposes these episode titles; where the title does not clearly match a numbered theme, it is deliberately left unassigned rather than guessed.</p>
+      <details className="notice" style={{ marginTop: 12 }}><summary><strong>Browse the podcast episode catalogue ({podcastEpisodes.length} listed episodes)</strong></summary><ol>{podcastEpisodes.map((item, index) => <li key={item.title}><strong>{item.title}</strong>{item.date ? ` · ${item.date}` : ''}{item.duration ? ` · ${item.duration}` : ''}{item.note ? <p>{item.note}</p> : null}</li>)}</ol></details>
       <div className="tile" style={{ marginTop: 18 }}>
         <div className="eyebrow">Your listening path · {step + 1} of 6</div>
         <h3>{steps[step].title}</h3>
