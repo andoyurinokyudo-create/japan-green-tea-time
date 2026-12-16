@@ -19,7 +19,12 @@ export default function LessonRoom({day,title,japanese,romanji,action,actionRoma
   const [answers,setAnswers]=useState<Record<string,string>>({});
   const [result,setResult]=useState<any>(null);
   const [notice,setNotice]=useState('Loading lesson…');
-  const [busy,setBusy]=useState(false);\n  const [flashIndex,setFlashIndex]=useState(0);\n  const [showMeaning,setShowMeaning]=useState(false);\n  const [grammarAnswer,setGrammarAnswer]=useState('');\n  const [roleplayStep,setRoleplayStep]=useState(0);\n  const [reflectionText,setReflectionText]=useState('');
+  const [busy,setBusy]=useState(false);
+  const [flashIndex,setFlashIndex]=useState(0);
+  const [showMeaning,setShowMeaning]=useState(false);
+  const [grammarAnswer,setGrammarAnswer]=useState('');
+  const [roleplayStep,setRoleplayStep]=useState(0);
+  const [reflectionText,setReflectionText]=useState('');
   useEffect(()=>{let alive=true;(async()=>{
     try {
       const response=await fetch(`/api/lesson/${day}`,{cache:'no-store'});
