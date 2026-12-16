@@ -98,6 +98,27 @@ export default function MemberSpace() {
     <div className="member-welcome"><div><div className="eyebrow">Your learning space</div><h2>Yoohoo! Welcome back.</h2><p>{userEmail}</p></div><button className="member-signout" onClick={signOut}>Sign out</button></div>
     <div className="member-stats"><div><strong>{completed} / 28</strong><span>Themes completed</span></div><div><strong>{overallPercent}%</strong><span>Programme completion</span></div><div><strong>{accessLabel}</strong><span>Current access</span></div></div><div className="member-progress-track" role="progressbar" aria-label="Overall programme completion" aria-valuemin={0} aria-valuemax={100} aria-valuenow={overallPercent}><span style={{width:overallPercent+'%'}} /></div>
     {!membership && <div className="notice">You have a free JGT account. Premium quizzes and full learning pathways require an active membership. <Link href="/membership">Explore membership →</Link></div>}
+    <section className="member-level-choice" aria-labelledby="member-level-heading">
+      <div className="eyebrow">Choose your starting point</div>
+      <h2 id="member-level-heading">Your Japanese. Your level.</h2>
+      <p className="sectionintro">There are no compulsory prerequisites. Start with the level that suits your experience; you do not need to complete Beginner before choosing Intermediate or Advanced.</p>
+      <div className="member-level-grid">
+        {[
+          { name: 'Beginner', focus: 'Build strong foundations', detail: 'Everyday expressions, essential grammar and confident first conversations.', key: 'beginner' },
+          { name: 'Intermediate', focus: 'Develop natural fluency', detail: 'Broader grammar, more nuanced expression and richer cultural context.', key: 'intermediate' },
+          { name: 'Advanced', focus: 'Explore language in depth', detail: 'Subtle meaning, sophisticated expression and deeper cultural interpretation.', key: 'advanced' },
+        ].map((course) => {
+          const canAccess = tier === 'complete' || tier === 'lifetime' || tier === course.key;
+          return <article className="member-level-card" key={course.key}>
+            <div className="eyebrow">{course.name} course</div>
+            <h3>{course.focus}</h3>
+            <p>{course.detail}</p>
+            <span className="member-level-access">{canAccess ? 'Included in your membership' : tier === 'free' ? 'Membership required' : 'Available with its own level membership'}</span>
+            <Link className="textlink" href={canAccess ? '/themes' : '/membership'}>{canAccess ? 'Explore the 28 themes' : 'View membership options'} →</Link>
+          </article>;
+        })}
+      </div>
+    </section>
     <div className="member-course-head"><div><div className="eyebrow">The 28-day journey</div><h2>Continue exploring Japan.</h2></div><Link className="textlink" href="/themes">All themes →</Link></div>
     <div className="member-course-grid">{siteData.themes.map(theme => {
       const record = progress.find(p => lessonDays[p.lesson_id] === theme.day);
