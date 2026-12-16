@@ -19,7 +19,7 @@ export default function LessonRoom({day,title,japanese,romanji,action,actionRoma
   const [answers,setAnswers]=useState<Record<string,string>>({});
   const [result,setResult]=useState<any>(null);
   const [notice,setNotice]=useState('Loading lesson…');
-  const [busy,setBusy]=useState(false);
+  const [busy,setBusy]=useState(false);\n  const [flashIndex,setFlashIndex]=useState(0);\n  const [showMeaning,setShowMeaning]=useState(false);\n  const [grammarAnswer,setGrammarAnswer]=useState('');\n  const [roleplayStep,setRoleplayStep]=useState(0);\n  const [reflectionText,setReflectionText]=useState('');
   useEffect(()=>{let alive=true;(async()=>{
     try {
       const response=await fetch(`/api/lesson/${day}`,{cache:'no-store'});
@@ -103,6 +103,42 @@ export default function LessonRoom({day,title,japanese,romanji,action,actionRoma
       {lessonContent.reflection&&<div className="notice" style={{marginTop:20}}><strong>Your reflection</strong><p>{lessonContent.reflection}</p></div>}
     </div>
     <div className="lesson-practice"><div className="eyebrow">Practice room</div><h2>Put your Japanese into action.</h2><p>Use the vocabulary and phrases from the theme to create a short conversation. Your saved progress will be available when you return.</p><div className="notice">This preview includes three learning levels and a starter practice task. Recordings by Yurino and a native Japanese speaker, expanded listening exercises and the original episode-specific notes remain to be added and reviewed.</div></div>
+    {day===2&&<div className="lesson-practice">
+      <div className="eyebrow">Interactive study · 体験してみよう</div>
+      <h2>Make the language yours.</h2>
+      <p>Work through these short activities in order. Try to answer before revealing the explanation.</p>
+      <div className="tile" style={{marginTop:20}}>
+        <small>01 · Vocabulary flashcards</small>
+        <h3>{visibleVocabulary[flashIndex]?.japanese??'飲み物'}</h3>
+        <p>{visibleVocabulary[flashIndex]?.kana??'のみもの'} · {visibleVocabulary[flashIndex]?.romaji??'nomimono'}</p>
+        {showMeaning&&<p><strong>{visibleVocabulary[flashIndex]?.meaning}</strong></p>}
+        <button className="button light" onClick={()=>setShowMeaning(v=>!v)}>{showMeaning?'Hide meaning':'Reveal meaning'}</button>
+        <button className="button" onClick={()=>{setFlashIndex(i=>(i+1)%Math.max(visibleVocabulary.length,1));setShowMeaning(false)}}>Next card</button>
+        <p className="member-message">Card {flashIndex+1} of {Math.max(visibleVocabulary.length,1)} · Say the Japanese aloud before revealing the meaning.</p>
+      </div>
+      <div className="tile" style={{marginTop:16}}>
+        <small>02 · Grammar in context</small>
+        <h3>How would you politely order green tea?</h3>
+        <p>Choose the most natural beginner-level phrase.</p>
+        {['緑茶をください。','緑茶がください。','緑茶にください。'].map(option=><label className="lesson-option" key={option}><input type="radio" name="day2-grammar" checked={grammarAnswer===option} onChange={()=>setGrammarAnswer(option)}/>{option}</label>)}
+        {grammarAnswer&&<div className="notice"><strong>{grammarAnswer==='緑茶をください。'?'Correct — well done.':'Not quite. Try again.'}</strong><p>ください asks for something. Mark the item being requested with を: 緑茶をください (Green tea, please).</p></div>}
+      </div>
+      <div className="tile" style={{marginTop:16}}>
+        <small>03 · Café role-play</small>
+        <h3>{['You enter a café. Greet the staff.','The staff asks what you would like. Order an iced coffee.','Ask what drink the café recommends.'][roleplayStep]}</h3>
+        <p>{['こんにちは。','アイスコーヒーをください。','おすすめの飲み物は何ですか。'][roleplayStep]}</p>
+        <p><strong>Romaji:</strong> {['Konnichiwa.','Aisu kōhī o kudasai.','Osusume no nomimono wa nan desu ka?'][roleplayStep]}</p>
+        <p>{['Hello.','An iced coffee, please.','What drink do you recommend?'][roleplayStep]}</p>
+        <button className="button" onClick={()=>setRoleplayStep(s=>(s+1)%3)}>{roleplayStep===2?'Restart role-play':'Next turn'}</button>
+      </div>
+      <div className="tile" style={{marginTop:16}}>
+        <small>04 · Speaking and writing challenge</small>
+        <h3>Describe a drink you enjoy.</h3>
+        <p>Write two or three sentences. Include its name, taste or aroma, and when you like to drink it.</p>
+        <textarea value={reflectionText} onChange={e=>setReflectionText(e.target.value)} rows={4} placeholder="私が好きな飲み物は…"/>
+        <p className="member-message">{reflectionText.trim().length} characters · Your draft stays in this browser session; save your own copy before leaving.</p>
+      </div>
+    </div>}
     <div className="lesson-quiz"><div className="eyebrow">Member challenge</div><h2>Knowledge check</h2>{!published?<p>This lesson is still in editorial review. Its quiz will unlock after the lesson is approved and published.</p>:!userId?<p><Link href="/your-jgt-space">Sign in</Link> to check your membership and access any available quizzes.</p>:!allowed?<p>Quiz access requires an active JGT membership. <Link href="/membership">Explore membership →</Link></p>:questions.length===0?<p>No quiz questions have been approved for this lesson yet. Quiz content will appear here once added.</p>:<>{questions.map((q,i)=><div className="lesson-question" key={q.id}><h3>{i+1}. {q.prompt}</h3>{Array.isArray(q.options)&&q.options.map((opt:any,index:number)=><label className="lesson-option" key={index}><input type="radio" name={q.id} checked={answers[q.id]===opt} onChange={()=>setAnswers(a=>({...a,[q.id]:opt}))}/>{String(opt)}</label>)}</div>)}<button className="button" onClick={submitQuiz} disabled={busy||Object.keys(answers).length!==questions.length}>Submit answers</button>{result&&<div className="notice"><strong>Score: {result.score} / {result.max_score} ({result.percentage}%).</strong><ul>{Array.isArray(result.feedback)&&result.feedback.map((item:any,index:number)=><li key={item.question_id??index}><strong>{item.correct?'Correct':'Review this answer'}</strong>{item.explanation&&<p>{item.explanation}</p>}{item.feedback&&item.feedback!=='{}'&&<p>{typeof item.feedback==='string'?item.feedback:JSON.stringify(item.feedback)}</p>}</li>)}</ul></div>}</>}
     </div>
   </section>;
