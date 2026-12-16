@@ -4,6 +4,7 @@ import { useEffect, useMemo, useState } from 'react';
 import Link from 'next/link';
 import { getSupabaseBrowserClient } from '../../../lib/supabase/client';
 import type { LessonEditorial, LessonLevel } from '../../../data/lesson-content';
+import GuidedLessonFlow from './GuidedLessonFlow';
 type LessonPreview = Omit<LessonEditorial, 'levels' | 'reflection'> & { levels: Partial<LessonEditorial['levels']>; reflection?: string };
 
 type Question = { id: string; prompt: string; options: unknown; points: number; question_type: string; level: string };
@@ -50,6 +51,7 @@ export default function LessonRoom({day,title,japanese,romanji,action,actionRoma
   return <section className="lesson-room">
     <div className="lesson-overview"><div className="tag">Day {day} / 28</div><h2>{japanese} · {romanji}</h2><p>Today's action: <strong>{action} — {actionRomaji}</strong></p><p>Build your Japanese through language, stories, listening and real-life practice. These are original preview drafts; the source pages and episode-specific material are still being checked before publication.</p><button className="button" onClick={()=>saveProgress(false)} disabled={busy||!userId}>Save learning progress</button> <button className="button light" onClick={()=>saveProgress(true)} disabled={busy||!userId}>Mark as complete</button><p className="member-message" role="status">{notice}</p></div>
     {videos.length>0&&<div className="lesson-media"><div className="eyebrow">Watch and discover</div><div className="grid">{videos.map((v,index)=>{const videoId=v.url.split('/').pop()?.split('?')[0];const autoplay=index===0?'?autoplay=1&mute=1&playsinline=1&rel=0':'';return <article className="tile" key={v.url}><h3>{v.label}</h3>{videoId&&<div className="jgt-video-embed"><iframe src={`https://www.youtube-nocookie.com/embed/${videoId}${autoplay}`} title={v.label} loading={index===0?'eager':'lazy'} allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen /></div>}<p><a className="textlink" href={v.url} target="_blank" rel="noreferrer">Open on YouTube ↗</a></p></article>})}</div></div>}
+    <GuidedLessonFlow day={day} title={title} japanese={japanese} romanji={romanji} action={action} actionRomaji={actionRomaji} vocabulary={visibleVocabulary} />
     <div className="lesson-practice">
       {sourceLinks.length>0&&<div><div className="eyebrow">Original JGT source material</div>{sourceLinks.map((source)=><p key={source.url}><a className="textlink" href={source.url} target="_blank" rel="noreferrer">{source.label} ↗</a></p>)}</div>}
       <div className="eyebrow">The lesson · 本日のレッスン</div>
