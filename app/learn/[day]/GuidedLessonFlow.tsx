@@ -1,9 +1,9 @@
 'use client';
 
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 
 type Word = { japanese: string; kana?: string; romaji: string; meaning: string };
-type Props = { day:number; title:string; japanese:string; romanji:string; action:string; actionRomaji:string; vocabulary:Word[] };
+type Props = { day:number; title:string; japanese:string; romanji:string; action:string; actionRomaji:string; vocabulary:Word[]; onProgress?:()=>void };
 
 const stages = [
   { label:'Prepare', title:'Set your intention', intro:'Choose what you want to get out of this theme. Your level is a starting point, not a gate.' },
@@ -14,7 +14,7 @@ const stages = [
   { label:'Review', title:'Choose your next step', intro:'Finish with a short self-check and decide what you want to revisit next time.' }
 ];
 
-export default function GuidedLessonFlow({day,title,japanese,romanji,action,actionRomaji,vocabulary}:Props) {
+export default function GuidedLessonFlow({day,title,japanese,romanji,action,actionRomaji,vocabulary,onProgress}:Props) {
   const [stage,setStage]=useState(0);
   const [level,setLevel]=useState('Beginner');
   const [goal,setGoal]=useState('Use this theme confidently in everyday Japan');
@@ -23,6 +23,10 @@ export default function GuidedLessonFlow({day,title,japanese,romanji,action,acti
   const [revealed,setRevealed]=useState(false);
   const [reflection,setReflection]=useState('');
   const [done,setDone]=useState<string[]>([]);
+  const [restored,setRestored]=useState(false);
+  const storageKey=`jgt-guided-lesson-${day}`;
+  useEffect(()=>{try{const saved=window.localStorage.getItem(storageKey);if(saved){const data=JSON.parse(saved);if(typeof data.stage==='number')setStage(Math.min(5,Math.max(0,data.stage)));if(typeof data.level==='string')setLevel(data.level);if(typeof data.goal==='string')setGoal(data.goal);if(typeof data.card==='number')setCard(Math.max(0,data.card));if(typeof data.answer==='string')setAnswer(data.answer);if(typeof data.reflection==='string')setReflection(data.reflection);if(Array.isArray(data.done))setDone(data.done.filter((v:unknown)=>typeof v==='string'));}}catch{}setRestored(true);},[storageKey]);
+  useEffect(()=>{if(!restored)return;try{window.localStorage.setItem(storageKey,JSON.stringify({stage,level,goal,card,answer,reflection,done,updatedAt:new Date().toISOString()}));}catch{}},[restored,storageKey,stage,level,goal,card,answer,reflection,done]);
   const words=useMemo(()=>vocabulary.length?vocabulary:[{japanese,kana:japanese,romaji,meaning:title}], [vocabulary,japanese,romaji,title]);
   const current=words[card%words.length];
   const mark=(key:string)=>setDone(old=>old.includes(key)?old:[...old,key]);
@@ -44,7 +48,7 @@ export default function GuidedLessonFlow({day,title,japanese,romanji,action,acti
       {stage===3&&<div className="guided-task"><strong>Make a sentence</strong><p>Use <b>{action} ({actionRomaji})</b> in a sentence connected to {title.toLowerCase()}.</p><textarea value={answer} onChange={e=>setAnswer(e.target.value)} rows={3} placeholder="Write your Japanese sentence here…"/><p className="guided-note">Try first without a translator. You can refine your sentence after checking the lesson examples.</p></div>}
       {stage===4&&<div className="guided-task"><strong>Reflection</strong><p>What is one expression, cultural detail or question you want to remember from {title}?</p><textarea value={reflection} onChange={e=>setReflection(e.target.value)} rows={4} placeholder="今日、私は…"/></div>}
       {stage===5&&<div className="guided-task"><strong>Your next-step plan</strong><p><b>Level:</b> {level}</p><p><b>Goal:</b> {goal}</p><p><b>Vocabulary reviewed:</b> {done.includes('Learn')?'Yes':'Not yet — revisit the Learn step'}</p><p><b>Your practice sentence:</b> {answer.trim()||'Not written yet'}</p><p className="guided-note">The course quiz and any approved assessment appear below. This guided flow does not award a certificate by itself.</p></div>}
-      <div className="guided-footer"><button className="button light" disabled={stage===0} onClick={()=>setStage(s=>s-1)}>Back</button><button className="button" onClick={()=>{mark(stages[stage].label);setStage(s=>Math.min(stages.length-1,s+1))}}>{stage===stages.length-1?'Review this step':'Continue'}</button></div>
+      <div className="guided-footer"><button className="button light" disabled={stage===0} onClick={()=>setStage(s=>s-1)}>Back</button><button className="button" onClick={()=>{mark(stages[stage].label);setStage(s=>Math.min(stages.length-1,s+1));onProgress?.()}}>{stage===stages.length-1?'Review this step':'Continue'}</button></div>
     </article>
   </section>;
 }
