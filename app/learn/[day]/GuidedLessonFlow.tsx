@@ -27,7 +27,7 @@ export default function GuidedLessonFlow({day,title,japanese,romanji,action,acti
   const storageKey=`jgt-guided-lesson-${day}`;
   useEffect(()=>{try{const saved=window.localStorage.getItem(storageKey);if(saved){const data=JSON.parse(saved);if(typeof data.stage==='number')setStage(Math.min(5,Math.max(0,data.stage)));if(typeof data.level==='string')setLevel(data.level);if(typeof data.goal==='string')setGoal(data.goal);if(typeof data.card==='number')setCard(Math.max(0,data.card));if(typeof data.answer==='string')setAnswer(data.answer);if(typeof data.reflection==='string')setReflection(data.reflection);if(Array.isArray(data.done))setDone(data.done.filter((v:unknown)=>typeof v==='string'));}}catch{}setRestored(true);},[storageKey]);
   useEffect(()=>{if(!restored)return;try{window.localStorage.setItem(storageKey,JSON.stringify({stage,level,goal,card,answer,reflection,done,updatedAt:new Date().toISOString()}));}catch{}},[restored,storageKey,stage,level,goal,card,answer,reflection,done]);
-  const words=useMemo(()=>vocabulary.length?vocabulary:[{japanese,kana:japanese,romaji,meaning:title}], [vocabulary,japanese,romaji,title]);
+  const words=useMemo(()=>vocabulary.length?vocabulary:[{japanese,kana:japanese,romaji:romanji,meaning:title}], [vocabulary,japanese,romanji,title]);
   const current=words[card%words.length];
   const mark=(key:string)=>setDone(old=>old.includes(key)?old:[...old,key]);
   const levelFocus:Record<string,string>={Beginner:'Build confidence with core words, clear models and guided sentences.',Intermediate:'Build independence with longer responses, natural expressions and connected ideas.',Advanced:'Explore nuance, register, cultural interpretation and spontaneous expression.'};
