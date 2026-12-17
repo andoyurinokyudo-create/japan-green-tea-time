@@ -10,6 +10,7 @@ type DayProgress = {
   quizAttempts: number;
   bestScore: number;
   wordsReviewed: number;
+  fieldworkSaved: boolean;
   started: boolean;
 };
 
@@ -22,6 +23,7 @@ function readDay(day: number): DayProgress {
   const podcast = read(`jgt-podcast-first-${day}`);
   const quiz = read(`jgt-knowledge-check-${day}`);
   const spaced = read(`jgt-spaced-review-${day}`);
+  const fieldwork = read(`jgt-fieldwork-${day}`);
   const guidedSteps = Array.isArray(guided?.done) ? guided.done.length : 0;
   const wordsReviewed = spaced && typeof spaced === 'object'
     ? Object.values(spaced).reduce((sum: number, item: any) => sum + (typeof item?.repetitions === 'number' ? item.repetitions : 0), 0)
@@ -33,7 +35,8 @@ function readDay(day: number): DayProgress {
     quizAttempts: typeof quiz?.attempts === 'number' ? quiz.attempts : 0,
     bestScore: typeof quiz?.bestScore === 'number' ? quiz.bestScore : 0,
     wordsReviewed,
-    started: Boolean(guided || podcast || quiz || spaced),
+    fieldworkSaved: Boolean(fieldwork && (fieldwork.listeningNote || fieldwork.culturalNote || fieldwork.output)),
+    started: Boolean(guided || podcast || quiz || spaced || fieldwork),
   };
 }
 
@@ -51,6 +54,7 @@ export default function ProgressSnapshot() {
   const steps = days.reduce((sum, day) => sum + day.guidedSteps, 0);
   const attempts = days.reduce((sum, day) => sum + day.quizAttempts, 0);
   const reviewed = days.reduce((sum, day) => sum + day.wordsReviewed, 0);
+  const fieldworkCount = days.filter(day => day.fieldworkSaved).length;
 
   return <section className="section" aria-labelledby="progress-snapshot-title">
     <div className="section-top">
@@ -65,6 +69,7 @@ export default function ProgressSnapshot() {
         <article className="tile"><small>Guided steps completed</small><h3>{steps}</h3><p>Across your 28 lessons</p></article>
         <article className="tile"><small>Knowledge-check attempts</small><h3>{attempts}</h3><p>Best score recorded per lesson: {days.filter(day => day.bestScore > 0).length} lessons</p></article>
         <article className="tile"><small>Vocabulary reviews</small><h3>{reviewed}</h3><p>Cards reviewed in spaced revision</p></article>
+        <article className="tile"><small>Fieldwork notes</small><h3>{fieldworkCount} / 28</h3><p>Listening, cultural discovery and practical Japanese</p></article>
       </div>
       <div className="grid" style={{ marginTop: 16 }}>
         {days.map(day => <Link className="tile" href={`/learn/${day.day}`} key={day.day}>
