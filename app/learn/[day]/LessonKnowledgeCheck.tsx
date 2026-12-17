@@ -1,10 +1,10 @@
 'use client';
 
 import { useEffect, useMemo, useState } from 'react';
-import type { LessonLevel, LessonVocabulary } from '../../../data/lesson-content';
+import type { LessonEditorial, LessonVocabulary } from '../../../data/lesson-content';
 
 type Level = 'Beginner' | 'Intermediate' | 'Advanced';
-type LevelDetails = Partial<Record<Level, LessonLevel>>;
+type LevelDetails = Partial<LessonEditorial['levels']>;
 type Props = {
   day: number;
   vocabulary: LessonVocabulary[];
@@ -25,7 +25,7 @@ export default function LessonKnowledgeCheck({ day, vocabulary, phrase, levels }
   const [bestScore, setBestScore] = useState(0);
   const [restored, setRestored] = useState(false);
   const storageKey = `jgt-knowledge-check-${day}`;
-  const levelDetails = levels[level];
+  const levelDetails = levels[levelKey[level]];
 
   useEffect(() => {
     try {
@@ -53,7 +53,7 @@ export default function LessonKnowledgeCheck({ day, vocabulary, phrase, levels }
     const items: Item[] = [];
     const add = (item: Item) => items.push(item);
     const vocabPool = vocabulary.map(word => word.meaning);
-    const detail = levels[level];
+    const detail = levels[levelKey[level]];
 
     if (level === 'Beginner') {
       vocabulary.slice(0, 3).forEach((word, index) => add({
