@@ -31,6 +31,14 @@ export default function LearningHub() {
       </div>
     </section>
     <section className="section">
+      <div className="tile">
+        <div className="eyebrow">After Day 28 · Final checkpoint</div>
+        <h2>Bring all 28 themes together.</h2>
+        <p>Test your recall with a cumulative review of vocabulary and useful expressions from every theme.</p>
+        <Link className="button" href="/learn/final-assessment">Take the 28-day checkpoint →</Link>
+      </div>
+    </section>
+    <section className="section">
       <div className="section-top"><div><div className="eyebrow">Your 28-day collection</div><h2>Choose any day to begin.</h2></div><Link className="textlink" href="/themes">Original theme index →</Link></div>
       <div className="grid">{siteData.themes.map(theme=><Link className="tile" href={`/learn/${theme.day}`} key={theme.day}><small>Day {theme.day} · {theme.category}</small><h3>{theme.romanji}</h3><p>{theme.title} · {theme.japanese}</p><span className="textlink">Enter lesson →</span></Link>)}</div>
     </section>
