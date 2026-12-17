@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import { Layout, PageHead } from '../../components/Site';
 import { siteData } from '../../data/site';
+import ProgressSnapshot from './ProgressSnapshot';
 
 const pathways = [
   { name: 'Beginner', japanese: '初級', jlpt: 'Indicative JLPT N5–N4', description: 'Build confidence with everyday words, clear models, essential grammar and guided speaking.' },
@@ -17,6 +18,7 @@ export default function LearningHub() {
       <p className="sectionintro">Choose Beginner, Intermediate or Advanced inside any lesson. Every level can start independently; you do not need to complete another level first.</p>
       <div className="grid">{pathways.map(path=><article className="tile" key={path.name}><small>{path.japanese} · {path.jlpt}</small><h3>{path.name}</h3><p>{path.description}</p></article>)}</div>
     </section>
+    <ProgressSnapshot />
     <section className="section">
       <div className="eyebrow">The JGT learning rhythm</div><h2>Listen. Discover. Learn. Practise. Boom.</h2>
       <div className="grid">
