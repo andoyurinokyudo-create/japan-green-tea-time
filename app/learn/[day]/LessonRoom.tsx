@@ -58,7 +58,7 @@ export default function LessonRoom({day,title,japanese,romanji,action,actionRoma
     {videos.length>0&&<div className="lesson-media"><div className="eyebrow">Watch and discover</div><div className="grid">{videos.map((v,index)=>{const videoId=v.url.split('/').pop()?.split('?')[0];const autoplay=index===0?'?autoplay=1&mute=1&playsinline=1&rel=0':'';return <article className="tile" key={v.url}><h3>{v.label}</h3>{videoId&&<div className="jgt-video-embed"><iframe src={`https://www.youtube-nocookie.com/embed/${videoId}${autoplay}`} title={v.label} loading={index===0?'eager':'lazy'} allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen /></div>}<p><a className="textlink" href={v.url} target="_blank" rel="noreferrer">Open on YouTube ↗</a></p></article>})}</div></div>}
     <GuidedLessonFlow day={day} title={title} japanese={japanese} romanji={romanji} action={action} actionRomaji={actionRomaji} vocabulary={visibleVocabulary} onProgress={()=>{if(userId&&lessonId)void saveProgress(false);}} />
     <SpacedRevision day={day} vocabulary={visibleVocabulary} />
-    <LessonKnowledgeCheck day={day} vocabulary={visibleVocabulary} phrase={lessonContent.phrase} />
+    <LessonKnowledgeCheck day={day} vocabulary={visibleVocabulary} phrase={lessonContent.phrase} levels={lessonContent.levels} />
     <div className="lesson-practice">
       {sourceLinks.length>0&&<div><div className="eyebrow">Original JGT source material</div>{sourceLinks.map((source)=><p key={source.url}><a className="textlink" href={source.url} target="_blank" rel="noreferrer">{source.label} ↗</a></p>)}</div>}
       <div className="eyebrow">The lesson · 本日のレッスン</div>
