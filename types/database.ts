@@ -14,6 +14,58 @@ export type Database = {
   }
   public: {
     Tables: {
+      jgt_beta_testers: {
+        Row: {
+          cohort: string
+          registered_at: string
+          user_id: string
+        }
+        Insert: {
+          cohort?: string
+          registered_at?: string
+          user_id: string
+        }
+        Update: {
+          cohort?: string
+          registered_at?: string
+          user_id?: string
+        }
+        Relationships: []
+      }
+      jgt_tester_feedback: {
+        Row: {
+          category: string
+          created_at: string
+          id: string
+          is_published: boolean
+          message: string
+          public_testimonial_opt_in: boolean
+          rating: number
+          user_id: string
+        }
+        Insert: {
+          category: string
+          created_at?: string
+          id?: string
+          is_published?: boolean
+          message: string
+          public_testimonial_opt_in?: boolean
+          rating: number
+          user_id: string
+        }
+        Update: {
+          category?: string
+          created_at?: string
+          id?: string
+          is_published?: boolean
+          message?: string
+          public_testimonial_opt_in?: boolean
+          rating?: number
+          user_id?: string
+        }
+        Relationships: []
+      }
+
       jgt_lesson_progress: {
         Row: {
           completed_at: string | null
@@ -393,6 +445,10 @@ export type Database = {
       [_ in never]: never
     }
     Functions: {
+      jgt_founding_100_places_remaining: {
+        Args: Record<PropertyKey, never>
+        Returns: number
+      }
       get_jgt_lesson_id: { Args: { p_day_number: number }; Returns: string }
       get_jgt_lesson_index: {
         Args: Record<PropertyKey, never>
