@@ -11,7 +11,9 @@
   "dependencies": {
     "next": "15.5.29",
     "react": "19.0.0",
-    "react-dom": "19.0.0"
+    "react-dom": "19.0.0",
+    "@supabase/supabase-js": "^2.89.0",
+    "@supabase/ssr": "^0.8.0"
   },
   "devDependencies": {
     "@types/node": "^22.10.2",

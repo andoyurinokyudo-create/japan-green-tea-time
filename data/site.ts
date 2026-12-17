@@ -10,6 +10,7 @@ export const siteData = {
       "action_romaji": "Taberu",
       "youtubeUrl": "https://youtu.be/viQPExRmxdk?is=hvtULi8kANVcbFzJ",
       "youtubeLabel": "Day 1 — Tabemono: featured Japanese video",
+      "sourceUrl": "https://sites.google.com/view/order-food-japanese-restaurant/food",
       "youtubeVideos": [
         { "url": "https://youtu.be/viQPExRmxdk?is=hvtULi8kANVcbFzJ", "label": "Tabemono — Featured video 1" },
         { "url": "https://youtu.be/DX_vfm7_M_o?is=72AqCt4BfUaCKTrD", "label": "Tabemono — Featured video 2" }
@@ -23,8 +24,18 @@ export const siteData = {
       "category": "Food & Drink",
       "action_jp": "飲む",
       "action_romaji": "Nomu",
-      "youtubeUrl": "",
-      "youtubeLabel": ""
+      "youtubeUrl": "https://youtu.be/o1sUaVJUeB0?si=bSUQ3HoRGBs9CZ0f",
+      "youtubeLabel": "Day 2 — Nomimono: featured video",
+      "youtubeVideos": [
+        { "url": "https://youtu.be/o1sUaVJUeB0?si=bSUQ3HoRGBs9CZ0f", "label": "Nomimono — Drinks video 1" },
+        { "url": "https://youtu.be/sgCUsApR6ew?si=Duj1EA9oiSd2yvMq", "label": "Nomimono — Drinks video 2" },
+        { "url": "https://youtu.be/ZKr_b4glJlQ?si=iC1bSpqbcvM8ZOqC", "label": "Sake — Companion video" }
+      ],
+      "sourceUrls": [
+        { "url": "https://sites.google.com/view/nommmmiiii/drinks", "label": "Day 2 — Drinks source page" },
+        { "url": "https://sites.google.com/view/food-order-retaurant-japanese/drinks", "label": "Day 2 — Drinks companion page" },
+        { "url": "https://sites.google.com/view/how-to-order-sake-in-japanese?usp=sharing", "label": "Day 2 — Sake companion page" }
+      ]
     },
     {
       "day": 3,
@@ -35,7 +46,11 @@ export const siteData = {
       "action_jp": "作る・匂う",
       "action_romaji": "Tsukuru / Niou",
       "youtubeUrl": "",
-      "youtubeLabel": ""
+      "youtubeLabel": "",
+      "sourceUrls": [
+        { "url": "https://sites.google.com/view/ppppppppaasn/bakery", "label": "Day 3 — Breakfast & Bread" },
+        { "url": "https://sites.google.com/u/0/d/1HwQ-CEl8IxztczQ52GWggTPdafx-Es4-/preview", "label": "Day 3 — Companion source preview" }
+      ]
     },
     {
       "day": 4,
@@ -46,7 +61,12 @@ export const siteData = {
       "action_jp": "お菓子",
       "action_romaji": "Okashi",
       "youtubeUrl": "",
-      "youtubeLabel": ""
+      "youtubeLabel": "",
+      "sourceUrls": [
+        { "url": "https://sites.google.com/view/uuuuuuuujij/snacks", "label": "Day 4 — Convenience Stores & Sweets" },
+        { "url": "https://sites.google.com/u/0/d/1gDKbFN9YCDoaYjjmLy0fqc6Mf-rOoYCG/preview", "label": "Day 4 — Companion source preview" },
+        { "url": "https://sites.google.com/view/fasioo?usp=sharing", "label": "Day 4 — Japan Furugiya Map / vintage shopping companion" }
+      ]
     },
     {
       "day": 5,
@@ -56,8 +76,15 @@ export const siteData = {
       "category": "Entertainment",
       "action_jp": "歌う",
       "action_romaji": "Utau",
-      "youtubeUrl": "",
-      "youtubeLabel": ""
+      "youtubeUrl": "https://youtu.be/0lR1VoxSttY?si=pUu-s562Xl8rPgtR",
+      "youtubeLabel": "Day 5 — Uta to Karaoke",
+      "youtubeVideos": [
+        { "url": "https://youtu.be/0lR1VoxSttY?si=pUu-s562Xl8rPgtR", "label": "Uta to Karaoke — Main video" },
+        { "url": "https://youtu.be/vBmU5v2EyxM?si=tZ_XKVlIQ3NSJ8pt", "label": "HOT LIMIT — T.M.Revolution companion video" }
+      ],
+      "sourceUrls": [
+        { "url": "https://sites.google.com/view/yuririyiuiui/musica-2/entertainment/sing", "label": "Day 5 — Uta & Karaoke" }
+      ]
     },
     {
       "day": 6,
@@ -67,8 +94,16 @@ export const siteData = {
       "category": "Tourism",
       "action_jp": "向かう",
       "action_romaji": "Mukau",
-      "youtubeUrl": "",
-      "youtubeLabel": ""
+      "youtubeUrl": "https://youtu.be/UzRVEQDxiOo?si=dvm4PFL7y9pibJVq",
+      "youtubeLabel": "Day 6 — Tohoku: featured video",
+      "youtubeVideos": [
+        { "url": "https://youtu.be/UzRVEQDxiOo?si=dvm4PFL7y9pibJVq", "label": "Tohoku — Main video" },
+        { "url": "https://youtu.be/pdbSLpBgQ2I?si=nD-IZddI91j8t_Nu", "label": "Tohoku — Companion video" }
+      ],
+      "sourceUrls": [
+        { "url": "https://sites.google.com/view/ttyttuuuoooo?usp=sharing", "label": "Day 6 — Tohoku main lesson" },
+        { "url": "https://sites.google.com/view/nouui?usp=sharing", "label": "Day 6 — Tohoku companion page" }
+      ]
     },
     {
       "day": 7,
@@ -79,7 +114,11 @@ export const siteData = {
       "action_jp": "登る",
       "action_romaji": "Noboru",
       "youtubeUrl": "",
-      "youtubeLabel": ""
+      "youtubeLabel": "",
+      "sourceUrls": [
+        { "url": "https://sites.google.com/view/uoilgh?usp=sharing", "label": "Day 7 — Mount Fuji and Shizuoka" },
+        { "url": "https://sites.google.com/view/huyghyt/shizuoka-walking-map", "label": "Day 7 — Shizuoka walking map" }
+      ]
     },
     {
       "day": 8,
@@ -89,8 +128,12 @@ export const siteData = {
       "category": "Tourism",
       "action_jp": "旅行する",
       "action_romaji": "Ryokousuru",
-      "youtubeUrl": "",
-      "youtubeLabel": ""
+      "youtubeUrl": "https://youtu.be/H0yHKc3LdAE?si=vWayXucVYJAgDUtr",
+      "youtubeLabel": "Day 8 — Kansai featured video",
+      "sourceUrls": [
+        { "url": "https://sites.google.com/view/kolpoooo?usp=sharing", "label": "Day 8 — Kansai main lesson" },
+        { "url": "https://sites.google.com/view/g-can-ji?usp=sharing", "label": "Day 8 — Shikoku, Kyushu & Okinawa companion" }
+      ]
     },
     {
       "day": 9,
@@ -101,7 +144,11 @@ export const siteData = {
       "action_jp": "書く",
       "action_romaji": "Kaku",
       "youtubeUrl": "",
-      "youtubeLabel": ""
+      "youtubeLabel": "",
+      "sourceUrls": [
+        { "url": "https://sites.google.com/view/moomiju?usp=sharing", "label": "Day 9 — Kanji source page" },
+        { "url": "https://sites.google.com/view/oppppppo?usp=sharing", "label": "Day 9 — Shodō companion page" }
+      ]
     },
     {
       "day": 10,
@@ -112,7 +159,10 @@ export const siteData = {
       "action_jp": "謝る",
       "action_romaji": "Ayamaru",
       "youtubeUrl": "",
-      "youtubeLabel": ""
+      "youtubeLabel": "",
+      "sourceUrls": [
+        { "url": "https://sites.google.com/view/yuririyiuiui/musica-2/culture/polite?authuser=0", "label": "Day 10 — Manners & Etiquette" }
+      ]
     },
     {
       "day": 11,
@@ -123,7 +173,11 @@ export const siteData = {
       "action_jp": "笑う",
       "action_romaji": "Warau",
       "youtubeUrl": "",
-      "youtubeLabel": ""
+      "youtubeLabel": "",
+      "sourceUrls": [
+        { "url": "https://sites.google.com/view/waraihu?usp=sharing", "label": "Day 11 — Owarai / Japanese comedy" },
+        { "url": "https://sites.google.com/view/yuririyiuiui/musica-2/culture/theatre?authuser=0", "label": "Day 11 — Theatre companion feature" }
+      ]
     },
     {
       "day": 12,
@@ -133,8 +187,11 @@ export const siteData = {
       "category": "Tourism",
       "action_jp": "乗る",
       "action_romaji": "Noru",
-      "youtubeUrl": "",
-      "youtubeLabel": ""
+      "youtubeUrl": "https://youtu.be/uTqUiqszKAg?si=GjLoaa4BtxS_xRdh",
+      "youtubeLabel": "Day 12 — Densha: Japanese trains",
+      "sourceUrls": [
+        { "url": "https://sites.google.com/view/kolplp/trains", "label": "Day 12 — Shinkansen & trains" }
+      ]
     },
     {
       "day": 13,
@@ -145,7 +202,10 @@ export const siteData = {
       "action_jp": "働く",
       "action_romaji": "Hataraku",
       "youtubeUrl": "",
-      "youtubeLabel": ""
+      "youtubeLabel": "",
+      "sourceUrls": [
+        { "url": "https://sites.google.com/view/jikmujp/office", "label": "Day 13 — Companies & Work" }
+      ]
     },
     {
       "day": 14,
@@ -156,7 +216,10 @@ export const siteData = {
       "action_jp": "学ぶ",
       "action_romaji": "Manabu",
       "youtubeUrl": "",
-      "youtubeLabel": ""
+      "youtubeLabel": "",
+      "sourceUrls": [
+        { "url": "https://sites.google.com/view/remishiop/history", "label": "Day 14 — Japanese History" }
+      ]
     },
     {
       "day": 15,
@@ -167,7 +230,10 @@ export const siteData = {
       "action_jp": "入る",
       "action_romaji": "Hairu",
       "youtubeUrl": "",
-      "youtubeLabel": ""
+      "youtubeLabel": "",
+      "sourceUrls": [
+        { "url": "https://sites.google.com/view/kom-yuky/onsen", "label": "Day 15 — Hot Springs / Onsen" }
+      ]
     },
     {
       "day": 16,
@@ -178,7 +244,10 @@ export const siteData = {
       "action_jp": "呼ぶ",
       "action_romaji": "Yobu",
       "youtubeUrl": "",
-      "youtubeLabel": ""
+      "youtubeLabel": "",
+      "sourceUrls": [
+        { "url": "https://sites.google.com/view/yujhmmmo/fortune", "label": "Day 16 — Good Fortune" }
+      ]
     },
     {
       "day": 17,
@@ -189,7 +258,12 @@ export const siteData = {
       "action_jp": "着る",
       "action_romaji": "Kiru",
       "youtubeUrl": "",
-      "youtubeLabel": ""
+      "youtubeLabel": "",
+      "sourceUrls": [
+        { "url": "https://sites.google.com/view/yj-bnmm?usp=sharing", "label": "Day 17 — Fuku to Furugi / vintage fashion" },
+        { "url": "https://sites.google.com/view/fasioo?usp=sharing", "label": "Day 17 — Japan Furugiya Map / second-hand fashion" },
+        { "url": "https://sites.google.com/view/hygjii?usp=sharing", "label": "Day 17 — Kimono & Yukata companion" }
+      ]
     },
     {
       "day": 18,
@@ -200,7 +274,10 @@ export const siteData = {
       "action_jp": "嗅ぐ",
       "action_romaji": "Kagu",
       "youtubeUrl": "",
-      "youtubeLabel": ""
+      "youtubeLabel": "",
+      "sourceUrls": [
+        { "url": "https://sites.google.com/view/fasioo?usp=sharing", "label": "Day 18 — Perfume & vintage culture companion" }
+      ]
     },
     {
       "day": 19,
@@ -211,7 +288,10 @@ export const siteData = {
       "action_jp": "まくる",
       "action_romaji": "Makuru",
       "youtubeUrl": "",
-      "youtubeLabel": ""
+      "youtubeLabel": "",
+      "sourceUrls": [
+        { "url": "https://sites.google.com/view/hygjii?usp=sharing", "label": "Day 19 — Matsuri / kimono & yukata companion" }
+      ]
     },
     {
       "day": 20,
@@ -255,7 +335,10 @@ export const siteData = {
       "action_jp": "てる（あつい）",
       "action_romaji": "Teru (Atsui)",
       "youtubeUrl": "",
-      "youtubeLabel": ""
+      "youtubeLabel": "",
+      "sourceUrls": [
+        { "url": "https://sites.google.com/view/hygjii?usp=sharing", "label": "Day 23 — Summer activities, yukata & hanabi companion" }
+      ]
     },
     {
       "day": 24,
@@ -277,7 +360,10 @@ export const siteData = {
       "action_jp": "集める",
       "action_romaji": "Atsumeru",
       "youtubeUrl": "",
-      "youtubeLabel": ""
+      "youtubeLabel": "",
+      "sourceUrls": [
+        { "url": "https://sites.google.com/view/chihiuy?usp=sharing", "label": "Day 25 — Games & Traditional Poetry" }
+      ]
     },
     {
       "day": 26,
@@ -288,7 +374,10 @@ export const siteData = {
       "action_jp": "歩く",
       "action_romaji": "Aruku",
       "youtubeUrl": "",
-      "youtubeLabel": ""
+      "youtubeLabel": "",
+      "sourceUrls": [
+        { "url": "https://sites.google.com/view/huimbgh?usp=sharing", "label": "Day 26 — Studio Ghibli" }
+      ]
     },
     {
       "day": 27,
@@ -298,8 +387,14 @@ export const siteData = {
       "category": "Health & Fitness",
       "action_jp": "生活する",
       "action_romaji": "Seikatsusuru",
-      "youtubeUrl": "",
-      "youtubeLabel": ""
+      "youtubeUrl": "https://youtu.be/3ugnQu5Pr30?si=BbqMnHMd1om6M55F",
+      "youtubeLabel": "Day 27 — Health featured video",
+      "youtubeVideos": [
+        { "url": "https://youtu.be/3ugnQu5Pr30?si=BbqMnHMd1om6M55F", "label": "Health — Video 1" },
+        { "url": "https://youtu.be/UE4ICJDkcVg?si=deOkxbJZ20dVN_vS", "label": "Health — Video 2" },
+        { "url": "https://youtu.be/aRDURmIYBZ4?si=yxQR6Fl5ks-t2iQy", "label": "Health — Video 3" },
+        { "url": "https://youtu.be/vNd-xdN7hQE?si=Ipw7Suvg-uus0Jcf", "label": "Health — Video 4" }
+      ]
     },
     {
       "day": 28,
@@ -309,8 +404,13 @@ export const siteData = {
       "category": "Health & Fitness",
       "action_jp": "運動する",
       "action_romaji": "Undousuru",
-      "youtubeUrl": "",
-      "youtubeLabel": ""
+      "sourceUrl": "https://sites.google.com/view/kim-moou?usp=sharing",
+      "youtubeUrl": "https://youtu.be/zSe-bcW7kwE?si=KGtfpXf1kvdtFTls",
+      "youtubeLabel": "Day 28 — Sports featured video",
+      "youtubeVideos": [
+        { "url": "https://youtu.be/zSe-bcW7kwE?si=KGtfpXf1kvdtFTls", "label": "Sports — Video 1" },
+        { "url": "https://youtu.be/IvDTkTKi5pA?si=a84DiGP_c7z34lJA", "label": "Sports — Video 2" }
+      ]
     }
   ],
   "categories": [

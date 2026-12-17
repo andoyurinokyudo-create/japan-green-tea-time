@@ -6,6 +6,7 @@ export default function Themes(){
   return <Layout>
     <PageHead eyebrow="musica-1 · original index" title="28 Titles" description="It is different. One day, one theme. Explore the original 28-day journey and its extra subjects."/>
     <p className="index-note">Kinensubeki syokai no podcast wa… A first collection of Japanese themes, everyday discoveries and music. Not here for study. It’s for fun.</p>
+    <div className="hero-actions"><Link className="button" href="/learn">Enter the guided learning room</Link><Link className="button light" href="/membership">Explore membership</Link></div>
     {siteData.categories.map(category => <section className="section" key={category}>
       <div className="eyebrow">{category}</div>
       <div className="grid">
