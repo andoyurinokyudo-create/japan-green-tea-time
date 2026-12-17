@@ -15,7 +15,7 @@ export default function AuthCallback() {
     const params = new URLSearchParams(window.location.search);
     const code = params.get('code');
     const requestedNext = params.get('next');
-    const next = requestedNext === '/reset-password' ? '/reset-password' : '/your-jgt-space';
+    const next = requestedNext === '/reset-password' ? '/reset-password' : requestedNext === '/founding-100' ? '/founding-100' : '/your-jgt-space';
     if (!code) { setMessage('No confirmation code was found. Please return to sign in.'); return; }
     void supabase.auth.exchangeCodeForSession(code).then(({error}) => {
       if (error) setMessage(error.message);
